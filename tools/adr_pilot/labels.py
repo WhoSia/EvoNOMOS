@@ -1,31 +1,49 @@
-"""Conservative explicit-status outcome classifier; caller must verify history/identity."""
+"""Conservative explicit-status parser; unsupported Markdown is unknown."""
 import re
-from datetime import datetime, timedelta
-
+from datetime import datetime,timedelta
 KNOWN={'accepted','proposed','rejected','deprecated','superseded'}
+INLINE=re.compile(r' {0,3}(?:status:|\*\*status:\*\*|\*\*status\*\*:)[ \t]*(?:([a-z]+)|\*\*([a-z]+)\*\*)[ \t]*',re.I)
+HEADER=re.compile(r' {0,3}#{1,6}[ \t]+status[ \t]*#*[ \t]*',re.I)
+HEADING=re.compile(r' {0,3}#{1,6}(?:[ \t]|$)')
+FENCE=re.compile(r' {0,3}(`{3,}|~{3,})(.*)')
 
 def status(text):
-    matches=[];fenced=False
+    lines=[];fence=None
     for line in text.splitlines():
-        if re.match(r'^\s*(```|~~~)',line):fenced=not fenced;continue
-        if fenced:continue
-        m=re.fullmatch(r'\s*(?:\*\*)?status(?:\*\*)?\s*:\s*(?:\*\*)?([a-z]+)(?:\*\*)?\s*',line,re.I)
-        if m:matches.append(m[1].lower())
-    return matches[0] if len(matches)==1 and matches[0] in KNOWN and not fenced else None
+        m=FENCE.fullmatch(line)
+        if fence:
+            if m and m[1][0]==fence[0] and len(m[1])>=len(fence) and not m[2].strip():fence=None
+            continue
+        if m:fence=m[1];continue
+        lines.append(line)
+    if fence:return None
+    matches=[]
+    for i,line in enumerate(lines):
+        m=INLINE.fullmatch(line)
+        if m:matches.append((m[1] or m[2]).lower())
+        elif HEADER.fullmatch(line):
+            block=[]
+            for x in lines[i+1:]:
+                if HEADING.match(x):break
+                if x.strip():block.append(x)
+            matches.append(block[0].strip().lower() if len(block)==1 else None)
+        elif re.match(r' {0,3}(?:\*\*)?status(?:\*\*)?:',line,re.I):matches.append(None)
+    return matches[0] if len(matches)==1 and matches[0] in KNOWN else None
 
 def label(baseline,observations,horizon_days=365):
-    """observations are first-parent state records, ending at/after horizon; unknown on gaps."""
-    t=datetime.fromisoformat(baseline['time']);end=t+timedelta(days=horizon_days)
-    if t.tzinfo is None or horizon_days<=0 or status(baseline['text'])!='accepted':return 'unknown'
-    prior=t;complete=False
+    """Caller-supplied records only; history.py validates real first-parent continuity."""
+    t=datetime.fromisoformat(baseline['time'])
+    if t.tzinfo is None or type(horizon_days) is not int or horizon_days<=0 or status(baseline['text'])!='accepted':return 'unknown'
+    end=t+timedelta(days=horizon_days);prior=t;timed=[]
     for r in observations:
         at=datetime.fromisoformat(r['time'])
-        if at.tzinfo is None or at<=prior:raise ValueError('unordered or naive history')
-        prior=at
-        if not r['identity_verified'] or not r['history_complete'] or r['text'] is None:return 'unknown'
-        if at>end:complete=True;break
+        if at.tzinfo is None or at<prior:raise ValueError('unordered or naive history')
+        prior=at;timed.append((at,r))
+    for at,r in timed:
+        if not r['history_complete']:return 'unknown'
+        if at>end:return 'negative'
+        if not r['identity_verified'] or r['text'] is None:return 'unknown'
         s=status(r['text'])
         if s=='superseded':return 'positive'
         if s!='accepted':return 'unknown'
-        if at==end:complete=True;break
-    return 'negative' if complete else 'unknown'
+    return 'negative' if prior==end else 'unknown'
