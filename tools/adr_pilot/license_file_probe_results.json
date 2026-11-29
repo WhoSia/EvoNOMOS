@@ -1,0 +1,30 @@
+[
+  {
+    "repo": "ASethi93/james",
+    "tip": "a1d1592d6cd5194a930bbe91f5cf8ebaf9ac5aae",
+    "expected": "Apache-2.0",
+    "root_tree": "e9c787c1101a2ddf4260380cc06ac930285bb1cc",
+    "root_candidates": [
+      "LICENSE"
+    ],
+    "license_path": "LICENSE",
+    "license_blob": "d9a10c0d8e868ebf8da0b3dc95bb0be634c34bfe",
+    "recognizable_marker": true,
+    "diagnostic": "pinned_license_file_read",
+    "original_gate": "still failed; no ADR reads"
+  },
+  {
+    "repo": "AYCHAIN/AYCHAIN.github.io",
+    "tip": "e251ec403bef84ce4eea526aa1e4dd89d75773f2",
+    "expected": "MIT",
+    "root_tree": "0fc4d8f6e25349f945d7bc0cf75dc036c3ac00b5",
+    "root_candidates": [
+      "LICENSE.md"
+    ],
+    "license_path": "LICENSE.md",
+    "license_blob": "499a15aae1fb8455ccd9eb213ff898160936e696",
+    "recognizable_marker": true,
+    "diagnostic": "pinned_license_file_read",
+    "original_gate": "still failed; no ADR reads"
+  }
+]
