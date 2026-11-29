@@ -1,0 +1,43 @@
+{
+  "status": "operational_claim_gate_registry; narrative canonical in Notion",
+  "source": "Research journal C1–C5 ledger (421ef561cf92819ca3abe4f345459b53); updated scope after Claude audit",
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "Conditional admissibility under declared contracts, contexts and edit rights",
+      "evidence": "Bounded semantic proof and native authored cases; ordinary proof methods sufficient; setter counterexample narrows grammar claim",
+      "falsifier": "A verified permitted safe context contradicts the stated implication under its exact assumptions",
+      "status": "SCOPED"
+    },
+    {
+      "id": "C2",
+      "claim": "Architecture × demand sequence × maintainer interaction may reverse tradeoffs",
+      "evidence": "Synthetic trajectories and bounded source cost proxies; confounding and no independent causal labor estimate",
+      "falsifier": "Matched independent demand/actor comparison does not support a prespecified effect or reversal",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "id": "C3",
+      "claim": "Observation and repair options depend on declared information channel and authorized operations",
+      "evidence": "Native Chi, Requests and dateutil bounded observations; classical LTS/refinement/CSP tie; information collision relative to observed channels",
+      "falsifier": "Same declared information and permitted grammar yield a certified counterexample to impossibility or a claimed exact frontier",
+      "status": "SCOPED"
+    },
+    {
+      "id": "C4",
+      "claim": "Computational operationalization of finite declared repair/cost models",
+      "evidence": "Exact finite algorithms and reproducible enumerations; known classical methods, no general computational advantage",
+      "falsifier": "Independent replay disagrees with an exact declared-model result or certificate",
+      "status": "SCOPED"
+    },
+    {
+      "id": "C5",
+      "claim": "General independent predictive structural law",
+      "evidence": "No independent prospective outcome, no independent human adjudicator; S3 retrospective surrogate-reader pilot cannot substitute",
+      "falsifier": "Equal-information independent task cohort fails prespecified predictive or causal criterion",
+      "status": "BLOCKED"
+    }
+  ],
+  "global_stop": "No claim escalation for repeated classical ties, no C5/LAW-R2 promotion; preserve negative results, fix empirical gates before expanding.",
+  "active_stage": "LAW-R1-P44 RUNNING"
+}
