@@ -1,0 +1,10 @@
+{
+  "source": "Buchgeher et al. 2023, DOI 10.1109/ACCESS.2023.3287654",
+  "repo": "software-competence-center-hagenberg/ADR-Study-Dataset",
+  "snapshot": "771b167c3b89c38cb0563184331b0bb0494685f8",
+  "tree_entries": 923,
+  "repository_metadata_files": 921,
+  "truncated": false,
+  "license_api": null,
+  "scope": "Public dataset existence, immutable tree metadata only. No repository metadata file contents or decision outcomes opened. No license inferred from public access; verify reuse conditions and corpus selection/coverage. Candidate frame source only, not a sample and not an event prevalence estimate."
+}
