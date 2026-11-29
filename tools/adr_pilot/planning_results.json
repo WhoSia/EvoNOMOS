@@ -1,0 +1,73 @@
+{
+  "history_descriptive": {
+    "eligible": 4,
+    "total": 34,
+    "rate": 0.11764705882352941,
+    "wilson95": [
+      0.046714466648823366,
+      0.26620842770371833
+    ],
+    "targets": [
+      {
+        "eligible": 30,
+        "point": 255,
+        "optimistic": 113,
+        "pessimistic": 643
+      },
+      {
+        "eligible": 60,
+        "point": 510,
+        "optimistic": 226,
+        "pessimistic": 1285
+      }
+    ]
+  },
+  "adr_sensitivity": [
+    {
+      "delta_brier": 0.02,
+      "sd_cluster": 0.05,
+      "approx_clusters": 50
+    },
+    {
+      "delta_brier": 0.02,
+      "sd_cluster": 0.1,
+      "approx_clusters": 197
+    },
+    {
+      "delta_brier": 0.02,
+      "sd_cluster": 0.2,
+      "approx_clusters": 785
+    },
+    {
+      "delta_brier": 0.05,
+      "sd_cluster": 0.05,
+      "approx_clusters": 8
+    },
+    {
+      "delta_brier": 0.05,
+      "sd_cluster": 0.1,
+      "approx_clusters": 32
+    },
+    {
+      "delta_brier": 0.05,
+      "sd_cluster": 0.2,
+      "approx_clusters": 126
+    },
+    {
+      "delta_brier": 0.1,
+      "sd_cluster": 0.05,
+      "approx_clusters": 2
+    },
+    {
+      "delta_brier": 0.1,
+      "sd_cluster": 0.1,
+      "approx_clusters": 8
+    },
+    {
+      "delta_brier": 0.1,
+      "sd_cluster": 0.2,
+      "approx_clusters": 32
+    }
+  ],
+  "scope": "Normal approximation, two-sided alpha=.05 power=.8, hypothetical independent organization-cluster differences. Not a final sample size. Wilson rate is from unrelated Click co-change calibration, not ADR supersession prevalence. Estimate ADR prevalence/censoring and paired cluster variance in separate calibration; AUC requires both classes."
+}
