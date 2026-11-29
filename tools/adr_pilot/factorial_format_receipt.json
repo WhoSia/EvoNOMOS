@@ -1,0 +1,31 @@
+{
+  "status": "S3_DEVELOPMENT_FORMAT_AND_FACTORIAL_CHECKS_REAL_PILOT_HOLD",
+  "base": "7cbe7efd12b6e548cdab91054b5672869250cf9b",
+  "preseal": "601bd9ae589f68dad7db47530eb33294d5603d2c",
+  "prior_art": "Lee & Lai 1991, DOI 10.1080/07370024.1991.9667169. Read selected extracted sections and original figures pp.265–266; no complete paper custody. Typed rationale graph, dependence and plausibility propagation precede EvoNOMOS.",
+  "format": {
+    "screen": "5d99b322abd514592d178b9921053ffe6364332b",
+    "inspector": "db7aff74b3bbd1471881337849520166716f8703",
+    "results": "025ae7c1e3c6604cb0ed89cbd9b714fe9914f38f",
+    "fixed_paths": 10,
+    "held": 5,
+    "read": 5,
+    "recognized": 5,
+    "scope": "One excluded development repo, narrow JS format inspection, no Python equivalence claim, no raw text/status values stored. Root license marker and ancestor path screen not legal certification. No historical transitions; previous failed license gate unchanged."
+  },
+  "factorial": {
+    "code": "ae50f4577c7738721d3240aa86d0a2853ab252ff",
+    "test": "3c0a4bdf29e7538abaa8224a5ee55933baaae642",
+    "results": "95a89464dec7ddb88a5d0082bee129ab3bd2f10c",
+    "runtime": "Python 3.13.5, 4/4 new local tests; exact Git blobs for arms.py, relations.py, factorial.py and test_factorial.py verified against local. Existing 29-test suite not rerun this turn.",
+    "scope": "Optional 2x2, not activated. Marginal sharp bounds per contrast, not joint confidence region. Original A1/A2 composite remains primary draft."
+  },
+  "protocol": "bdcf3ea34740fd6cbf48a5c62e49fbc111812f84",
+  "blockers": [
+    "Real source license applicability, sample frame and external beacon remain unresolved.",
+    "No actual calibration, holdout, reader calls or independent human validation.",
+    "No new Claude reply seen at start; prior-art review and actual model isolation pending.",
+    "No Drive archive or literature fulltext custody this turn."
+  ],
+  "stage": "P44 RUNNING / S3 DRAFT / F38 OPEN/0 / C5 HOLD / LAW-R2 HOLD / Paper B HOLD"
+}
