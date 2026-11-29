@@ -1,0 +1,17 @@
+{
+  "status": "LICENSE_FILE_ACCESS_DIAGNOSTIC_ONLY",
+  "selection": [
+    {
+      "repo": "ASethi93/james",
+      "tip": "a1d1592d6cd5194a930bbe91f5cf8ebaf9ac5aae",
+      "expected": "Apache-2.0"
+    },
+    {
+      "repo": "AYCHAIN/AYCHAIN.github.io",
+      "tip": "e251ec403bef84ce4eea526aa1e4dd89d75773f2",
+      "expected": "MIT"
+    }
+  ],
+  "rule": "Separate diagnostic after blocked license endpoint. Enumerate exact tip tree; inspect only regular root LICENSE/COPYING/NOTICE files, select root LICENSE or LICENSE.txt/LICENSE.md if unique; fetch pinned license blob only and match tree blob ID. Report recognizable heading/marker, not definitive SPDX or legal assessment. Do not treat earlier license screen as passed or read ADR contents. No original license text copied into EvoNOMOS; hashes/metadata only.",
+  "scope": "Future protocol amendment candidate; earlier no-substitution decision remains, all eight owners excluded from evaluation."
+}
