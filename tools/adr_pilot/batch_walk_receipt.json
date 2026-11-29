@@ -1,0 +1,46 @@
+{
+  "status": "S3_BATCH_HISTORY_DEVELOPMENT_PROBE_PASS_ACTUAL_PILOT_HOLD",
+  "base": "7790d3a4f9fb0197b1cb4ecfa29cfb450b34a654",
+  "preseal": "f8d788cb990f5e5306caa5366ca58bf55eb01dc6",
+  "implementation": "b4dd2d19f4aaea06c75c7ca71937e2fcac7c38ed",
+  "results": "e378b498e5a53b8063d4062eeaad234598aa440c",
+  "replay": "4e9e8224e38e1b4d2a6d494fa6f52a3340ae815a",
+  "counts": {
+    "repos": 8,
+    "commit_list_requests": 10,
+    "records": 708,
+    "verified_first_parent_nodes": 355,
+    "unvisited_records": 353,
+    "horizon_reached": 2,
+    "root_before_horizon": 4,
+    "capped": 2,
+    "prior_single_object_nodes_matching": 13,
+    "self_checks": 7
+  },
+  "baseline_tree": {
+    "preseal": "faaa487631e35669266f40b0260c7232704c51a1",
+    "results": [
+      "028f82b6f7d4cd9219cb189007080c3b95132a4e",
+      "32aed64d674345e5a9c123affedccd377f6a285e"
+    ],
+    "repos": 2,
+    "baseline_candidates": 3,
+    "endpoint_candidates": 3,
+    "persistent_same_blob": 3,
+    "scope": "No endpoint path/identity differences in these cases, not evidence of no intermediate change or supersession. Actual status eligibility not assessed."
+  },
+  "protocol": "b67829c92d8aeeeb9ba8d8525a8a0d0064bfb00b",
+  "runtime": "Connector JS executed; code text checked against committed implementation before both query batches. Offline Node replay committed but not locally executed. No new native Python suite execution.",
+  "literature": {
+    "AREL": "Tang et al. JSS 2007, DOI 10.1016/j.jss.2006.04.004; publisher search extract confirms BBN causal dependency/change impact; second paper PII S0164121206002287 confirms history tracing from search extract. Full publisher open failed 403/robots; no primary fulltext acquisition or custody.",
+    "beacon": "Official drand specification and usage guide inspected in search extracts; propose pinned chain and round with BLS verification. Local drand executable and py_ecc/blspy absent; no verifier run, seed or actual frame freeze."
+  },
+  "limits": [
+    "Eight prior development owners, nonrandom, excluded from evaluation.",
+    "Commit-list pages may omit needed first-parent nodes; cap is unverified rather than root or negative outcome. Recorded commit clock proxy.",
+    "License and metadata corpus use conditions unresolved; no ADR text, semantic status, outcome label or reader call.",
+    "No new Claude response at start; independent review still pending.",
+    "No local full replay or new Drive archive, no literature fulltext."
+  ],
+  "stage": "P44 RUNNING / S3 ACCESS DEVELOPMENT / REAL CALIBRATION HOLD / F38 OPEN/0 / C5 HOLD / LAW-R2 HOLD / Paper B HOLD"
+}
