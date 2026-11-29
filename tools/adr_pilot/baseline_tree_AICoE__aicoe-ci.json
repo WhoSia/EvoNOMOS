@@ -1,0 +1,50 @@
+{
+  "repo": "AICoE/aicoe-ci",
+  "span_days": 376.76769675925925,
+  "snapshots": [
+    {
+      "sha": "aac13a5ac18c232026ad123a0d763093da3fface",
+      "tree": "48f7187a0c8d3a28856e2eee4f104663a89ad82e",
+      "clock": "2021-11-19T02:37:38Z",
+      "tree_entries": 176,
+      "candidates": [
+        {
+          "path": "docs/adr/0000-use-markdown-architectural-decision-records.md",
+          "blob": "cf9e91e4ef47bfb4d658e4c6696d7848c67dc350"
+        },
+        {
+          "path": "docs/adr/0001-use-gpl3-as-license.md",
+          "blob": "5c9f9562e8c1c09755a7b46ae30f6b069762525a"
+        }
+      ],
+      "applicable_license_name_candidates": []
+    },
+    {
+      "sha": "39de02af86a0d1f9dcd395fa88b858f1c6880411",
+      "tree": "22a2182c84ac5ce40a7f3742dd93882035d03630",
+      "clock": "2022-11-30T21:03:07Z",
+      "tree_entries": 181,
+      "candidates": [
+        {
+          "path": "docs/adr/0000-use-markdown-architectural-decision-records.md",
+          "blob": "cf9e91e4ef47bfb4d658e4c6696d7848c67dc350"
+        },
+        {
+          "path": "docs/adr/0001-use-gpl3-as-license.md",
+          "blob": "5c9f9562e8c1c09755a7b46ae30f6b069762525a"
+        }
+      ],
+      "applicable_license_name_candidates": []
+    }
+  ],
+  "delta": {
+    "baseline_only": [],
+    "endpoint_only": [],
+    "persistent_same": [
+      "docs/adr/0000-use-markdown-architectural-decision-records.md",
+      "docs/adr/0001-use-gpl3-as-license.md"
+    ],
+    "persistent_different": []
+  },
+  "scope": "Metadata path/blob identity only; no original ADR text or label. Filename license candidates not verified applicability."
+}
