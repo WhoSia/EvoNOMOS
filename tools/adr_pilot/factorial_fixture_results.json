@@ -1,0 +1,63 @@
+{
+  "scope": "Authored fixture only; no reader/model calls and no real outcome labels. Floating point residuals retained.",
+  "cancellation": {
+    "diagonal": {
+      "complete_case": 0,
+      "bounds": [
+        0,
+        0
+      ]
+    },
+    "order": {
+      "complete_case": -0.23999999999999996,
+      "bounds": [
+        -0.23999999999999996,
+        -0.23999999999999996
+      ]
+    },
+    "placement": {
+      "complete_case": 0.23999999999999996,
+      "bounds": [
+        0.23999999999999996,
+        0.23999999999999996
+      ]
+    },
+    "interaction": {
+      "complete_case": 6.245004513516506e-17,
+      "bounds": [
+        6.245004513516506e-17,
+        6.245004513516506e-17
+      ]
+    }
+  },
+  "missing_outcome_fixture": {
+    "diagonal": {
+      "complete_case": -0.025000000000000022,
+      "bounds": [
+        -0.25249999999999995,
+        0.3725
+      ]
+    },
+    "order": {
+      "complete_case": -0.0024999999999999606,
+      "bounds": [
+        -0.08124999999999996,
+        0.13125000000000003
+      ]
+    },
+    "placement": {
+      "complete_case": -0.022500000000000075,
+      "bounds": [
+        -0.17125,
+        0.24125
+      ]
+    },
+    "interaction": {
+      "complete_case": 0.005000000000000032,
+      "bounds": [
+        0.08249999999999999,
+        0.15750000000000008
+      ]
+    }
+  }
+}
