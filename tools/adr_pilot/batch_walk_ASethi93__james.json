@@ -1,0 +1,31 @@
+{
+  "repo": "ASethi93/james",
+  "pages": [
+    [
+      {
+        "sha": "a1d1592d6cd5194a930bbe91f5cf8ebaf9ac5aae",
+        "parents": [],
+        "date": "2020-12-10T20:05:48Z"
+      }
+    ]
+  ],
+  "result": {
+    "tip": "a1d1592d6cd5194a930bbe91f5cf8ebaf9ac5aae",
+    "requests": 1,
+    "records": 1,
+    "unique": 1,
+    "duplicates": 0,
+    "nodes": [
+      {
+        "sha": "a1d1592d6cd5194a930bbe91f5cf8ebaf9ac5aae",
+        "parents": [],
+        "date": "2020-12-10T20:05:48Z"
+      }
+    ],
+    "unvisited_records": 0,
+    "elapsed_days": 0,
+    "reason": "root",
+    "missing_parent": null
+  },
+  "error": null
+}
