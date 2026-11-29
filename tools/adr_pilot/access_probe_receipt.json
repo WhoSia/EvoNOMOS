@@ -1,0 +1,65 @@
+{
+  "status": "PUBLIC_DEVELOPMENT_ACCESS_PROBE_COMPLETE_REAL_PILOT_HOLD",
+  "base": "4fbb89b3710d0bfabb502ad7d563a3466a089147",
+  "preseal": "149393c673d7eadac1f3077b414120065c910d88",
+  "selection": "af68620e6e38d7118cbc771a4e0b6ef36e05a900",
+  "source": "Buchgeher ADR-Study-Dataset pinned path index, 921 repository metadata filenames; no per-file corpus JSON opened.",
+  "selection_scope": "First eight distinct owner prefixes in case-sensitive filename order, nonrandom disjoint development probe, all excluded from future evaluation. Decoded names matched GitHub repository metadata. No replacement.",
+  "metadata": "0895f6d1963b345b4301d238a022794d3d9d4e07",
+  "trees": [
+    "7a8f2786907a80637f27ab8731a4c516a06c397c",
+    "e0753bcc8e8229a496e9dc1f3f9f6b4dd56e0bb1"
+  ],
+  "results": "9665544f94620b5a7cbd9261d302dd895fde196c",
+  "counts": {
+    "repositories": 8,
+    "available": 8,
+    "complete_tip_tree_queries": 8,
+    "path_candidates": 60,
+    "with_path_candidates": 7,
+    "largest_repo_candidates": 45,
+    "largest_share": 0.75,
+    "cap5_before_eligibility": 18,
+    "spdx_screened_repos": 2,
+    "spdx_screened_candidates": 52,
+    "cap5_spdx_screened_candidates": 10,
+    "pinned_license_api_pass": 0,
+    "adr_blobs_read": 0,
+    "transition_labels_read": 0,
+    "reader_calls": 0
+  },
+  "license_api": "Both pinned /license requests rejected by connector endpoint allowlist, not proof of missing license. No substitution or ADR reads.",
+  "remote_walk": {
+    "preseal": "b6af5c221b727ead3b1962c6058565d7cb7601f5",
+    "results": [
+      "7ae9d9947d361639dd8cde26f6d00b147a6a52af",
+      "fd541a669d5ac57960a02eb4aadf5f74584ec6fa"
+    ],
+    "nodes": 13,
+    "root_only_repository": 1,
+    "other_repository": "12 nodes, 3.074363425925926 days, cap reached; earlier history unknown.",
+    "horizon_reached": 0,
+    "scope": "SHA first-parent metadata only, not actual eligibility or outcome."
+  },
+  "separate_license_diagnostic": {
+    "preseal": "48995967f7a2991aad4df796391c3a8c0b506c7a",
+    "results": "cbaf229bf155f1d176a9fe9f56428fc4607496cc",
+    "readback": "5dae8c05875a9b64ad8b29eb290232d2afac7ffc",
+    "root_license_files_matched": 2,
+    "markers_match": 2,
+    "root_tree_candidate_blob_readback": 52,
+    "scope": "Root license blob IDs and recognizable markers; not legal verification, nested notices or definitive license coverage; original API gate still failed. Exact root object readback for two repositories, other six only tip-tree query; no ADR text."
+  },
+  "runtime": {
+    "local": "Prior native Python suite rerun: 29/29 PASS, Git 2.47.3, Python 3.13.5. Direct git ls-remote DNS failed.",
+    "remote": "Connector metadata and JS audit executed; 3/3 adversarial record mutations rejected. No independent local replay of JS audit."
+  },
+  "next": "Before real sampling, amend draft with source-license blob check plus nested license review and explicit independent archive access; select fixed historical horizon and first-parent acquisition budget, require disjoint organization groups and censoring audit. External beacon and Claude protocol review still pending; no genuine calibration sample. Do not reuse development owners.",
+  "blockers": [
+    "No real ADR baseline eligibility, historical event rate, model calls or independent outcomes.",
+    "Corpus metadata license and source license coverage still require review.",
+    "Historical path continuity beyond the probe and real lineage retrieval not proven; local network blocked.",
+    "No external timestamp/beacon or semantic baseline review. No new Drive archive or fulltext acquisition."
+  ],
+  "stage": "P44 RUNNING / S3 DEVELOPMENT ACCESS PROBE / REAL CALIBRATION HOLD / F38 OPEN/0 / C5 HOLD / LAW-R2 HOLD / Paper B HOLD"
+}
