@@ -3,18 +3,18 @@
   "question": "Does typed organization of identical predecision facts improve retrospective surrogate-reader forecasts of an explicit accepted-to-superseded transition within a fixed horizon relative to a revisable ADR plus AREL review fields?",
   "estimand": "repository-record transition, not actual architectural change, necessity, human effect or intervention effect",
   "frame": {
-    "source": "Prefer published status-neutral ADR corpus; verify version/license/repo manifest. If unavailable, use prespecified repository search based on ADR directory/path, not status text; freeze query and limitations before retrieval.",
+    "source": "Published ADR-Study-Dataset candidate repository index only; README explicitly excludes original ADRs and requires source-project license compliance. Dataset metadata license unresolved. Before reuse verify corpus selection, terms, per-project license and immutable historical source availability; no outcome-bearing metadata opened.",
     "candidate_paths": "At fixed repository snapshot, regular .md/.markdown files under adr/adrs/architecture-decisions/decisions path components; numbered or explicit adr-prefixed basename. Path filter is a candidate rule only, not exhaustive ADR discovery.",
-    "exclude": "Path-only templates/examples/readme/index before content; baseline text-only artifact type check (decision statement and rationale/context, not based on future outcome). Unknown eligibility tracked, not silently deleted.",
-    "time": "First-parent integration time; accepted baseline at t from exact historic revision, predeclared horizon 365 days candidate subject to calibration, no later content visible to transformation/reader. Baseline must be observable for full horizon or censored. Later rename/link/delete ambiguous -> UNKNOWN, not negative.",
+    "exclude": "Status-neutral path enumeration at baseline before content, then baseline-only artifact and explicit accepted eligibility screen; proposed/rejected/unknown baseline status excluded and counted before prediction. Future unknown belongs only to baseline-eligible target. Do not silently drop censored decisions.",
+    "time": "Fixed historic baseline SHA on pinned endpoint first-parent chain; commit clock as recorded integration-order time proxy (not actual author visibility or independently verified merge time). Same timestamp resolved by DAG order; clock rollback censored. Followup must cross or reach fixed horizon; future text after boundary not needed. Baseline prevalence cohort, excludes ADRs already gone before t; no claim for inception population.",
     "units": "one decision per unique repo/path identity at t, group by maintainer organization; forks/shared provenance collapse into same cluster before splitting; max k=5 per repo draft. Calibration and evaluation disjoint organization clusters, not merely files.",
     "seed": "After immutable manifest digest freeze, use first verified public randomness beacon pulse at or after preregistered UTC instant; log source, pulse ID, raw value and proof, derive SHA256(manifest digest + pulse value). No fallback chosen after seeing outcomes. Until independently verified pulse no real selection.",
-    "blinding": "Frame steward receives paths and baseline revision only. Separate outcome process writes labels after split; calibration labels used solely for sample sizing. Evaluation labels not opened until arms, reader, metrics, exclusion and sample-size rules frozen. Model memory cannot be excluded by hiding names alone."
+    "blinding": "Frame steward receives paths and baseline revision only. Separate outcome process writes labels after split; calibration labels used solely for sample sizing. Evaluation labels not opened until arms, reader, metrics, exclusion and sample-size rules frozen. Model memory cannot be excluded by hiding names alone. Seal all paired predictions and manifest/model IDs before outcome join using externally timestamped receipt, not merely local digest. Code checks mutation only; cannot prove reader did not see outcomes. No actual real evaluation labels opened."
   },
   "outcome": {
-    "positive": "explicit status field transition accepted→superseded or unambiguous explicit superseded-by link within horizon, verified first-parent history, not mere word mention",
+    "positive": "Executable pilot presently supports narrow explicit accepted→superseded status field transition only. Superseded-by link parsing excluded until independently reviewed and presealed; no mere word mention.",
     "negative": "baseline accepted and remains accepted over fully observable horizon, no documented transition",
-    "unknown": "deleted, ambiguous rename, unresolved conflicting status, proposed/rejected without accepted baseline, insufficient followup; do not classify as negatives",
+    "unknown": "For baseline-eligible records: path missing, unreadable/ambiguous status, identity uncertainty, clock rollback or insufficient followup. Baseline-ineligible candidates are separate attrition, not unknown labels in scoring manifest.",
     "calibration": "separate org clusters, estimate event and censoring prevalence; do not use same labels to tune and test"
   },
   "arms": {
@@ -26,13 +26,14 @@
   "reader": {
     "task": "predict P(explicit recorded supersession within 365d) from t-only content; separately elicit maintain/revise/defer if needed but not score as same outcome",
     "models": "two independently identified model families if available, locked settings; no tools/web/retrieval; anonymize repo names/URLs with common mapping; paired random arm order; separate fresh sessions, no cross-arm context; measure recall contamination with disjoint calibration only",
-    "metrics": "paired Brier difference primary (proper score); AUC secondary only if both outcome classes; cluster-level intervals, report censoring and model-by-arm results; minimum meaningful effect and cluster floor fixed after calibration before evaluation."
+    "metrics": "Paired Brier A2−A1 primary; equal organization weight, equal decision weight within organization and equal declared model weight. Complete-case contrast separate from full eligible frame sharp bounds over unknown binary outcomes (same label across arms and models). Pooled per-model AUC descriptive, undefined single class. Cluster interval and sample-size rules must be fixed before actual evaluation."
   },
   "limits": [
     "No outcome access or real frame collection in this draft.",
     "No independent human validation or general law.",
     "Historical public material may be memorized; abstain or separate contamination sensitivity.",
     "Transform fidelity check only exact fact retention, not completeness or meaning. AREL baseline fields provisional until Claude audits primary literature.",
-    "Claude reports AREL thesis chapter 10 already models rationale invalidation with BBN and eAREL supersedence stereotypes; this is a prior-art constraint, not independently reread by GPT. Do not claim novel temporal rationale modeling. Actual eAREL paper/BBN comparison and corpus licensing need review."
+    "Claude reports AREL thesis chapter 10 already models rationale invalidation with BBN and eAREL supersedence stereotypes; this is a prior-art constraint, not independently reread by GPT. Do not claim novel temporal rationale modeling. Actual eAREL paper/BBN comparison and corpus licensing need review.",
+    "Local Git harness tested authored repositories only. Same-path continuity does not prove semantic ADR identity, renames not resolved; recorded commit dates can be manipulated and are not author-visibility times. Narrow Markdown parser censors unsupported HTML/ambiguous statuses. No actual model tokenizer, reader isolation or external timestamp validation yet."
   ]
 }
