@@ -1,0 +1,55 @@
+{
+  "row_count": 48,
+  "joint_n_min": 20,
+  "joint_n_max": 5110,
+  "over_cap": 3,
+  "selected": [
+    {
+      "p": 0.02,
+      "skill_gain": 0.25,
+      "sd": 0.05,
+      "icc": 0.2,
+      "delta": 0.0049,
+      "positive_cluster_probability": 0.06881734144000029,
+      "n_t": 820,
+      "n_event": 204,
+      "scenario_joint_n": 820
+    },
+    {
+      "p": 0.05,
+      "skill_gain": 0.25,
+      "sd": 0.05,
+      "icc": 0.2,
+      "delta": 0.011875,
+      "positive_cluster_probability": 0.16499885714285578,
+      "n_t": 142,
+      "n_event": 84,
+      "scenario_joint_n": 142
+    },
+    {
+      "p": 0.1,
+      "skill_gain": 0.25,
+      "sd": 0.05,
+      "icc": 0.2,
+      "delta": 0.022500000000000003,
+      "positive_cluster_probability": 0.3077920000000005,
+      "n_t": 41,
+      "n_event": 44,
+      "scenario_joint_n": 44
+    },
+    {
+      "p": 0.2,
+      "skill_gain": 0.25,
+      "sd": 0.05,
+      "icc": 0.2,
+      "delta": 0.04000000000000001,
+      "positive_cluster_probability": 0.5357440000000009,
+      "n_t": 20,
+      "n_event": 24,
+      "scenario_joint_n": 24
+    }
+  ],
+  "runtime": "Python 3.13.5 SciPy 1.17.0; local 48 rows; full generated output Git blob 06e5cf8c32e1ace5b372a23082d65d8a2d7c743a (not committed, regenerate via script).",
+  "numeric_correction": "Initial direct scipy.stats.nct cdf/sf produced NaN at some large df/noncentralities and erroneous binary search; discarded. Conditional chi-square quantile integration, finite/error checks, sampled monotonicity and finite nct comparison at n=20,40,80, boundary minimality checks all passed. No guarantee of real normal cluster differences.",
+  "scope": "Hypothetical planning not power measured on data. n_event means at least 10 positive-bearing independent clusters with 90% probability, not positive-event power. n_t floor 20 is hypothetical not assurance. max combines separate design targets, not simultaneous success probability."
+}
