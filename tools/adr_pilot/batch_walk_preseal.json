@@ -1,0 +1,8 @@
+{
+  "status": "DEVELOPMENT_ONLY_NO_ADR_CONTENT_OR_OUTCOMES",
+  "base": "7790d3a4f9fb0197b1cb4ecfa29cfb450b34a654",
+  "selection": "Exactly the prior eight development repositories and frozen tip SHAs; no new owners or replacement. All excluded from future evaluation.",
+  "method": "Fetch SHA-rooted GitHub commit-list pages per_page=100, max 2 pages per repo. Consume only sha, parent SHAs, committer date; do not inspect messages/diffs or ADR blobs. Construct verified contiguous first-parent walk from tip using map; stop at root, horizon ≥365 days, invalid clock, or missing parent after cap. No date-filtered ancestor shortcut. Compare prior 13 single-object node observations where present; no missing-parent inference from date ordering.",
+  "budget": "At most 16 list requests, no refill. Stop early if verified horizon or root. Record count of API records, visited first-parent nodes, elapsed days, API requests, side-branch records, stop reason. Root tree/provenance checks remain separate.",
+  "interpretation": "Horizon feasibility in fixed nonrandom development set only, not event prevalence or actual eligibility; metadata clock proxy. New evidence cannot activate real calibration or loosen license gate."
+}
