@@ -1,0 +1,46 @@
+{
+  "selection": [
+    {
+      "path": "repositories/https---github.com-18F-aocourts--api.git.json",
+      "repo": "18F/aocourts-api",
+      "cluster": "18f"
+    },
+    {
+      "path": "repositories/https---github.com-ADDC--IAAS--prototyping-adr--generation--tool.git.json",
+      "repo": "ADDC-IAAS-prototyping/adr-generation-tool",
+      "cluster": "addc-iaas-prototyping"
+    },
+    {
+      "path": "repositories/https---github.com-AICoE-aicoe--ci.git.json",
+      "repo": "AICoE/aicoe-ci",
+      "cluster": "aicoe"
+    },
+    {
+      "path": "repositories/https---github.com-ARMmbed-mbed--os.git.json",
+      "repo": "ARMmbed/mbed-os",
+      "cluster": "armmbed"
+    },
+    {
+      "path": "repositories/https---github.com-ASethi93-james.git.json",
+      "repo": "ASethi93/james",
+      "cluster": "asethi93"
+    },
+    {
+      "path": "repositories/https---github.com-AYCHAIN-AYCHAIN.github.io.git.json",
+      "repo": "AYCHAIN/AYCHAIN.github.io",
+      "cluster": "aychain"
+    },
+    {
+      "path": "repositories/https---github.com-Abelaa-pcmt.git.json",
+      "repo": "Abelaa/pcmt",
+      "cluster": "abelaa"
+    },
+    {
+      "path": "repositories/https---github.com-AbhishekJoshi-ionic--dummy--repo.git.json",
+      "repo": "AbhishekJoshi/ionic-dummy-repo",
+      "cluster": "abhishekjoshi"
+    }
+  ],
+  "malformed_before_selection": [],
+  "scope": "Eight owners excluded from any future evaluation; development access probe only."
+}
