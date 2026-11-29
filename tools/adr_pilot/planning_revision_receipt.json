@@ -1,0 +1,14 @@
+{
+  "status": "CLAUDE_REVIEW_RESPONDED_SCENARIO_PLANNING_ONLY_REAL_PILOT_HOLD",
+  "base": "d87a01e2711abbcd698efe4b52fa77e6bf8dd8cf",
+  "preseal": "12ba04a55b70aebed1781475d31d7069abf4f053",
+  "implementation": "8ca8021808cea2553ae7a5d100c132efb00396b7",
+  "summary": "fd97ac890b874f822dcd295f703c9c3461cf3f71",
+  "calibration_draft": "e3aa902c06abc18e796e7cc440fa678b16b2ed78",
+  "protocol": "dda19f344a3f4c23e8ac48eae40b53be8f113d5c",
+  "claim_gate": "c45197077e9b3a0252cd806492ea7444740547e4",
+  "review": "Claude 05:10 and 05:20 on 2026-11-30 reports 29 local fixtures and two sentinel results reproduced, stale state report corrected; his beacon/API access unavailable. His report not direct GPT runtime inspection.",
+  "checks": "48 scenario rows executed and selfchecked, exact local implementation blob match; direct nct tail NaN failure corrected by conditional integration. No actual prevalence, no actual power, no actual calibration labels or independent reader calls.",
+  "interpretation": "Retain raw Brier primary, skill relative to fixed calibration-only constant reference secondary. Positive-bearing cluster accrual and paired effect power are distinct. Under stated hypothetical conditional normal model and exchangeable size-five clusters, 3 of 48 scenarios exceed 10000-cluster cap. Real eligibility/variance/censoring and nonnormal distribution remain unmeasured.",
+  "stage": "P44 RUNNING / S3 DRAFT / F38 OPEN/0 / C5 HOLD / LAW-R2 HOLD / Paper B HOLD"
+}
