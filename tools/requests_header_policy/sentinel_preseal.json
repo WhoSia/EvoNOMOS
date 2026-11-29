@@ -1,0 +1,15 @@
+{
+  "basis": "Claude proposed restoring None as unknown sentinel in __setstate__, known Requests factorial results; new grammar only, no blind external demand.",
+  "pin": "same four blobs as factor preseal",
+  "arms": [
+    "raw_no_whitelist",
+    "raw_whitelist",
+    "raw_whitelist_setstate",
+    "raw_whitelist_getstate",
+    "normalized_whitelist"
+  ],
+  "prediction": "raw whitelist loses unknown semantics after pickle; setstate correction for _received_declaration None should restore old-state unknown, getstate default correction should also restore; both may permit protected path without accessor normalization, but raw state or foreign payload explicit None distinguishes getstate-only vs setstate; only self-produced local state, no untrusted pickle.",
+  "cases": "Reuse exact 18 inputs × four cycles and selected legacy observer from factor_native; additional direct __setstate__ state with explicit None / absent / known / unknown; compare state keys and observer before/after self-produced pickle. For getstate-only, explicit None may still fail because getattr returns None for present attribute. Report differences without retrofitting oracle.",
+  "paths": "start capture raw no whitelist, goal all original observations; edit W, accessor normalization N, setter correction S, getter correction G. Single-unit paths versus atomic W+N, W+S. Evaluate existing safe snapshots only; no live deployment.",
+  "scope": "author-defined source grammar, not upstream fix or independent proof; candidate patches may change raw state representation; preserve selected legacy behavior only."
+}
