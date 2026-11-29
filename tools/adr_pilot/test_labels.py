@@ -13,5 +13,13 @@ class Labels(unittest.TestCase):
     def test_censor(self):
         for seq in [[],[row('2024-03-01','Status: Accepted')],[row('2024-03-01',None)],[row('2024-03-01','Status: Superseded',False)],[row('2024-03-01','Status: Deprecated')]]:self.assertEqual(label(B,seq),'unknown')
     def test_order(self):
-        with self.assertRaises(ValueError):label(B,[row('2024-01-01','Status: Accepted')])
+        with self.assertRaises(ValueError):label(B,[row('2023-12-31','Status: Accepted')])
+    def test_markdown_forms(self):
+        for text in ['**Status:** Accepted','**Status**: Accepted','Status: **Accepted**','## Status\n\nAccepted\n\n## Context\nA choice']:
+            self.assertEqual(status(text),'accepted',text)
+        for text in ['    Status: Superseded','````\n~~~\nStatus: Superseded\n````','## Status\nAccepted\nSuperseded','Status: Accepted\nStatus: Accepted / Superseded']:
+            self.assertIsNone(status(text),text)
+    def test_boundary(self):
+        self.assertEqual(label(B,[row('2024-12-31','Status: Accepted'),row('2024-12-31','Status: Superseded')]),'positive')
+        self.assertEqual(label(B,[{'time':'2025-01-01T00:00:00+00:00','text':None,'identity_verified':False,'history_complete':True}]),'negative')
 if __name__=='__main__':unittest.main(verbosity=2)
