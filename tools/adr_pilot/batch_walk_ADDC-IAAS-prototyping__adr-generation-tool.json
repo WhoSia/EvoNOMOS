@@ -1,0 +1,296 @@
+{
+  "repo": "ADDC-IAAS-prototyping/adr-generation-tool",
+  "pages": [
+    [
+      {
+        "sha": "9037309d427c691aeaf1904533c27584e470ce6b",
+        "parents": [
+          "720b80dde2bcc448d08edd8745b11a389b3f8f2c",
+          "7a5041ac1cc9fa0d2c1c82636143801e715418a8"
+        ],
+        "date": "2019-09-26T16:59:55Z"
+      },
+      {
+        "sha": "7a5041ac1cc9fa0d2c1c82636143801e715418a8",
+        "parents": [
+          "75772efb8ab64ffde88acf976ba8b243daf0c9e5"
+        ],
+        "date": "2019-09-26T16:55:14Z"
+      },
+      {
+        "sha": "75772efb8ab64ffde88acf976ba8b243daf0c9e5",
+        "parents": [
+          "eb406a0bd22db4cd5b548f1a79490b85c1bbbf97"
+        ],
+        "date": "2019-09-26T16:32:38Z"
+      },
+      {
+        "sha": "eb406a0bd22db4cd5b548f1a79490b85c1bbbf97",
+        "parents": [
+          "720b80dde2bcc448d08edd8745b11a389b3f8f2c"
+        ],
+        "date": "2019-09-26T15:17:45Z"
+      },
+      {
+        "sha": "720b80dde2bcc448d08edd8745b11a389b3f8f2c",
+        "parents": [
+          "5d67716d3be986f6339172fc2b9a5eb0401fd011"
+        ],
+        "date": "2019-09-26T14:24:07Z"
+      },
+      {
+        "sha": "5d67716d3be986f6339172fc2b9a5eb0401fd011",
+        "parents": [
+          "8e3e9fd10a9987dc5ab40c7fa3568ba8aa40e990",
+          "b7aca5079cb3a8e903514f6cb8b5aaaec4b13ca9"
+        ],
+        "date": "2019-09-18T16:55:37Z"
+      },
+      {
+        "sha": "b7aca5079cb3a8e903514f6cb8b5aaaec4b13ca9",
+        "parents": [
+          "8e3e9fd10a9987dc5ab40c7fa3568ba8aa40e990"
+        ],
+        "date": "2019-09-18T16:54:55Z"
+      },
+      {
+        "sha": "8e3e9fd10a9987dc5ab40c7fa3568ba8aa40e990",
+        "parents": [
+          "386ebf7b50711912db9902da0d11bc8797dd1b11"
+        ],
+        "date": "2019-09-18T08:12:39Z"
+      },
+      {
+        "sha": "386ebf7b50711912db9902da0d11bc8797dd1b11",
+        "parents": [
+          "8ebb99b3147780daf8bc2f78f9f0a0ab55ea1ec5"
+        ],
+        "date": "2019-09-18T08:12:39Z"
+      },
+      {
+        "sha": "8ebb99b3147780daf8bc2f78f9f0a0ab55ea1ec5",
+        "parents": [
+          "f60ad478730453b638fddd3eccbe7ae80af8fbfe"
+        ],
+        "date": "2019-09-18T08:12:39Z"
+      },
+      {
+        "sha": "f60ad478730453b638fddd3eccbe7ae80af8fbfe",
+        "parents": [
+          "e159bf95842d753804da51ade2be05533f13f79f"
+        ],
+        "date": "2019-09-18T08:12:39Z"
+      },
+      {
+        "sha": "e159bf95842d753804da51ade2be05533f13f79f",
+        "parents": [
+          "6d0b0f6c95c32c4ac7797b925e714468f9f2dc6f"
+        ],
+        "date": "2019-09-18T08:12:39Z"
+      },
+      {
+        "sha": "6d0b0f6c95c32c4ac7797b925e714468f9f2dc6f",
+        "parents": [
+          "8d13055cb703d171e03df2d9924d90479034e650"
+        ],
+        "date": "2019-09-18T08:12:39Z"
+      },
+      {
+        "sha": "8d13055cb703d171e03df2d9924d90479034e650",
+        "parents": [
+          "0274d944f8fcefc0378b8fe43f9fc8c23bcb2aa9"
+        ],
+        "date": "2019-09-18T08:12:39Z"
+      },
+      {
+        "sha": "0274d944f8fcefc0378b8fe43f9fc8c23bcb2aa9",
+        "parents": [
+          "89d4d6f8ec36ca2b4ec939fbd3f8fc06ff7e3d4d"
+        ],
+        "date": "2019-09-18T08:12:39Z"
+      },
+      {
+        "sha": "89d4d6f8ec36ca2b4ec939fbd3f8fc06ff7e3d4d",
+        "parents": [
+          "ebb78a09eee27172f13a9e30c5886c60f9cbe6f1"
+        ],
+        "date": "2019-09-18T08:12:39Z"
+      },
+      {
+        "sha": "ebb78a09eee27172f13a9e30c5886c60f9cbe6f1",
+        "parents": [
+          "ec9177f8f2518090ceb472a42904e7d06b4ed20f"
+        ],
+        "date": "2019-09-18T08:12:38Z"
+      },
+      {
+        "sha": "ec9177f8f2518090ceb472a42904e7d06b4ed20f",
+        "parents": [
+          "bfd5dcdb50abf7632de41ec07cbd4648486e05b2",
+          "a0200fd1dbaa54c2c39baac013de9062d52d24c3"
+        ],
+        "date": "2019-09-06T12:07:55Z"
+      },
+      {
+        "sha": "a0200fd1dbaa54c2c39baac013de9062d52d24c3",
+        "parents": [
+          "bfd5dcdb50abf7632de41ec07cbd4648486e05b2"
+        ],
+        "date": "2019-09-06T12:07:15Z"
+      },
+      {
+        "sha": "bfd5dcdb50abf7632de41ec07cbd4648486e05b2",
+        "parents": [
+          "83d876c08eff353f21c53c47b764854649892cc3"
+        ],
+        "date": "2019-08-16T20:10:52Z"
+      },
+      {
+        "sha": "83d876c08eff353f21c53c47b764854649892cc3",
+        "parents": [
+          "8a1c045c854b1375086976e8b2c68c440352da15"
+        ],
+        "date": "2019-08-16T20:09:16Z"
+      },
+      {
+        "sha": "8a1c045c854b1375086976e8b2c68c440352da15",
+        "parents": [],
+        "date": "2019-08-16T19:39:58Z"
+      }
+    ]
+  ],
+  "result": {
+    "tip": "9037309d427c691aeaf1904533c27584e470ce6b",
+    "requests": 1,
+    "records": 22,
+    "unique": 22,
+    "duplicates": 0,
+    "nodes": [
+      {
+        "sha": "9037309d427c691aeaf1904533c27584e470ce6b",
+        "parents": [
+          "720b80dde2bcc448d08edd8745b11a389b3f8f2c",
+          "7a5041ac1cc9fa0d2c1c82636143801e715418a8"
+        ],
+        "date": "2019-09-26T16:59:55Z"
+      },
+      {
+        "sha": "720b80dde2bcc448d08edd8745b11a389b3f8f2c",
+        "parents": [
+          "5d67716d3be986f6339172fc2b9a5eb0401fd011"
+        ],
+        "date": "2019-09-26T14:24:07Z"
+      },
+      {
+        "sha": "5d67716d3be986f6339172fc2b9a5eb0401fd011",
+        "parents": [
+          "8e3e9fd10a9987dc5ab40c7fa3568ba8aa40e990",
+          "b7aca5079cb3a8e903514f6cb8b5aaaec4b13ca9"
+        ],
+        "date": "2019-09-18T16:55:37Z"
+      },
+      {
+        "sha": "8e3e9fd10a9987dc5ab40c7fa3568ba8aa40e990",
+        "parents": [
+          "386ebf7b50711912db9902da0d11bc8797dd1b11"
+        ],
+        "date": "2019-09-18T08:12:39Z"
+      },
+      {
+        "sha": "386ebf7b50711912db9902da0d11bc8797dd1b11",
+        "parents": [
+          "8ebb99b3147780daf8bc2f78f9f0a0ab55ea1ec5"
+        ],
+        "date": "2019-09-18T08:12:39Z"
+      },
+      {
+        "sha": "8ebb99b3147780daf8bc2f78f9f0a0ab55ea1ec5",
+        "parents": [
+          "f60ad478730453b638fddd3eccbe7ae80af8fbfe"
+        ],
+        "date": "2019-09-18T08:12:39Z"
+      },
+      {
+        "sha": "f60ad478730453b638fddd3eccbe7ae80af8fbfe",
+        "parents": [
+          "e159bf95842d753804da51ade2be05533f13f79f"
+        ],
+        "date": "2019-09-18T08:12:39Z"
+      },
+      {
+        "sha": "e159bf95842d753804da51ade2be05533f13f79f",
+        "parents": [
+          "6d0b0f6c95c32c4ac7797b925e714468f9f2dc6f"
+        ],
+        "date": "2019-09-18T08:12:39Z"
+      },
+      {
+        "sha": "6d0b0f6c95c32c4ac7797b925e714468f9f2dc6f",
+        "parents": [
+          "8d13055cb703d171e03df2d9924d90479034e650"
+        ],
+        "date": "2019-09-18T08:12:39Z"
+      },
+      {
+        "sha": "8d13055cb703d171e03df2d9924d90479034e650",
+        "parents": [
+          "0274d944f8fcefc0378b8fe43f9fc8c23bcb2aa9"
+        ],
+        "date": "2019-09-18T08:12:39Z"
+      },
+      {
+        "sha": "0274d944f8fcefc0378b8fe43f9fc8c23bcb2aa9",
+        "parents": [
+          "89d4d6f8ec36ca2b4ec939fbd3f8fc06ff7e3d4d"
+        ],
+        "date": "2019-09-18T08:12:39Z"
+      },
+      {
+        "sha": "89d4d6f8ec36ca2b4ec939fbd3f8fc06ff7e3d4d",
+        "parents": [
+          "ebb78a09eee27172f13a9e30c5886c60f9cbe6f1"
+        ],
+        "date": "2019-09-18T08:12:39Z"
+      },
+      {
+        "sha": "ebb78a09eee27172f13a9e30c5886c60f9cbe6f1",
+        "parents": [
+          "ec9177f8f2518090ceb472a42904e7d06b4ed20f"
+        ],
+        "date": "2019-09-18T08:12:38Z"
+      },
+      {
+        "sha": "ec9177f8f2518090ceb472a42904e7d06b4ed20f",
+        "parents": [
+          "bfd5dcdb50abf7632de41ec07cbd4648486e05b2",
+          "a0200fd1dbaa54c2c39baac013de9062d52d24c3"
+        ],
+        "date": "2019-09-06T12:07:55Z"
+      },
+      {
+        "sha": "bfd5dcdb50abf7632de41ec07cbd4648486e05b2",
+        "parents": [
+          "83d876c08eff353f21c53c47b764854649892cc3"
+        ],
+        "date": "2019-08-16T20:10:52Z"
+      },
+      {
+        "sha": "83d876c08eff353f21c53c47b764854649892cc3",
+        "parents": [
+          "8a1c045c854b1375086976e8b2c68c440352da15"
+        ],
+        "date": "2019-08-16T20:09:16Z"
+      },
+      {
+        "sha": "8a1c045c854b1375086976e8b2c68c440352da15",
+        "parents": [],
+        "date": "2019-08-16T19:39:58Z"
+      }
+    ],
+    "unvisited_records": 5,
+    "elapsed_days": 40.88885416666667,
+    "reason": "root",
+    "missing_parent": null
+  },
+  "error": null
+}
