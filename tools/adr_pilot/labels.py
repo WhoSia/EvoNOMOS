@@ -8,6 +8,8 @@ HEADING=re.compile(r' {0,3}#{1,6}(?:[ \t]|$)')
 FENCE=re.compile(r' {0,3}(`{3,}|~{3,})(.*)')
 
 def status(text):
+    # shortcut: unsupported HTML blocks are censored, not parsed as statuses.
+    if "<!--" in text or "-->" in text or re.search(r"(?im)^ {0,3}</?[a-z]",text):return None
     lines=[];fence=None
     for line in text.splitlines():
         m=FENCE.fullmatch(line)
@@ -26,7 +28,8 @@ def status(text):
             for x in lines[i+1:]:
                 if HEADING.match(x):break
                 if x.strip():block.append(x)
-            matches.append(block[0].strip().lower() if len(block)==1 else None)
+            value=re.fullmatch(r" {0,3}([a-z]+)[ \t]*",block[0],re.I) if len(block)==1 else None
+            matches.append(value[1].lower() if value else None)
         elif re.match(r' {0,3}(?:\*\*)?status(?:\*\*)?:',line,re.I):matches.append(None)
     return matches[0] if len(matches)==1 and matches[0] in KNOWN else None
 
