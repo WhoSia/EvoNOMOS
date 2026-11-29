@@ -1,0 +1,97 @@
+{
+  "repos": 8,
+  "records": 708,
+  "nodes": 355,
+  "requests": 10,
+  "unvisited": 353,
+  "horizon": 2,
+  "root": 4,
+  "capped_missing_parent": 2,
+  "prior_single_object": [
+    {
+      "repo": "ASethi93/james",
+      "previous_nodes": 1,
+      "all_match": true
+    },
+    {
+      "repo": "AYCHAIN/AYCHAIN.github.io",
+      "previous_nodes": 12,
+      "all_match": true
+    }
+  ],
+  "rows": [
+    {
+      "repo": "18F/aocourts-api",
+      "tip": "0fd8aab0c993b6e704e1e57fe696bf120c68af3d",
+      "requests": 1,
+      "records": 80,
+      "first_parent_nodes": 33,
+      "elapsed_days": 26.123055555555556,
+      "reason": "root"
+    },
+    {
+      "repo": "ADDC-IAAS-prototyping/adr-generation-tool",
+      "tip": "9037309d427c691aeaf1904533c27584e470ce6b",
+      "requests": 1,
+      "records": 22,
+      "first_parent_nodes": 17,
+      "elapsed_days": 40.88885416666667,
+      "reason": "root"
+    },
+    {
+      "repo": "AICoE/aicoe-ci",
+      "tip": "39de02af86a0d1f9dcd395fa88b858f1c6880411",
+      "requests": 1,
+      "records": 100,
+      "first_parent_nodes": 48,
+      "elapsed_days": 376.76769675925925,
+      "reason": "horizon_reached"
+    },
+    {
+      "repo": "ARMmbed/mbed-os",
+      "tip": "d723bf9e55415433e108124ee6d36337feddf1b8",
+      "requests": 1,
+      "records": 100,
+      "first_parent_nodes": 28,
+      "elapsed_days": 390.3475578703704,
+      "reason": "horizon_reached"
+    },
+    {
+      "repo": "ASethi93/james",
+      "tip": "a1d1592d6cd5194a930bbe91f5cf8ebaf9ac5aae",
+      "requests": 1,
+      "records": 1,
+      "first_parent_nodes": 1,
+      "elapsed_days": 0,
+      "reason": "root"
+    },
+    {
+      "repo": "AYCHAIN/AYCHAIN.github.io",
+      "tip": "e251ec403bef84ce4eea526aa1e4dd89d75773f2",
+      "requests": 2,
+      "records": 200,
+      "first_parent_nodes": 104,
+      "elapsed_days": 102.00170138888889,
+      "reason": "missing_parent"
+    },
+    {
+      "repo": "Abelaa/pcmt",
+      "tip": "426f97304c3a9f4fa3fb173b6af0e64d5f62306d",
+      "requests": 2,
+      "records": 200,
+      "first_parent_nodes": 119,
+      "elapsed_days": 79.79755787037037,
+      "reason": "missing_parent"
+    },
+    {
+      "repo": "AbhishekJoshi/ionic-dummy-repo",
+      "tip": "25dc2a5f37fff693545fee9ded0a05635c665e77",
+      "requests": 1,
+      "records": 5,
+      "first_parent_nodes": 5,
+      "elapsed_days": 0.027939814814814813,
+      "reason": "root"
+    }
+  ],
+  "scope": "Metadata access, no original ADR content or labels. Unvisited includes beyond horizon and other branches; not all side-branch. 365-day span in this development probe not historical eligibility; known license screens for prior two repos did not pass horizon."
+}
