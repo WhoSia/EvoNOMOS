@@ -1,0 +1,46 @@
+{
+  "status": "DEVELOPMENT_ONLY_PRESEAL",
+  "base": "7cbe7efd12b6e548cdab91054b5672869250cf9b",
+  "rationale": "A1 vs A2 currently changes both ordering and edge placement; a difference cannot isolate either factor. DRL 1991 already explicitly represents goal/alternative/claim dependencies and propagation. No representation novelty claim.",
+  "factorial": {
+    "order": [
+      "context-first",
+      "obligation-first"
+    ],
+    "edges": [
+      "register",
+      "attached"
+    ],
+    "cells": {
+      "A1": [
+        0,
+        0
+      ],
+      "A2": [
+        1,
+        1
+      ],
+      "X01": [
+        0,
+        1
+      ],
+      "X10": [
+        1,
+        0
+      ]
+    },
+    "primary": "retain existing A2−A1 composite contrast; optional exploratory 2x2 only after separate budget and preregistration; not an activated real arm",
+    "contrasts": [
+      "mean order effect = ((L10-L00)+(L11-L01))/2",
+      "mean placement effect = ((L01-L00)+(L11-L10))/2",
+      "interaction = L11-L10-L01+L00"
+    ],
+    "unknown": "For each linear contrast, take min/max over one shared y∈{0,1} per decision after averaging declared models, then equal organization weight."
+  },
+  "format_probe": {
+    "status": "new separate diagnostic, does not retroactively pass failed /license gate",
+    "selection": "same ten fixed current-tip candidate paths in ASethi93/james and AYCHAIN/AYCHAIN.github.io from 8bb7b032, all eight development owners permanently excluded; no replacement",
+    "gate": "Exact commit→tree; match pinned root license file and prior blob; identify any license/copying/notice/copyright/third-party files at ancestors of each selected path; if additional or ambiguous terms, skip affected path. Verify each candidate blob SHA; no text retained or copied, only status parser coverage and format counts. Recognizable root license marker is a screening condition, not legal verification; do not read if ambiguous.",
+    "scope": "Current-tip formatting only, not historical outcome labels, not actual calibration or evaluation. Do not infer prevalence; no future transition or model reader. Explicitly separate from earlier failed preseal."
+  }
+}
