@@ -1,0 +1,16 @@
+[
+  {
+    "repo": "ASethi93/james",
+    "tip": "a1d1592d6cd5194a930bbe91f5cf8ebaf9ac5aae",
+    "expected": "Apache-2.0",
+    "screen_pass": false,
+    "reason": "INVALID_ARGUMENT: Error code: INVALID_ARGUMENT; Error: HTTPError: 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint. (Response: None)"
+  },
+  {
+    "repo": "AYCHAIN/AYCHAIN.github.io",
+    "tip": "e251ec403bef84ce4eea526aa1e4dd89d75773f2",
+    "expected": "MIT",
+    "screen_pass": false,
+    "reason": "INVALID_ARGUMENT: Error code: INVALID_ARGUMENT; Error: HTTPError: 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint. (Response: None)"
+  }
+]
