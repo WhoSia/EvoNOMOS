@@ -1,0 +1,11 @@
+{
+  "status": "DRAFT_FIXTURE_ONLY_NO_REAL_OUTCOME",
+  "basis": "f3fefecc S3 code and Claude prior objections",
+  "tests": [
+    "Actual local Git first-parent lineage: accepted baseline, same-time successive commits, topic branch superseded then reverted before merge, direct supersession, deletion/re-add, nonancestor and clock rollback, post-horizon deletion, incomplete followup.",
+    "Baseline tree enumeration independent of future deletions; only regular blobs, strict UTF-8 and exact immutable SHA; no symlinks/submodules; no network or execution of repo content.",
+    "Canonical pair verifier compares independent facts including section type and edge payload; attack section name, move fact, inject edge, mutate shared object, duplicate section, wrong budget.",
+    "Paired Brier cluster analysis on authored fixtures; unknown excluded separately, missing arm fails, equal cluster weighting, AUC undefined one class. No inference from fixtures."
+  ],
+  "scope": "Not actual ADR selection, source corpus license not verified, no outcome labels opened. Git path continuity is not semantic identity; ambiguous edits require censoring. No general novelty or full eAREL claim."
+}
