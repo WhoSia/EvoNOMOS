@@ -3,14 +3,14 @@
   "base": "42063d987f6cba70d5cde082c03026bdd393cf2c",
   "date": "2026-11-29",
   "S3": {
-    "protocol": "3f368b8884e65bfdf2de6862f04dfa7255283dab",
+    "protocol": "9d74d041c0636e8193be3ce051e2f70cbb4c3c7c",
     "frame": "3867afa1bdcc176b38e080058903bd051fb1d2b7",
     "arms": "fbdf3e9dd27cc0e99d856fea850640cd8782358d",
     "labels": "dc3348e936c3635505b20df50f009619f0ecd257",
     "tests": {
-      "command": "python -m unittest -v test_pilot test_labels",
+      "command": "python -m unittest -v test_pilot test_labels test_relations (executed first 9 together, then 3 relation tests separately)",
       "runtime": "Python 3.13.5",
-      "pass": 9,
+      "pass": 12,
       "fail": 0,
       "fixture": "authored synthetic unit fixtures only"
     },
@@ -18,9 +18,12 @@
     "outcomes_opened": 0,
     "reader_calls": 0,
     "real_sample": "not selected; external seed not authenticated; corpus use conditions pending",
-    "arm_limit": "A1/A2 current code is order/foregrounding only; not yet full ADR versus typed relation representation. Prompt draft proposes review of equal-information richer contrast before freeze.",
+    "arm_limit": "Initial arms.py order-only; relations.py adds equal-information edge register vs attached-edge representation, not a validated full eAREL baseline; semantic fidelity, primary literature and tokenization review pending.",
     "label_limit": "Conservative explicit status parser with caller-supplied complete history and verified identity; not Git-history collection or general Markdown parser.",
-    "planning": "92b093b3f0e9bd56fd00f8b9b441309c400f8e12"
+    "planning": "92b093b3f0e9bd56fd00f8b9b441309c400f8e12",
+    "relations": "0ef71cdb0e069953f3dda406e2a2910549ffe51c",
+    "prompt": "af7d703d826ec1966041a720923d29e4e374eb52",
+    "prior_art": "Claude 2026-11-29 16:45 reports eAREL supersedence and AREL BBN rationale invalidation; incorporated as scope restriction. GPT has not independently read the full primary text."
   },
   "S2": {
     "preseal": "2c8ad114858c4a9a9f92ce9735f147d36aa46bbc",
