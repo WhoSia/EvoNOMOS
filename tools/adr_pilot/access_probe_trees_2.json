@@ -1,0 +1,257 @@
+[
+  {
+    "repo": "ASethi93/james",
+    "tip": "a1d1592d6cd5194a930bbe91f5cf8ebaf9ac5aae",
+    "tree_sha": "a1d1592d6cd5194a930bbe91f5cf8ebaf9ac5aae",
+    "tree_complete": true,
+    "tree_entries": 12292,
+    "regular_candidate_count": 45,
+    "candidate_paths": [
+      {
+        "path": "src/adr/0001-record-architecture-decisions.md",
+        "blob": "fa8e0c10faeefb17b2f5e914866f975fc9319e2a"
+      },
+      {
+        "path": "src/adr/0002-make-taskmanager-distributed.md",
+        "blob": "a13c62d52a0a785a86704dcbc66980b30dfcf350"
+      },
+      {
+        "path": "src/adr/0003-distributed-workqueue.md",
+        "blob": "7bf3337df101da0f20a7bde7c2014f9095868c19"
+      },
+      {
+        "path": "src/adr/0004-distributed-tasks-listing.md",
+        "blob": "a9dc089d6dc14594e11a439ec157da5a6808afa9"
+      },
+      {
+        "path": "src/adr/0005-distributed-task-termination-ackowledgement.md",
+        "blob": "f125b8aca580163a2a81e2944a98db3ba2bd92b6"
+      },
+      {
+        "path": "src/adr/0006-task-serialization.md",
+        "blob": "7530b0d1306ac4dee1106f4b171cf4877c497f9a"
+      },
+      {
+        "path": "src/adr/0007-distributed-task-cancellation.md",
+        "blob": "784dd5b6fe8196086f7dc9ddb8afd5ea8bdff3cb"
+      },
+      {
+        "path": "src/adr/0008-distributed-task-await.md",
+        "blob": "2f7e1c0b2ba8138fc46b19e75c7a786324753564"
+      },
+      {
+        "path": "src/adr/0009-disable-elasticsearch-dynamic-mapping.md",
+        "blob": "5d75a43646430b47b5ca45bf55f78919f0de0dde"
+      },
+      {
+        "path": "src/adr/0009-java-11-migration.md",
+        "blob": "593890505935b7421b2a12d1e7a247d16a03eec8"
+      },
+      {
+        "path": "src/adr/0010-enable-elasticsearch-routing.md",
+        "blob": "b74f45844f1febb59603621ce4196909f6a1c506"
+      },
+      {
+        "path": "src/adr/0011-remove-elasticsearch-document-source.md",
+        "blob": "30882f355029a72f6d519d2279499a29e1ce6951"
+      },
+      {
+        "path": "src/adr/0012-jmap-partial-reads.md",
+        "blob": "ef945b67eae7ba7a05acf53116cb0684a54c6d73"
+      },
+      {
+        "path": "src/adr/0013-precompute-jmap-preview.md",
+        "blob": "8a1092ff8fc02f326fcbb574a9a318064256d301"
+      },
+      {
+        "path": "src/adr/0014-blobstore-storage-policies.md",
+        "blob": "655b1ebfffb4f42ce309fb0df9c84c6c24c3b0ef"
+      },
+      {
+        "path": "src/adr/0015-objectstorage-blobid-list.md",
+        "blob": "ef1523b1b8fed469042b828fdf195db0669afdd9"
+      },
+      {
+        "path": "src/adr/0016-distributed-workqueue.md",
+        "blob": "f2db6b9a60dd6fae67d8065f54f43b064dc49a2e"
+      },
+      {
+        "path": "src/adr/0017-file-mail-queue-deprecation.md",
+        "blob": "aba7396cfec5f6637891c69e2958d3f3e7834aa9"
+      },
+      {
+        "path": "src/adr/0018-jmap-new-specs.md",
+        "blob": "3a125d80def07e76f9dfae50365a9601b5a90688"
+      },
+      {
+        "path": "src/adr/0019-reactor-netty-adoption.md",
+        "blob": "3f7805647c70e4d6e5360ccbbf526727802e0fbb"
+      },
+      {
+        "path": "src/adr/0020-cassandra-mailbox-object-consistency.md",
+        "blob": "559e2a44208f4307a1709b4d7a554bd00936c128"
+      },
+      {
+        "path": "src/adr/0021-cassandra-acl-inconsistency.md",
+        "blob": "60922de5fe92fa0138f46108154dd2316f1fd098"
+      },
+      {
+        "path": "src/adr/0022-cassandra-message-inconsistency.md",
+        "blob": "7a83d55065f846de2989a38b7c3964c53bc2cb29"
+      },
+      {
+        "path": "src/adr/0023-cassandra-mailbox-counters-inconsistencies.md",
+        "blob": "0ca1195b204ffb6f30c79c627ccff2413f30699c"
+      },
+      {
+        "path": "src/adr/0024-polyglot-strategy.md",
+        "blob": "fac483e0432f42c20d8ab9f7034085bdacef86ff"
+      },
+      {
+        "path": "src/adr/0025-cassandra-blob-store-cache.md",
+        "blob": "40a25f1368841e6f7d4a816592e806299132362c"
+      },
+      {
+        "path": "src/adr/0026-removing-configured-additional-mailboxListeners.md",
+        "blob": "5eefb81c0bdadc75859343cb321a239e31f854c9"
+      },
+      {
+        "path": "src/adr/0027-eventBus-error-handling-upon-dispatch.md",
+        "blob": "bdb36fff2f05e58ba694825d8228d3050a8ddcf1"
+      },
+      {
+        "path": "src/adr/0028-Recompute-mailbox-quotas.md",
+        "blob": "16182cdf93fb3dd7073fa14a30804d424780eac0"
+      },
+      {
+        "path": "src/adr/0029-Cassandra-mailbox-deletion-cleanup.md",
+        "blob": "d97e3cd44f050ef2257dc97bbe8bcd3f3855d526"
+      },
+      {
+        "path": "src/adr/0030-separate-attachment-content-and-metadata.md",
+        "blob": "704d6037d648b988771a0a0560842bb47885940c"
+      },
+      {
+        "path": "src/adr/0031-distributed-mail-queue.md",
+        "blob": "42c6691e6dcff4335219a598a5aea847f2e8f7db"
+      },
+      {
+        "path": "src/adr/0032-distributed-mail-queue-cleanup.md",
+        "blob": "5f2202f2acbf107feb6d312489c0f7b9f3050590"
+      },
+      {
+        "path": "src/adr/0033-use-scala-in-event-sourcing-modules.md",
+        "blob": "12b619b1ebfa7d967e702d6954932307cd38c9a5"
+      },
+      {
+        "path": "src/adr/0034-mailbox-api-visibility-and-usage.md",
+        "blob": "79b11178702122535eb4a3cd20ba5c24089a40e6"
+      },
+      {
+        "path": "src/adr/0035-distributed-listeners-configuration.md",
+        "blob": "120e7ad10e7af1c932b6e490a56d31479fc0c5cc"
+      },
+      {
+        "path": "src/adr/0036-against-use-of-conditional-statements-in-guice-modules.md",
+        "blob": "55307e74787e2e0d00bc5283bb8ff4dfe1d18e38"
+      },
+      {
+        "path": "src/adr/0037-eventbus.md",
+        "blob": "f52b9f86c410bd20fb1ae363387f91fc62eab361"
+      },
+      {
+        "path": "src/adr/0038-distributed-eventbus.md",
+        "blob": "cb02ac61ae6a8bc3bfcec57daa90ca1497a2df4d"
+      },
+      {
+        "path": "src/adr/0039-distributed-blob-garbage-collector.md",
+        "blob": "d2bcca15a3042544c67bc6111a7ccd100454cc45"
+      },
+      {
+        "path": "src/adr/0040-quality-levels-definitions.md",
+        "blob": "a4aad522fd35441b6782c157eb545df65cd74c3d"
+      },
+      {
+        "path": "src/adr/0041-replace-jcloud-with-s3.md",
+        "blob": "7c382203285c34de4945b013b60d5ebce168185a"
+      },
+      {
+        "path": "src/adr/0042-applicative-read-repairs.md",
+        "blob": "3f5bc584b22a8113c258fc3cc8fd93b85db2ad6a"
+      },
+      {
+        "path": "src/adr/0042-james-cli-based-on-webadmin.md",
+        "blob": "3f09f11984a04df3afe5b96020022de581e0188c"
+      },
+      {
+        "path": "src/adr/0043-avoid-elasticsearch-on-critical-reads.md",
+        "blob": "c2e1b7d841c6b39d72760f3a3d265a913dfb35d2"
+      }
+    ],
+    "scope": "path-only; not ADR eligibility"
+  },
+  {
+    "repo": "AYCHAIN/AYCHAIN.github.io",
+    "tip": "e251ec403bef84ce4eea526aa1e4dd89d75773f2",
+    "tree_sha": "e251ec403bef84ce4eea526aa1e4dd89d75773f2",
+    "tree_complete": true,
+    "tree_entries": 456,
+    "regular_candidate_count": 7,
+    "candidate_paths": [
+      {
+        "path": "docs/ADR/adr-000-what-is-an-ADR.md",
+        "blob": "fbc71024aa86a658aa6d92b73ed0016d0351d18d"
+      },
+      {
+        "path": "docs/ADR/adr-001-tools-and-methodologies.md",
+        "blob": "cdc1c745af876fce012abc27d75e3cb09e5efe26"
+      },
+      {
+        "path": "docs/ADR/adr-002-css-structure.md",
+        "blob": "46f7c1f5d169cebec0c5e527f41e40645a59bc84"
+      },
+      {
+        "path": "docs/ADR/adr-003-store-connector-container-component.md",
+        "blob": "057f5d916aa9c6c53d5da6775352f91c1c415840"
+      },
+      {
+        "path": "docs/ADR/adr-004-domain.md",
+        "blob": "407904607d05d430bd59d5ba12f34b47948a0c5a"
+      },
+      {
+        "path": "docs/ADR/adr-005-substeps-list.md",
+        "blob": "a5ec950f7825fc9e4bca37b6cfa13dd78aa1935c"
+      },
+      {
+        "path": "docs/ADR/adr-006-handling-plural-i18n.md",
+        "blob": "61c948c697a82e2802ce3840998e418795576400"
+      }
+    ],
+    "scope": "path-only; not ADR eligibility"
+  },
+  {
+    "repo": "Abelaa/pcmt",
+    "tip": "426f97304c3a9f4fa3fb173b6af0e64d5f62306d",
+    "tree_sha": "426f97304c3a9f4fa3fb173b6af0e64d5f62306d",
+    "tree_complete": true,
+    "tree_entries": 1587,
+    "regular_candidate_count": 0,
+    "candidate_paths": [],
+    "scope": "path-only; not ADR eligibility"
+  },
+  {
+    "repo": "AbhishekJoshi/ionic-dummy-repo",
+    "tip": "25dc2a5f37fff693545fee9ded0a05635c665e77",
+    "tree_sha": "25dc2a5f37fff693545fee9ded0a05635c665e77",
+    "tree_complete": true,
+    "tree_entries": 195,
+    "regular_candidate_count": 1,
+    "candidate_paths": [
+      {
+        "path": "@docs/adr/ADR-001.md",
+        "blob": "34c82d8ef85ace3c6c35d320da38723d9053d0ba"
+      }
+    ],
+    "scope": "path-only; not ADR eligibility"
+  }
+]
