@@ -1,0 +1,6 @@
+{
+  "status": "DISJOINT_DEVELOPMENT_METADATA_ONLY",
+  "selection": "Exactly the two previously verified horizon-reached development repos from e378b498; baseline is first verified first-parent node backwards from tip with elapsed >=365 days; end is frozen tip. No replacement.",
+  "queries": "Commit object→exact tree SHA→recursive tree, at baseline and tip. Enumerate same regular file path rule; no ADR blob text. Compare path sets and blob identities only, classify baseline-only, endpoint-only, persistent same or different blob. No semantic change or supersession inference; no outcome labels. Root and nested license/notice paths presence only; no permission inference.",
+  "purpose": "Quantify endpoint-survivorship error and baseline candidate availability, not event prevalence. Same owners excluded from all evaluation. No future label or reader call."
+}
