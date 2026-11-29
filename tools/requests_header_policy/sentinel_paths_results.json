@@ -1,0 +1,23 @@
+{
+  "rows": [
+    {
+      "first_edit": "setstate",
+      "observations": 72,
+      "goal_failures_before_whitelist": 18,
+      "protected_failures_before_whitelist": 0
+    },
+    {
+      "first_edit": "getstate",
+      "observations": 72,
+      "goal_failures_before_whitelist": 18,
+      "protected_failures_before_whitelist": 0
+    },
+    {
+      "first_edit": "normalize",
+      "observations": 72,
+      "goal_failures_before_whitelist": 18,
+      "protected_failures_before_whitelist": 0
+    }
+  ],
+  "scope": "Three correction-first intermediate snapshots tested on original finite observers. W-first fails; atomic two-edit releases have no intermediate snapshot by definition, not a tested live migration. Explicit None extra probes not a preexisting prefix obligation."
+}
