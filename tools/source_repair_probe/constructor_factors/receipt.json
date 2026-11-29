@@ -79,7 +79,21 @@
     "budget": 3,
     "without_mul": "1/9",
     "with_mul": "25/81",
-    "distribution": "uniform ordered operation grid, independent two-step draws, not observed usage"
+    "distribution": "uniform ordered operation grid, independent two-step draws, not observed usage",
+    "conditional_formula": {
+      "site_weight": "q = sum of probabilities of operation labels whose constructor site is covered",
+      "iid_two_step": "q^2 if draws independent with same marginal",
+      "repeat_same_operation": "q if exactly the same operation is repeated",
+      "uniform_budget_three": {
+        "iid_with_mul": "25/81",
+        "iid_without_mul": "1/9",
+        "iid_ratio": "25/9",
+        "repeat_with_mul": "5/9",
+        "repeat_without_mul": "1/3",
+        "repeat_ratio": "5/3"
+      },
+      "counterweight": "If all mass is on a non-mul site, a budget covering it retains everything regardless of mul. Ranking depends on operation weights and joint history distribution; no usage distribution or universal mul priority."
+    }
   },
   "archive": {
     "url": "https://drive.google.com/file/d/1E2urj1r2CJiz0GTLBegSHHDJ1LGS8szi/view",
@@ -103,7 +117,13 @@
     "All-rights reachability count is grammar-specific, monotone single-unit source snapshot edits; not rolling deployment.",
     "Classical CSP and graph baseline tie; strong shared application mixin ties on same contract. No novel theorem or generic SOLID superiority.",
     "Only uniform grid retention, no production workload, no actual human labor estimate.",
-    "Original dateutil source is not redistributed; install pinned package and run in ordinary Python without -O."
+    "Original dateutil source is not redistributed; install pinned package and run in ordinary Python without -O.",
+    "Independent transfer did not apply the same extractor unchanged: dateutil required a mechanism-specific AST rule. Equal-information classical alternatives tied."
   ],
-  "github": "Exact local executed Python and exposure JSON Git blob SHA match; commits individually checked for WhoSia author and committer. No Actions or bot."
+  "github": "Exact local executed Python and exposure JSON Git blob SHA match; commits individually checked for WhoSia author and committer. No Actions or bot.",
+  "independent_replay_report": {
+    "source": "https://app.notion.com/p/425ef561cf9281e6ba0fc643244a54ec",
+    "attribution": "Claude reported six result hashes matched in separate environment on 2026-11-28. GPT has not independently accessed Claude's scratchpad.",
+    "commands_order": "run and history must produce their JSON files before paths and exposure. See local README."
+  }
 }
