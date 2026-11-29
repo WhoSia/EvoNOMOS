@@ -1,0 +1,74 @@
+[
+  {
+    "repo": "18F/aocourts-api",
+    "tip": "0fd8aab0c993b6e704e1e57fe696bf120c68af3d",
+    "tree_sha": "0fd8aab0c993b6e704e1e57fe696bf120c68af3d",
+    "tree_complete": true,
+    "tree_entries": 119,
+    "regular_candidate_count": 3,
+    "candidate_paths": [
+      {
+        "path": "doc/adr/0001-cloud-dot-gov.md",
+        "blob": "56df5fe976533745b909ec9e0cd26378d05c23ee"
+      },
+      {
+        "path": "doc/adr/0002-graphql.md",
+        "blob": "96834b7302e2b75c21825e782baa31f4bae8b067"
+      },
+      {
+        "path": "doc/adr/0003-python.md",
+        "blob": "f14138f9524c8d4f3983e6ad7141f14d239b3eb9"
+      }
+    ],
+    "scope": "path-only; not ADR eligibility"
+  },
+  {
+    "repo": "ADDC-IAAS-prototyping/adr-generation-tool",
+    "tip": "9037309d427c691aeaf1904533c27584e470ce6b",
+    "tree_sha": "9037309d427c691aeaf1904533c27584e470ce6b",
+    "tree_complete": true,
+    "tree_entries": 54,
+    "regular_candidate_count": 1,
+    "candidate_paths": [
+      {
+        "path": "service-mesh-patterns/doc/architecture/decisions/0001-record-architecture-decisions.md",
+        "blob": "c4601beba5b8d401c42d4019d19c95da8f785144"
+      }
+    ],
+    "scope": "path-only; not ADR eligibility"
+  },
+  {
+    "repo": "AICoE/aicoe-ci",
+    "tip": "39de02af86a0d1f9dcd395fa88b858f1c6880411",
+    "tree_sha": "39de02af86a0d1f9dcd395fa88b858f1c6880411",
+    "tree_complete": true,
+    "tree_entries": 181,
+    "regular_candidate_count": 2,
+    "candidate_paths": [
+      {
+        "path": "docs/adr/0000-use-markdown-architectural-decision-records.md",
+        "blob": "cf9e91e4ef47bfb4d658e4c6696d7848c67dc350"
+      },
+      {
+        "path": "docs/adr/0001-use-gpl3-as-license.md",
+        "blob": "5c9f9562e8c1c09755a7b46ae30f6b069762525a"
+      }
+    ],
+    "scope": "path-only; not ADR eligibility"
+  },
+  {
+    "repo": "ARMmbed/mbed-os",
+    "tip": "d723bf9e55415433e108124ee6d36337feddf1b8",
+    "tree_sha": "d723bf9e55415433e108124ee6d36337feddf1b8",
+    "tree_complete": true,
+    "tree_entries": 23665,
+    "regular_candidate_count": 1,
+    "candidate_paths": [
+      {
+        "path": "docs/adr/0001_cmsis_component_source_structure_recommendations.md",
+        "blob": "a41b3a6a4ab6d59f2fdc2a6b52b0e9b5c8305809"
+      }
+    ],
+    "scope": "path-only; not ADR eligibility"
+  }
+]
