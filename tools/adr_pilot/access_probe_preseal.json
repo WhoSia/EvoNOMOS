@@ -1,0 +1,9 @@
+{
+  "status": "DEVELOPMENT_ACCESS_PROBE_ONLY",
+  "source_commit": "771b167c3b89c38cb0563184331b0bb0494685f8",
+  "selection": "First eight distinct owner prefixes in case-sensitive sorted repository metadata filenames, decode doubled hyphens as literal hyphen and single separator between owner/repo; malformed names recorded; no replacement for unavailable or unlicensed repositories.",
+  "queries": "Public repository metadata, declared SPDX, fork/archival/default branch, immutable tip and complete tree at tip. No per-repository corpus JSON, no ADR text, no future labels or historical outcome. Only path candidate counts using frozen frame.py naming rule. Current tip is access probe, not historical baseline.",
+  "license": "Known SPDX identifier is a screen only, not legal proof of coverage. No source content retrieved or redistributed in this probe.",
+  "disjointness": "Exclude all eight selected owners and any known shared provenance from later evaluation; not a sample of prevalence, not random calibration.",
+  "stop": "No real calibration/holdout label collection until review and external seed gate; no refill after failures. Record all attrition."
+}
