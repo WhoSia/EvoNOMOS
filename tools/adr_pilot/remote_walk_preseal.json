@@ -1,0 +1,16 @@
+{
+  "status": "DEVELOPMENT_FIRST_PARENT_ACCESS_ONLY",
+  "selection": [
+    {
+      "repo": "ASethi93/james",
+      "tip": "a1d1592d6cd5194a930bbe91f5cf8ebaf9ac5aae"
+    },
+    {
+      "repo": "AYCHAIN/AYCHAIN.github.io",
+      "tip": "e251ec403bef84ce4eea526aa1e4dd89d75773f2"
+    }
+  ],
+  "method": "For each fixed tip read Git object commit metadata only, follow parents[0], at most 12 nodes inclusive tip; stop at root, date rollback, malformed response or first commit at least 365*86400 seconds older than tip. No refill. Record only SHA, parents and commit clock; do not read commit messages, diffs, ADR blobs, or outcome labels. Owner excluded from future evaluation.",
+  "scope": "Remote metadata availability and horizon feasibility, not actual baseline eligibility or calibration; license gate still failed for content. Commit time is recorded proxy. No external seed, no actual evaluation.",
+  "endpoint": "https://api.github.com/repos/{repo}/git/commits/{sha}"
+}
