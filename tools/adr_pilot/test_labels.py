@@ -17,7 +17,7 @@ class Labels(unittest.TestCase):
     def test_markdown_forms(self):
         for text in ['**Status:** Accepted','**Status**: Accepted','Status: **Accepted**','## Status\n\nAccepted\n\n## Context\nA choice']:
             self.assertEqual(status(text),'accepted',text)
-        for text in ['    Status: Superseded','````\n~~~\nStatus: Superseded\n````','## Status\nAccepted\nSuperseded','Status: Accepted\nStatus: Accepted / Superseded']:
+        for text in ['    Status: Superseded','## Status\n    Superseded','<!--\nStatus: Superseded\n-->','intro <!--\nStatus: Superseded\n-->','<pre>\nStatus: Superseded\n</pre>','````\n~~~\nStatus: Superseded\n````','## Status\nAccepted\nSuperseded','Status: Accepted\nStatus: Accepted / Superseded']:
             self.assertIsNone(status(text),text)
     def test_boundary(self):
         self.assertEqual(label(B,[row('2024-12-31','Status: Accepted'),row('2024-12-31','Status: Superseded')]),'positive')
