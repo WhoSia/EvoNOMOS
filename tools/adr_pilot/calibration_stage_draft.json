@@ -1,0 +1,26 @@
+{
+  "status": "DRAFT_PRESEAL_FOR_REVIEW_NOT_ACTIVATED",
+  "stages": [
+    {
+      "name": "eligibility_and_freeze",
+      "rule": "Resolve corpus and per-source terms, eligible baseline-only scope, identity, full historic metadata coverage, org/fork clustering, external authenticated seed, fixed finite access budget and independent selection before reading labels. No replacement based on outcomes. Exclude eight prior development owners."
+    },
+    {
+      "name": "disjoint_calibration",
+      "rule": "Only designated calibration cluster labels may be opened after manifest/split freeze. Record baseline eligibility separately from future censoring. For each calibration cluster record eligible N, explicit positive P, explicit negative N-P-U, unknown U, reason counts and observed-size distribution. Report complete-case prevalence and sharp all-eligible prevalence bounds P/N to (P+U)/N, both cluster weighted and raw descriptive. Estimate within-cluster positive dependence only when identified, no fitted ICC for sparse data. Record actual eligible clusters and reader availability."
+    },
+    {
+      "name": "calibration_prediction",
+      "rule": "If two genuinely isolated reader families and same-payload extraction verified, obtain calibration-only paired predictions to estimate variance; preserve failures, missing calls and unknown outcomes. Freeze constant reference probability from calibration with weighting, do not use evaluation outcomes to choose it. No final size from prevalence alone."
+    },
+    {
+      "name": "freeze_evaluation",
+      "rule": "Use empirical calibration uncertainty to fix clinically irrelevant term avoided: minimum practically meaningful skill improvement, paired variance scenario, positive cluster floor and cluster count, finite sample method, multiplicity, and treatment of censoring. If insufficient clusters/events, stop or report feasibility only, no adaptive replenishment."
+    },
+    {
+      "name": "evaluation",
+      "rule": "Never open evaluation outcomes before frozen predicted payloads and external time receipt. Outcome join once. No general architecture or human claim."
+    }
+  ],
+  "blockers": "No authenticated seed, no two isolated reader sessions, license/semantic review pending; no actual calibration selection or labels. Claude reports external beacon/API access unavailable in his environment."
+}
