@@ -1,0 +1,49 @@
+{
+  "status": "S3_LOCAL_NATIVE_FIXTURE_AUDIT_PASS_REAL_PILOT_HOLD",
+  "base": "f3fefeccf7a6b29c94542ee352206eaecab801c7",
+  "preseal": "880c979aa43691228608a50700fdc3fa7ed81fb0",
+  "runtime": {
+    "python": "3.13.5",
+    "git": "2.47.3",
+    "command": "python -m unittest -q test_pilot test_labels test_relations test_history test_scoring test_seal",
+    "unique_tests": 29,
+    "pass": 29,
+    "fail": 0,
+    "local_seconds": 0.6,
+    "local_git_fixtures": true,
+    "real_outcomes": 0,
+    "reader_calls": 0
+  },
+  "verified_source_blobs": {
+    "arms.py": "16000e3c9c5aa4018d58ee6c53f4f4805cb822db",
+    "frame.py": "ce4a1a61f61dba893722f380fb30dea68be0ee94",
+    "history.py": "30099ab0f6944aee07bef0412be1b31809568194",
+    "labels.py": "224ccbe33037bf4e0fa1b19ddf2ec36d676939be",
+    "relations.py": "c70c6f145a0ffe33f1949db7a189844448fd21bb",
+    "scoring.py": "d5cbba6cb18e4bdb2e7b8858e0a0c731a4a9d345",
+    "seal.py": "d5def4dee2cfc4d336752a047581697235727b7f",
+    "test_history.py": "5e5104f693a37ec102e97db51efef15c582aa209",
+    "test_labels.py": "b5abc2c9222e140fae73986e6b56293cd68c2079",
+    "test_pilot.py": "74f5438391ba485a692f43aa1526d1eda1773926",
+    "test_relations.py": "2491ad2ea6110013d00cea95aea0d7de80145ca4",
+    "test_scoring.py": "f682dae80f90b94b966aaa22d94505d0d6e709f7",
+    "test_seal.py": "a40c54950eb9695b6853b08cb4a8d9e4d73982c4"
+  },
+  "findings": {
+    "history": "Actual authored local Git repository, seven tests; first-parent integration order, same-time boundary, topic branch nonancestor, missing path, clock rollback, post-horizon deletion, symlink and immutable SHA checks. Git clock is proxy and path continuity not semantic identity.",
+    "relations": "Previously reproduced cross-arm edge alias and acceptance of arbitrary section headings. Now independent copies and exact canonical reconstruction reject altered section/category/order/edges; source completeness and semantic correctness remain unverified.",
+    "status": "Narrow inline and heading explicit fields; unsupported HTML/comment/indented code and ambiguous statuses censored, no link-only outcomes.",
+    "scoring": "Equal organization weight, paired Brier A2−A1, complete-case and sharp full-frame binary unknown-label bounds. All expected model/arm predictions required even for unknown labels. AUC pooled descriptive, undefined single class. Authored fixture three decisions/two clusters: complete case −.26, full frame [−.26,.04]; no observed performance.",
+    "seal": "Independent manifest/model/prediction digest before label join, rejects mutation, cannot establish chronological custody without externally timestamped receipt and isolation.",
+    "corpus": "Pinned public README explicitly says actual ADRs absent and original license governs reuse. Metadata license not resolved; no per-repo JSON contents or real labels opened."
+  },
+  "protocol": "c8ba567b7f6fda197c297d6b3a4d6b7387347b2e",
+  "blockers": [
+    "Actual external seed verification and independent outcome-neutral manifest not sealed.",
+    "Real source retrieval/license, historic path identity and eligible baseline screening not validated.",
+    "Semantic fact/edge completeness, eAREL fidelity, actual model/token limits and contamination tests still pending.",
+    "No calibrated real event prevalence or cluster variance, no interval inference or independent human adjudicator.",
+    "No new external fulltext or separate Drive archive. All authored fixture code committed; ephemeral test Git repositories not retained."
+  ],
+  "stage": "P44 RUNNING / S3 DRAFT LOCAL FIXTURES PASS / F38 OPEN/0 / C5 HOLD / LAW-R2 HOLD / Paper B HOLD"
+}
