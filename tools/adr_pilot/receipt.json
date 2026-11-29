@@ -1,0 +1,46 @@
+{
+  "status": "PROTOCOL_DRAFT_IMPLEMENTED_LOCAL_TESTS_PASS_REAL_PILOT_HOLD",
+  "base": "42063d987f6cba70d5cde082c03026bdd393cf2c",
+  "date": "2026-11-29",
+  "S3": {
+    "protocol": "3f368b8884e65bfdf2de6862f04dfa7255283dab",
+    "frame": "3867afa1bdcc176b38e080058903bd051fb1d2b7",
+    "arms": "fbdf3e9dd27cc0e99d856fea850640cd8782358d",
+    "labels": "dc3348e936c3635505b20df50f009619f0ecd257",
+    "tests": {
+      "command": "python -m unittest -v test_pilot test_labels",
+      "runtime": "Python 3.13.5",
+      "pass": 9,
+      "fail": 0,
+      "fixture": "authored synthetic unit fixtures only"
+    },
+    "corpus": "5b8f7bd12a537a2bc7e58accc6b747d1175202f0",
+    "outcomes_opened": 0,
+    "reader_calls": 0,
+    "real_sample": "not selected; external seed not authenticated; corpus use conditions pending",
+    "arm_limit": "A1/A2 current code is order/foregrounding only; not yet full ADR versus typed relation representation. Prompt draft proposes review of equal-information richer contrast before freeze.",
+    "label_limit": "Conservative explicit status parser with caller-supplied complete history and verified identity; not Git-history collection or general Markdown parser.",
+    "planning": "92b093b3f0e9bd56fd00f8b9b441309c400f8e12"
+  },
+  "S2": {
+    "preseal": "2c8ad114858c4a9a9f92ce9735f147d36aa46bbc",
+    "runner": "026a4d50d6211a35692b649e6dfd9443d4005647",
+    "results": "d0fb2b5d8e6cd4bd8ba96d11501009285e9abc67",
+    "paths": "8ada7b734a1e131a3c8f05ecb83756813b7da86d",
+    "native": "Requests 2.32.5 four pinned Git blobs exactly matched, isolated subprocesses, locally generated pickle only. Five arms ×72 main and ×8 extra selected observer observations; 216 correction-first intermediate observations; all selected legacy comparisons zero mismatch.",
+    "interpretation": "Setter or normalized accessor satisfies both selected contracts; getter-only fails explicit None. Three correction-first paths pass original protection; atomic edit bypasses intermediate by definition, no live rollout. Original capture implementation in new runner uses same finite header declarations but not general equivalence to previous helper."
+  },
+  "S1": "5705058c074a3774441c2ae8009734efd4394175",
+  "S4": {
+    "dateutil": "f93f906f36f0d1e7ac852a472aac6af46f9a6f84",
+    "replay_readme": "a25088752531f49a1a39ac91cbaefe305b8af58a",
+    "scope": "Claude separately reported matching six dateutil result hashes; not direct access to Claude runtime."
+  },
+  "blockers": [
+    "S3 real frame, actual Git-history provenance, license, semantic fact completeness, independent reader settings and contamination checks not validated.",
+    "Historical calibration closed; no new cohort and no independent human adjudicator.",
+    "No live deployment, full library regression or new general law.",
+    "Drive archive for this turn not uploaded; no new paper fulltext acquisition."
+  ],
+  "stage": "P44 RUNNING; F38 OPEN/0 and independent-human route BLOCK; C5/LAW-R2 HOLD; Paper B HOLD"
+}
