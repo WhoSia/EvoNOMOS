@@ -1,0 +1,51 @@
+{
+  "repo": "ARMmbed/mbed-os",
+  "span_days": 390.3475578703704,
+  "snapshots": [
+    {
+      "sha": "b3a5d6a473380e78e3db49890082879d0ef6b6a3",
+      "tree": "30f49743e35600845bdaa6703b908e4ffecd7929",
+      "clock": "2023-09-14T09:23:48Z",
+      "tree_entries": 23659,
+      "candidates": [
+        {
+          "path": "docs/adr/0001_cmsis_component_source_structure_recommendations.md",
+          "blob": "a41b3a6a4ab6d59f2fdc2a6b52b0e9b5c8305809"
+        }
+      ],
+      "applicable_license_name_candidates": [
+        {
+          "path": "LICENSE.md",
+          "blob": "888613a6afd394797d183654a9c5b3d43093f611"
+        }
+      ]
+    },
+    {
+      "sha": "d723bf9e55415433e108124ee6d36337feddf1b8",
+      "tree": "ff1993697cd3da5f1467a78a61245c6734e0b449",
+      "clock": "2024-10-08T17:44:17Z",
+      "tree_entries": 23665,
+      "candidates": [
+        {
+          "path": "docs/adr/0001_cmsis_component_source_structure_recommendations.md",
+          "blob": "a41b3a6a4ab6d59f2fdc2a6b52b0e9b5c8305809"
+        }
+      ],
+      "applicable_license_name_candidates": [
+        {
+          "path": "LICENSE.md",
+          "blob": "888613a6afd394797d183654a9c5b3d43093f611"
+        }
+      ]
+    }
+  ],
+  "delta": {
+    "baseline_only": [],
+    "endpoint_only": [],
+    "persistent_same": [
+      "docs/adr/0001_cmsis_component_source_structure_recommendations.md"
+    ],
+    "persistent_different": []
+  },
+  "scope": "Metadata path/blob identity only; no original ADR text or label. Filename license candidates not verified applicability."
+}
