@@ -19,9 +19,9 @@
   },
   "arms": {
     "A0": "historic raw ADR only",
-    "A1": "revisable ADR + AREL context, decision, alternatives, rationale, assumptions, consequences, dependencies, review triggers, unknowns",
-    "A2": "same extracted facts regrouped by typed obligation, context, decision, rationale, assumptions, alternatives, consequences, dependencies, review triggers and unknowns; no new inference or evidence",
-    "identity": "single shared fact ledger with verbatim baseline spans, IDs, explicit source offsets; deterministic render once per arm; same facts once per arm, exact text and no unseen payload, fixed token/character budget with paired exclusion; semantic selection/extraction fidelity not proven by machine check"
+    "A1": "Revisable ADR plus eAREL-informed assumption/review fields and explicit relation register, including already-known supersession links; not a full eAREL implementation.",
+    "A2": "Same facts and relationships, obligation/assumption-first grouping and outgoing edges attached to source facts; compare representation only.",
+    "identity": "One shared verbatim span ledger and explicitly supported relation ledger; exact fact and edge identity in both arms; no inferred probability parameters or later status. Verify semantic fidelity, baseline adequacy and tokenizer budget before freeze."
   },
   "reader": {
     "task": "predict P(explicit recorded supersession within 365d) from t-only content; separately elicit maintain/revise/defer if needed but not score as same outcome",
@@ -32,6 +32,7 @@
     "No outcome access or real frame collection in this draft.",
     "No independent human validation or general law.",
     "Historical public material may be memorized; abstain or separate contamination sensitivity.",
-    "Transform fidelity check only exact fact retention, not completeness or meaning. AREL baseline fields provisional until Claude audits primary literature."
+    "Transform fidelity check only exact fact retention, not completeness or meaning. AREL baseline fields provisional until Claude audits primary literature.",
+    "Claude reports AREL thesis chapter 10 already models rationale invalidation with BBN and eAREL supersedence stereotypes; this is a prior-art constraint, not independently reread by GPT. Do not claim novel temporal rationale modeling. Actual eAREL paper/BBN comparison and corpus licensing need review."
   ]
 }
