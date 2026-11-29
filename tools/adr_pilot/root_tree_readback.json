@@ -1,0 +1,24 @@
+[
+  {
+    "repo": "ASethi93/james",
+    "root_tree": "e9c787c1101a2ddf4260380cc06ac930285bb1cc",
+    "returned_sha": "e9c787c1101a2ddf4260380cc06ac930285bb1cc",
+    "complete": true,
+    "entries": 12292,
+    "prior_entries": 12292,
+    "prior_candidate_blobs_match": true,
+    "prior_candidate_count": 45,
+    "scope": "Checks previously listed candidate blobs and tree length, not exhaustive independent path selection."
+  },
+  {
+    "repo": "AYCHAIN/AYCHAIN.github.io",
+    "root_tree": "0fc4d8f6e25349f945d7bc0cf75dc036c3ac00b5",
+    "returned_sha": "0fc4d8f6e25349f945d7bc0cf75dc036c3ac00b5",
+    "complete": true,
+    "entries": 456,
+    "prior_entries": 456,
+    "prior_candidate_blobs_match": true,
+    "prior_candidate_count": 7,
+    "scope": "Checks previously listed candidate blobs and tree length, not exhaustive independent path selection."
+  }
+]
