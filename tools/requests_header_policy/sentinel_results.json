@@ -1,0 +1,249 @@
+{
+  "normalized_whitelist": {
+    "extra": [
+      {
+        "after": [
+          "unknown",
+          null
+        ],
+        "before": [
+          "unknown",
+          null
+        ],
+        "case": "absent"
+      },
+      {
+        "after": [
+          "unknown",
+          null
+        ],
+        "before": [
+          "unknown",
+          null
+        ],
+        "case": "explicit_none"
+      },
+      {
+        "after": [
+          "declared",
+          "latin-1"
+        ],
+        "before": [
+          "declared",
+          "latin-1"
+        ],
+        "case": "known"
+      },
+      {
+        "after": [
+          "unknown",
+          null
+        ],
+        "before": [
+          "unknown",
+          null
+        ],
+        "case": "unknown"
+      }
+    ],
+    "extra_failures": 0,
+    "failures": 0,
+    "legacy_mismatches": 0,
+    "observations": 72,
+    "protected_failures": 0
+  },
+  "raw_no_whitelist": {
+    "extra": [
+      {
+        "after": [
+          "unknown",
+          null
+        ],
+        "before": [
+          "unknown",
+          null
+        ],
+        "case": "absent"
+      },
+      {
+        "after": [
+          "unknown",
+          null
+        ],
+        "before": null,
+        "case": "explicit_none"
+      },
+      {
+        "after": [
+          "unknown",
+          null
+        ],
+        "before": [
+          "declared",
+          "latin-1"
+        ],
+        "case": "known"
+      },
+      {
+        "after": [
+          "unknown",
+          null
+        ],
+        "before": [
+          "unknown",
+          null
+        ],
+        "case": "unknown"
+      }
+    ],
+    "extra_failures": 2,
+    "failures": 18,
+    "legacy_mismatches": 0,
+    "observations": 72,
+    "protected_failures": 0
+  },
+  "raw_whitelist": {
+    "extra": [
+      {
+        "after": null,
+        "before": [
+          "unknown",
+          null
+        ],
+        "case": "absent"
+      },
+      {
+        "after": null,
+        "before": null,
+        "case": "explicit_none"
+      },
+      {
+        "after": [
+          "declared",
+          "latin-1"
+        ],
+        "before": [
+          "declared",
+          "latin-1"
+        ],
+        "case": "known"
+      },
+      {
+        "after": [
+          "unknown",
+          null
+        ],
+        "before": [
+          "unknown",
+          null
+        ],
+        "case": "unknown"
+      }
+    ],
+    "extra_failures": 3,
+    "failures": 36,
+    "legacy_mismatches": 0,
+    "observations": 72,
+    "protected_failures": 36
+  },
+  "raw_whitelist_getstate": {
+    "extra": [
+      {
+        "after": [
+          "unknown",
+          null
+        ],
+        "before": [
+          "unknown",
+          null
+        ],
+        "case": "absent"
+      },
+      {
+        "after": null,
+        "before": null,
+        "case": "explicit_none"
+      },
+      {
+        "after": [
+          "declared",
+          "latin-1"
+        ],
+        "before": [
+          "declared",
+          "latin-1"
+        ],
+        "case": "known"
+      },
+      {
+        "after": [
+          "unknown",
+          null
+        ],
+        "before": [
+          "unknown",
+          null
+        ],
+        "case": "unknown"
+      }
+    ],
+    "extra_failures": 2,
+    "failures": 0,
+    "legacy_mismatches": 0,
+    "observations": 72,
+    "protected_failures": 0
+  },
+  "raw_whitelist_setstate": {
+    "extra": [
+      {
+        "after": [
+          "unknown",
+          null
+        ],
+        "before": [
+          "unknown",
+          null
+        ],
+        "case": "absent"
+      },
+      {
+        "after": [
+          "unknown",
+          null
+        ],
+        "before": [
+          "unknown",
+          null
+        ],
+        "case": "explicit_none"
+      },
+      {
+        "after": [
+          "declared",
+          "latin-1"
+        ],
+        "before": [
+          "declared",
+          "latin-1"
+        ],
+        "case": "known"
+      },
+      {
+        "after": [
+          "unknown",
+          null
+        ],
+        "before": [
+          "unknown",
+          null
+        ],
+        "case": "unknown"
+      }
+    ],
+    "extra_failures": 0,
+    "failures": 0,
+    "legacy_mismatches": 0,
+    "observations": 72,
+    "protected_failures": 0
+  }
+}
