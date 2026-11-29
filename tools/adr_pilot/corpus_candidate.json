@@ -6,5 +6,7 @@
   "repository_metadata_files": 921,
   "truncated": false,
   "license_api": null,
-  "scope": "Public dataset existence, immutable tree metadata only. No repository metadata file contents or decision outcomes opened. No license inferred from public access; verify reuse conditions and corpus selection/coverage. Candidate frame source only, not a sample and not an event prevalence estimate."
+  "scope": "Public dataset existence, immutable tree metadata only. No repository metadata file contents or decision outcomes opened. No license inferred from public access; verify reuse conditions and corpus selection/coverage. Candidate frame source only, not a sample and not an event prevalence estimate.",
+  "readme_pin": "5273d23054d9b589c19a82b5a32287c13500cbe9",
+  "readme_finding": "README states 921 crawled repository metadata records; original ADR text excluded and reuse of ADR content subject to respective repository licenses. Dataset metadata license still unresolved; individual JSON files not opened, no status outcomes read."
 }
