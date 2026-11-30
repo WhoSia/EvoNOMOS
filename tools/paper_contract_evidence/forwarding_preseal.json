@@ -1,0 +1,21 @@
+{
+  "stage": "LAW-R1-P44",
+  "parent": "0aa632369cdf1e853c565d5e48e266df5a8c4a32",
+  "scope": "Retrospective source-boundary test of Requests #7049 signature-only proposal on v2.32.5. Not historical PR or real client prevalence.",
+  "source_blob": "5960744552e7f8eea815429e7bdad38b0cc2741d",
+  "hypothesis": "Prepared-request equality does not imply equality of all extension-point observations. Explicit json=None changes forwarding when json omitted.",
+  "inputs": [
+    "no kwargs",
+    "data only",
+    "headers only",
+    "json=None",
+    "json object",
+    "data and json"
+  ],
+  "methods": [
+    "put",
+    "patch"
+  ],
+  "prediction": "3/6 differing forwarding observations for each method; other 3 equal. No protected status inferred for monkeypatched callee. Ordinary contextual refinement detects same distinction given same observations.",
+  "stop": "If equivalence holds or source pin fails retain negative; no novelty or F38 claim."
+}
