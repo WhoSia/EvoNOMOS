@@ -1,0 +1,69 @@
+{
+  "status": "PASS_SCENARIO_ONLY",
+  "preseal": "bef1fc3e7ca0161a72e5fe8a491de36fe631f052",
+  "runner": "8fc61db957a9d77a07cad2a7951601607b637fb2",
+  "runner_git_blob": "d99139afb9403373ed81bf180a1a5c18254422a1",
+  "runner_sha256": "296ddbc92eb8302af1c0edceb91bec77c9f746b8009e2e79a0408954930270e9",
+  "result_sha256": "de441876dbdd1a43a74c8c43df838487c96ec8d595742308834a2467427c98c6",
+  "environment": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "scenarios": 72,
+  "simulated": 57,
+  "unattainable": 15,
+  "cap": 0,
+  "replicates": 570000,
+  "sd_range": [
+    0.006010550723519429,
+    0.08338811125913619
+  ],
+  "n_range": [
+    20,
+    660
+  ],
+  "joint_below_0_8": 0,
+  "min_joint": 0.8314,
+  "min_pointwise_wilson_lower": 0.8239349777944597,
+  "max_approx_difference": {
+    "p": 0.02,
+    "rho": 0.5,
+    "eta": 0.05,
+    "skill": 0.1,
+    "n": 314,
+    "t_approx": 0.8514691532487946,
+    "sim_power": 0.978
+  },
+  "zero_variance_trials": 0,
+  "by_p": [
+    {
+      "p": 0.02,
+      "n": [
+        146,
+        660
+      ]
+    },
+    {
+      "p": 0.05,
+      "n": [
+        61,
+        127
+      ]
+    },
+    {
+      "p": 0.1,
+      "n": [
+        32,
+        65
+      ]
+    },
+    {
+      "p": 0.2,
+      "n": [
+        20,
+        37
+      ]
+    }
+  ],
+  "limits": "Outcome-conditioned artificial signal and known prevalence; not an actual reader, not empirical A1/A2, not independent adjudication. Pointwise Monte Carlo intervals not simultaneous. Alternative power only, null type-I calibration untested. No final sample size or S3 activation. Exact moments checked against target and eta=0 Claude formula. Reproduce by running runner; no external independent replay yet."
+}
