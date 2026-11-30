@@ -1,0 +1,28 @@
+{
+  "status": "DEVELOPMENT_ONLY_OUTCOME_AGNOSTIC_SELECTION",
+  "parent": "ff51c0d39d9eacff19cbddce8b0ee8ab1c210683",
+  "prior": [
+    "P34 already distinguishes CODEOWNERS and enforceable rules",
+    "P42 already observes independent approvals and merges"
+  ],
+  "question": "Can observed review state transitions be distinguished from latent authorization and non-merge outcomes in a small outcome-agnostic PR cohort?",
+  "repos": [
+    "go-chi/chi",
+    "psf/requests",
+    "gin-gonic/gin",
+    "labstack/echo"
+  ],
+  "selection": "For each repository search is:pr created:2025-09-01..2025-09-30, sort created ascending, top 4, no merge/closure/review filter. Retain access failures and ties/cap limitations. Development cohort, excluded future evaluation.",
+  "fields": [
+    "PR number",
+    "created timestamp",
+    "state",
+    "merged timestamp if available",
+    "head SHA if available",
+    "base SHA if available",
+    "review event state, timestamp, reviewer identity anonymized to per-PR stable ordinal, reviewed commit SHA if exposed",
+    "changed paths count if available"
+  ],
+  "claims": "Observed events only; no approval implies no observed approval, not denial; changes requested is not necessarily final veto; no merge does not identify refusal; elapsed time not work hours; no inferred policy or q.",
+  "falsifier": "Missing/inconsistent timestamps or unavailable reviewer metadata prevent event-level temporal claims; exact head/commit association needed before approval currency claims. No new C5/F38 evidence."
+}
