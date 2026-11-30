@@ -1,0 +1,59 @@
+{
+  "status": "DEVELOPMENT_ONLY",
+  "cohort": "48c466c69bdf4805494809d08b31bf18cf70b7c7",
+  "sourceBlobs": [
+    {
+      "repo": "requests",
+      "commit": "34c403212fe4833fd6633c0f656f96873cf86193",
+      "sha": "faf7a83d72fe07b16bdc36700734d61c5ffa5584"
+    },
+    {
+      "repo": "gin",
+      "commit": "21d9ac6d74afab35e294b126c5d1de383870307a",
+      "sha": "e7e1c1f90b136f868083a85a803496cf1455265d"
+    },
+    {
+      "repo": "echo",
+      "commit": "f8f9564b47261fffd37edce005aa81d7ac8859d4",
+      "sha": "911d370f00861ea31e8415ed488d4f2bfa190184"
+    }
+  ],
+  "stats": {
+    "n": 12,
+    "detail": 12,
+    "review": 12,
+    "merged": 6,
+    "closedUnmerged": 5,
+    "open": 1,
+    "bot": 7,
+    "approved": 7,
+    "changesRequested": 0,
+    "emptyReviews": 4,
+    "mergedWithoutObservedApproval": 0,
+    "closedUnmergedWithApproval": 1,
+    "reviewEvents": 8,
+    "knownReviewCommit": 0,
+    "approvalToMergeSeconds": [
+      5,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "outOfWindow": 0,
+    "chronologyErrors": 0
+  },
+  "negativeCase": {
+    "url": "https://github.com/labstack/echo/pull/2818#pullrequestreview-3227015235",
+    "observation": "APPROVED by distinct actor then closed unmerged; review commit unknown; reason not inferred"
+  },
+  "limitations": [
+    "Not a random or representative sample; search completeness/order across omitted matches unverified",
+    "All six merged cases bot-authored; no human authored merge observed in cohort; severe confounding",
+    "Review SHA missing for every event",
+    "Historical enforcement and actual veto not identified",
+    "Elapsed time not labor",
+    "No C2/C5/F38 promotion"
+  ]
+}
