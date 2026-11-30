@@ -1,0 +1,86 @@
+{
+  "status": "FAIL_NOMINAL_T_CALIBRATION_SCENARIO_ONLY",
+  "preseal": "eb76ac9eeb0b6caae9b65aafb23ad10c99c1a3c5",
+  "runner": "e2cbf63cc1cb2d866c25ad25584ff5ac4bfc46a6",
+  "runner_git_blob": "fd18f61d0866a14cb496246b80a11226655bfc98",
+  "runner_sha256": "a6eba262190195ad1c211857afd21ac9b4a4a93499d84a667c768d5698fd6404",
+  "results_sha256": "29099c73afa2678d418278c540d0805af0b24f493a3277db7a3f9ddd1280707c",
+  "environment": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "seed": 20261202,
+  "attainable_model_configurations": 33,
+  "unattainable_model_configurations": 15,
+  "simulated_rows": 132,
+  "reps_per_row": 20000,
+  "total_reps": 2640000,
+  "reject_range": [
+    0.03415,
+    0.22125
+  ],
+  "pointwise_wilson_lower_above_nominal": 85,
+  "pointwise_wilson_upper_below_nominal": 15,
+  "zero_variance_trials": 241,
+  "by_n": [
+    {
+      "n": 20,
+      "range": [
+        0.03415,
+        0.20255
+      ]
+    },
+    {
+      "n": 22,
+      "range": [
+        0.03685,
+        0.22125
+      ]
+    },
+    {
+      "n": 100,
+      "range": [
+        0.04005,
+        0.16595
+      ]
+    },
+    {
+      "n": 300,
+      "range": [
+        0.0484,
+        0.0864
+      ]
+    }
+  ],
+  "worst": {
+    "p": 0.02,
+    "rho": 0.5,
+    "etaA": 0,
+    "etaB": 0.05,
+    "skill": 0.25,
+    "n": 22,
+    "reject": 0.22125,
+    "ci": [
+      0.21555110639822875,
+      0.22705595370304957
+    ],
+    "accrual": 0
+  },
+  "max_gate_qualified": {
+    "p": 0.05,
+    "rho": 0,
+    "etaA": 0,
+    "etaB": 0.05,
+    "skill": 0.1,
+    "n": 100,
+    "reject": 0.16595,
+    "ci": [
+      0.16085818800350138,
+      0.17117011128558207
+    ],
+    "accrual": 0.99975,
+    "joint": 0.16595
+  },
+  "decision": "Alternative-power-only planning is insufficient. Keep S3 HOLD, no C5/LAW-R2 promotion. Compare distribution-robust inference next, not unqualified sign-flip under nonexchangeable equal-mean null.",
+  "limits": "Model-conditional artificial signals, exact expected losses up to numerical tolerance, no empirical reader data. Pointwise simulation intervals, not simultaneous. Seed denotes identifier, not current date."
+}
