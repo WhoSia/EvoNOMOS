@@ -1,0 +1,33 @@
+{
+  "status": "DEVELOPMENT_PRESEAL",
+  "question": "Can public compatibility evidence distinguish observable behavior from a normative obligation to preserve it, before the eventual disposition of a change? A pilot of explicit compatibility reasoning, not an estimate of population prevalence or causal effects.",
+  "base": "b476206050c1e259865535050c369ac57e4ffe19",
+  "selection": {
+    "repos": [
+      "psf/requests",
+      "rack/rack",
+      "grpc/grpc-go",
+      "go-chi/chi"
+    ],
+    "query": "\"backward compatibility\" in:title,body is:pr created:2020-01-01..2025-12-31",
+    "sort": "created",
+    "order": "asc",
+    "limit_per_repo": 8,
+    "rule": "Take first three returned unique PR IDs per repo; preserve empty/inaccessible cases; do not replace after reading text. Search engine is not complete or random. Exclude previously studied PRs only from independent evaluation, not from recorded frame."
+  },
+  "codes": {
+    "O": "concrete behavior observed/reported (not automatically promised)",
+    "C": "explicit claim of compatibility obligation or explicit exclusion, attributed to actor and artifact",
+    "D": "proposed requirement/change",
+    "V": "explicit evidence of version/policy distinction",
+    "R": "alternative implementation or sequencing explicitly proposed",
+    "U": "unknown or ambiguous; do not convert to negative"
+  },
+  "claim_limits": [
+    "One model annotation, not independent expert validation",
+    "No normative rights inferred from GitHub role or merge status",
+    "Titles/bodies/reviews may be edited or postdate opening; no prospective or blinded forecast",
+    "Overlap with behavioral breaking change and maintainer-motivation studies is expected; novelty unestablished"
+  ],
+  "paper_gate": "Only pursue a paper if independent annotations and source/native matched tests reveal measurable discrepancy between behavior-preservation, explicit obligation, and admissible repair frontier beyond strong equal-information baselines. Otherwise retain as negative development evidence."
+}
