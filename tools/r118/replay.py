@@ -1,5 +1,8 @@
 """Rehydrate R118's immutable historical inputs and replay in a new directory.
 
+Historical source commit (must exist locally): 4a619db738e6bba36edbd47379e4e183419afb28
+Historical runner commit: 4c70f31afbe1f1e2e238b5f539d0fdefc71d8f9c
+
 Usage (full Git clone, Python >=3.10, local Go >=1.23):
     python tools/r118/replay.py /path/to/new-evidence-directory
 
