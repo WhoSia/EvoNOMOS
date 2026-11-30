@@ -1,0 +1,43 @@
+{
+  "status": "PRE_EXECUTION_SCENARIO_ONLY",
+  "prior": "2c4febf94242401da138de7a4a9c3ece076a3a56",
+  "question": "Claude 04:35 KST: does two-sided paired t at alpha .05 maintain nominal null rejection under equal Brier skill and unequal signal quality?",
+  "model": "Cluster size 5; beta-binomial labels, independent clusters. Two binary signals conditional independent given each label with symmetric errors etaA=0 or .05, etaB=.05 or .2. Marginal posteriors from known p. Both forecasts shrink toward p to attain exactly equal target skill. Difference BrierA-BrierB, enumerate label and signal-count distribution; E=0 verified. This is composite equal-mean null, not exchangeable arms.",
+  "grid": {
+    "p": [
+      0.02,
+      0.05,
+      0.1,
+      0.2
+    ],
+    "rho": [
+      0,
+      0.2,
+      0.5
+    ],
+    "signal_pairs": [
+      [
+        0,
+        0.05
+      ],
+      [
+        0.05,
+        0.2
+      ]
+    ],
+    "skill": [
+      0.1,
+      0.25
+    ],
+    "n": [
+      20,
+      22,
+      100,
+      300
+    ],
+    "replicates": 20000,
+    "seed": 20261202
+  },
+  "analysis": "Exact probability mass and mean, simulate multinomial counts of cluster differences; two-sided t rejection, zero variance nonrejection; Wilson pointwise 95% intervals; flag lower bound above .05, upper below .05, no multiplicity claim; no empirical activation. Compare separate positive-cluster >=10 gate descriptively only.",
+  "stop": "If nominal error fails, do not use alternative power alone to certify sample size; no new sample size or S3 activation."
+}
