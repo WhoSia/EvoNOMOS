@@ -1,0 +1,24 @@
+{
+  "status": "DEVELOPMENT_CODEBOOK_PRESEAL",
+  "parent": "210d145d653bf50f6435402d9631ba80289f95e0",
+  "cohort": "eb282265ae09deed970d54ffcef426e8d986128e",
+  "unit": "PR opening body as currently returned, plus discussion as separate channel; no claim of historical snapshot",
+  "fields": {
+    "D": "explicit proposed requirement",
+    "O": "explicit concrete reported preexisting behavior, not inferred from change",
+    "C": "explicit preservation or exclusion claim, with actor and target; proposed promise is not ratified contract",
+    "V": "explicit version or institutional policy",
+    "R": "explicit alternative including no change; proposed patch itself not alternative",
+    "U": "no qualifying evidence in inspected channel, not absence in world"
+  },
+  "rules": [
+    "One primary code per evidence proposition, multiple propositions allowed",
+    "Record precise actor role only if source shows it; no authority inference",
+    "Use own paraphrase and URL, avoid verbatim long quotes",
+    "Include all 12 frozen IDs and failures",
+    "Distinguish current body vs later discussions, no prospective claim",
+    "Do not use disposition to code C/V",
+    "No causal inference or statistical prevalence"
+  ],
+  "objective": "Assess feasibility of an evidence-channel annotation instrument; independent adjudication required before evaluation; no novelty claim."
+}
