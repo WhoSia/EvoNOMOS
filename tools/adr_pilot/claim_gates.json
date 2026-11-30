@@ -52,5 +52,61 @@
       "https://www.cs.cmu.edu/~jmbarnes/papers/ase13.html"
     ],
     "limits": "Classical reconfiguration, online metric decision and architecture planning are active rivals. No generic shortest path, greedy ratio, finite enumeration or authority option novelty. F38 activation and C5 remain blocked."
+  },
+  "harc_prior_art_ceiling": {
+    "status": "PRIOR_ART_EXPANDED_NOVELTY_UNCLEARED",
+    "source_scope": "P42-P2-R11-P5 HARC: history-conditioned architectural repair calculus; real Ruby/Rack and Go/grpc-go histories; source-observation, versioned contract, edit-authority and runtime-resource model.",
+    "established_rivals": [
+      {
+        "work": "Le, Lo & Le Goues (2016), History Driven Program Repair",
+        "doi": "10.1109/SANER.2016.76",
+        "overlap": "Mines historical bug-fix change graphs to rank mutation-generated repair candidates; tests validate."
+      },
+      {
+        "work": "Zimmermann et al. (2005), Mining Version Histories to Guide Software Changes",
+        "doi": "10.1109/TSE.2005.72",
+        "overlap": "Logical coupling/co-change mining predicts related changes not visible in syntactic dependencies."
+      },
+      {
+        "work": "Kretsou et al. (2021), Change Impact Analysis: A Systematic Mapping Study",
+        "doi": "10.1016/j.jss.2020.110892",
+        "overlap": "Established change-proneness, instability, amount-of-change and changeability dimensions."
+      },
+      {
+        "work": "Cataldo, Herbsleb & Carley (2008), Socio-Technical Congruence",
+        "doi": "10.1145/1414004.1414008",
+        "overlap": "Technical/work dependency alignment and coordination productivity."
+      },
+      {
+        "work": "Cataldo et al. (2009), Software Dependencies, Work Dependencies, and Their Impact on Failures",
+        "doi": "10.1109/TSE.2009.42",
+        "overlap": "Logical and work dependencies associated with failure proneness."
+      },
+      {
+        "work": "Bogart et al. (2021), When and How to Make Breaking Changes",
+        "doi": "10.1145/3447245",
+        "overlap": "Versioned compatibility policy and upstream/downstream cost distribution across 18 ecosystems."
+      },
+      {
+        "work": "Bird et al. (2011), Don't Touch My Code!",
+        "doi": "10.1145/2025113.2025119",
+        "overlap": "Code ownership/expertise measures and pre/post-release failures."
+      },
+      {
+        "work": "Le Goues et al. (2025), The Evolution of Automated Software Repair",
+        "doi": "10.1109/TSE.2025.3533309",
+        "overlap": "Repair quality, test overfitting, human assessment."
+      },
+      {
+        "work": "Yang et al. (2026), Patch Generation in APR",
+        "doi": "10.1145/3764584",
+        "overlap": "APR-specific information, bug-fix data, LLM patch-generation evaluation."
+      }
+    ],
+    "candidate_distinction": "Joint source-grounded admissibility model over time-indexed independently evidenced edit authority Γ, versioned protected-client observations/contracts C, runtime resource ownership/lifetime obligations ρ, future demand family D and costs, and repair sequences satisfying constraints at every intermediate state. This is a candidate distinction, not a novelty-cleared result.",
+    "strongest_baseline": "Equal-information composition of history-based repair/co-change, static/logical dependency and CIA metrics, socio-technical coordination, breaking-change policy, and ordinary time-indexed access control plus contextual refinement/frame checking.",
+    "falsifier": "If the strongest equal-information composition reproduces HARC's admissible repair sets/frontiers/certificates, or HARC fails a pre-registered prospective held-out comparison with independently adjudicated Γ/C/D, stop or narrow the novelty claim.",
+    "evidence_limits": "Rack and grpc-go results are source-grounded execution verification after patches were read, not blind prediction of unseen future changes. Commit authorship or PR approval alone does not establish legal ownership or complete edit rights. Public PDF links are in Drive 00_MISSING_LITERATURE.txt; raw PDF bytes were not transferred to Drive, so the works remain missing.",
+    "gate": "No C5/LAW-R2 escalation, no P43 promotion. Preserve the standard T1 contextual/frame proof classification; no proof-superiority claim."
   }
 }
