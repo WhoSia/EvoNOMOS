@@ -1,0 +1,23 @@
+{
+  "status": "PASS_RECORDED_STATE_GRAPH_ONLY",
+  "preseal": "cbbf228b4ba76a0e972167d5183e565482b3da1c",
+  "implementation": "45a7522ba1cc15b592d46414f5dde19711c19f6b",
+  "input_blob": "1bfa58b1f18ee7506713d021f84431cd4a12bf74",
+  "verification": [
+    "JavaScript weighted graph shortest paths",
+    "separate local Python exhaustive simple paths reconstructed from recorded truth table"
+  ],
+  "rightsChecks": 1024,
+  "localSubgraphChecks": 1536,
+  "scenarios": 25600,
+  "commonStateEvaluations": 128000,
+  "uniqueOptima": {
+    "local": 8313,
+    "global": 10238,
+    "reserved": 2846
+  },
+  "tiedOptima": 4203,
+  "reservationStrictlyBeatsUnreserved": 5888,
+  "revocationFlipsStrictPreference": 2124,
+  "limits": "Constructed grid, not empirical frequencies. No new Go execution or actual organization authority measurement. R119 sequential result already existed. C2 HYPOTHESIS; C5 BLOCKED; LAW-R2 HOLD."
+}
