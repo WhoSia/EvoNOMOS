@@ -1,0 +1,28 @@
+{
+  "base": "eb282265ae09deed970d54ffcef426e8d986128e",
+  "scope": "Retrospective transfer of two proposed narrow changes to the installed Requests 2.32.5 release; not actual historical PR checkout or author intent inference. Prior observed PR descriptions/diffs and selected discussions informed predictions.",
+  "pins": {
+    "models.py": "c4b25fa0790da44683dab185c89ac08b69fb7419",
+    "exceptions.py": "83986b489849131efeb7f286b328961205256fd8",
+    "api.py": "5960744552e7f8eea815429e7bdad38b0cc2741d"
+  },
+  "pr6469": {
+    "demand": "Different exception classes for 4xx/5xx",
+    "protection": [
+      "HTTPError catch",
+      "message",
+      "response identity",
+      "ok property"
+    ],
+    "counter_observation": "exact exception type",
+    "inputs": "statuses [199,200,399,400,404,499,500,503,599,600] × reason [str,UTF8 bytes,Latin1 bytes,None] = 40",
+    "prediction": "Same catch/message/response/ok on all 40; distinct exact type on 24 error inputs; new classes distinct by group. Policy closure was explicit feature freeze, not observed technical rejection."
+  },
+  "pr7049": {
+    "demand": "PUT/PATCH accept json keyword",
+    "scope": "only the two signature/forwarding changes, exclude cookies and all other PR changes",
+    "input": "2 methods × 4 payload cases; capture actual prepared request through a locally overridden Session.send, no HTTP network",
+    "prediction": "Old and proposed both deliver equivalent prepared body/headers on all 8 cases; explicit signature and 3rd positional acceptance change; no evidence new keyword capability. Compare no-edit to explicit-signature edit, not global optimality."
+  },
+  "decision": "Retain failure, verify file hashes, no causal or generalized conclusion. Distinguish observation from protected obligation from institutional disposition."
+}
