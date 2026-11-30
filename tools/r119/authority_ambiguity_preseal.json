@@ -1,0 +1,16 @@
+{
+  "status": "PRE_EXECUTION",
+  "parent": "f68aaaac708a8ffc8976a864ee6d09ebd18b7455",
+  "input": "R119 authority_option_preseal and authority_trace_receipt",
+  "question": "When q is not identified by public review traces, which repair policy is defensible over q in [0,1]?",
+  "assumptions": "p and costs fixed scenarios, not measured; a,b,g positive symmetric toggles; L>=a+g; k>=0; reserved removal guaranteed; q is conditional on divergence. No empirical estimate of q. Pure policies primary; random mixtures analytical sensitivity only.",
+  "predictions": {
+    "constant": "H=min(C_local,C_reserved)",
+    "global": "G(q)=g+p*(a+g)+p*q*(L-a-g)",
+    "worst_case": "min(H,G(1))",
+    "regret": "worst pure H=max(0,H-G(0)); worst pure G=max(0,G(1)-H)",
+    "crossing": "if G(0)<H<G(1), neither pure policy uniformly dominates. Minimax-regret mixed G weight (H-G(0))/(G(1)-G(0)), loss (H-G(0))*(G(1)-H)/(G(1)-G(0)).",
+    "test": "exact integer grid quarter p, integer costs and k; compare formula with independent finite q-grid oracle; evaluate mixed exact endpoint equality and random mixture grid bound"
+  },
+  "limits": "classical robust optimization and decision under ambiguity, no general novelty; not F38; no measured p or q; not approval inference; prior R90 and R92 regret studies exist."
+}
