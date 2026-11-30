@@ -1,0 +1,143 @@
+{
+  "preseal": "7afc315f4b4ed304386f1f80df52fe81634da655",
+  "runner": "1ac6fa88f72c6bb162d2314da4def6740831663c",
+  "runner_blob": "adf3e06e1165d5f54375b4abd94cf04cfd9a66d3",
+  "local_results_sha256": "006d01e68d61d73a5a46c96e576fd0eadc0d7785f222273f96642bee448fce15",
+  "environment": "Go 1.23.2 linux/amd64; offline local native tests",
+  "pins_verified": 7,
+  "states": 12,
+  "protected_trials": 144,
+  "token_trials": 192,
+  "rows": [
+    [
+      "independent",
+      [],
+      false,
+      false,
+      false
+    ],
+    [
+      "independent",
+      [
+        "type"
+      ],
+      true,
+      false,
+      true
+    ],
+    [
+      "independent",
+      [
+        "charset"
+      ],
+      false,
+      false,
+      false
+    ],
+    [
+      "independent",
+      [
+        "charset",
+        "type"
+      ],
+      true,
+      true,
+      false
+    ],
+    [
+      "shared",
+      [],
+      false,
+      false,
+      false
+    ],
+    [
+      "shared",
+      [
+        "type"
+      ],
+      true,
+      false,
+      true
+    ],
+    [
+      "shared",
+      [
+        "charset"
+      ],
+      false,
+      false,
+      false
+    ],
+    [
+      "shared",
+      [
+        "global"
+      ],
+      true,
+      true,
+      false
+    ],
+    [
+      "shared",
+      [
+        "charset",
+        "type"
+      ],
+      true,
+      true,
+      false
+    ],
+    [
+      "shared",
+      [
+        "global",
+        "type"
+      ],
+      true,
+      true,
+      false
+    ],
+    [
+      "shared",
+      [
+        "charset",
+        "global"
+      ],
+      true,
+      true,
+      false
+    ],
+    [
+      "shared",
+      [
+        "charset",
+        "global",
+        "type"
+      ],
+      true,
+      true,
+      false
+    ]
+  ],
+  "row_columns": [
+    "arm",
+    "actions",
+    "type_reject",
+    "common",
+    "divergent"
+  ],
+  "minima": {
+    "independent": {
+      "D1": 2,
+      "D2_given_D1_min": 1,
+      "total": 3
+    },
+    "shared": {
+      "D1": 1,
+      "D2_given_D1_min": 2,
+      "total": 3
+    }
+  },
+  "boundary": "12 native state observations; graph edges single action toggles, source states constructed separately. No new independent demand, no unrestricted repair optimum or measured labor."
+}
