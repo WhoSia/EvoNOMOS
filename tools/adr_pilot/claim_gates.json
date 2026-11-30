@@ -101,12 +101,47 @@
         "work": "Yang et al. (2026), Patch Generation in APR",
         "doi": "10.1145/3764584",
         "overlap": "APR-specific information, bug-fix data, LLM patch-generation evaluation."
+      },
+      {
+        "work": "Mouawad et al. (2017), Shortest Reconfiguration Paths in the Solution Space of Boolean Formulas",
+        "doi": "10.1137/16M1065288",
+        "overlap": "Contract-preserving single-edit paths are reconfiguration; tractability and detours already studied."
+      },
+      {
+        "work": "Coester & Tudose (2026), Chasing Small Sets Optimally Against Adaptive Adversaries",
+        "doi": "10.4230/LIPIcs.ICALP.2026.67",
+        "overlap": "Fixed metric sequential feasible sets with bounded request width."
+      },
+      {
+        "work": "Gan, Sun & Umboh (2026), Improved Algorithms and Lower Bounds for Parametrized Metrical Service Systems",
+        "doi": "10.4230/LIPIcs.APPROX/RANDOM.2026.11",
+        "overlap": "Online service systems parameterized by request types."
+      },
+      {
+        "work": "Bubeck et al. (2021), Metrical Service Systems with Transformations",
+        "doi": "10.4230/LIPIcs.ITCS.2021.21",
+        "overlap": "Environmental transformations in sequential service systems."
+      },
+      {
+        "work": "Barnes, Pandey & Garlan (2013), Automated Planning for Software Architecture Evolution",
+        "url": "https://www.cs.cmu.edu/~jmbarnes/papers/ase13.html",
+        "overlap": "Architecture migration paths with intermediate constraints and costs."
+      },
+      {
+        "work": "Chondamrongkul & Sun (2023), Software evolutionary architecture: Automated planning for functional changes",
+        "doi": "10.1016/j.scico.2023.102978",
+        "overlap": "Automated architecture evolution planning for functional demands."
+      },
+      {
+        "work": "Jayasuriya et al. (2024), Understanding the Impact of APIs Behavioral Breaking Changes on Client Applications",
+        "doi": "10.1145/3643782",
+        "overlap": "Client-test-based behavioral compatibility evaluation."
       }
     ],
     "candidate_distinction": "Joint source-grounded admissibility model over time-indexed independently evidenced edit authority Γ, versioned protected-client observations/contracts C, runtime resource ownership/lifetime obligations ρ, future demand family D and costs, and repair sequences satisfying constraints at every intermediate state. This is a candidate distinction, not a novelty-cleared result.",
-    "strongest_baseline": "Equal-information composition of history-based repair/co-change, static/logical dependency and CIA metrics, socio-technical coordination, breaking-change policy, and ordinary time-indexed access control plus contextual refinement/frame checking.",
+    "strongest_baseline": "Equal-information composition of history-based repair/co-change, static/logical dependency and CIA metrics, socio-technical coordination, breaking-change policy, and ordinary time-indexed access control plus contextual refinement/frame checking. Include ordinary time-expanded planning, reconfiguration, and MSS/T-MSS where assumptions match; directed/time-varying rights alone do not establish novelty.",
     "falsifier": "If the strongest equal-information composition reproduces HARC's admissible repair sets/frontiers/certificates, or HARC fails a pre-registered prospective held-out comparison with independently adjudicated Γ/C/D, stop or narrow the novelty claim.",
     "evidence_limits": "Rack and grpc-go results are source-grounded execution verification after patches were read, not blind prediction of unseen future changes. Commit authorship or PR approval alone does not establish legal ownership or complete edit rights. Public PDF links are in Drive 00_MISSING_LITERATURE.txt; raw PDF bytes were not transferred to Drive, so the works remain missing.",
-    "gate": "No C5/LAW-R2 escalation, no P43 promotion. Preserve the standard T1 contextual/frame proof classification; no proof-superiority claim."
+    "gate": "No C5/LAW-R2 escalation. P42/P43 historical; P44 current. Preserve standard contextual/frame proof classification; no proof-superiority claim."
   }
 }
