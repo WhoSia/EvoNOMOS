@@ -1,0 +1,33 @@
+{
+  "status": "PASS_SCENARIO_ONLY",
+  "preseal": "7d602aa0cbfb75a1ee2a5e48ac8d7801804345b8",
+  "implementation": "0ead0ed5512e18d4c1533762372d5247965d496a",
+  "stats": {
+    "n": 5120,
+    "uniformGlobal": 1803,
+    "uniformConstant": 2030,
+    "crossing": 741,
+    "allTie": 546,
+    "minimaxCostGlobal": 1642,
+    "minimaxRegretGlobal": 1952,
+    "criterionStrictDisagreement": 149,
+    "mixedStrictImprovement": 741,
+    "endpointChecks": 107520,
+    "mixChecks": 74841
+  },
+  "observation": "Public REST docs expose commit_id; direct web retrieval of Echo #2818 and Requests #7019 review endpoints inaccessible; local curl DNS failure. Current connector lacks field. This is access limitation, not absence of GitHub data.",
+  "example": {
+    "a": 2,
+    "b": 2,
+    "g": 3,
+    "p": 0.25,
+    "L": 9,
+    "k": 1,
+    "C_local": 4.5,
+    "C_reserved": 5.25,
+    "G0": 4.25,
+    "G1": 5.25,
+    "choice": "local by minimax cost and regret"
+  },
+  "scope": "Exact integer grid and analytic endpoint checks in JS. No external independent execution, no empirical q or p, no fresh source-native experiments. C5 BLOCKED."
+}
