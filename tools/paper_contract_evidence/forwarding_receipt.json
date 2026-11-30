@@ -1,0 +1,21 @@
+{
+  "stage": "LAW-R1-P44",
+  "status": "BOUNDED_DEVELOPMENT_PASS",
+  "preseal": "0733d55bd3ffe12c600a4c7e0b40c5a8542f3bec",
+  "runner": "86763dbf500c2e1383c08caa3e5ff89245258578",
+  "remote_runner_blob": "d97d57133ac9488a9553cd9daef5530ff04eadee",
+  "local_runner_sha256": "4a4713822ac9b879ecf325cd1024c7f7190d30eeb250ceac9fed3dfbbc271e6f",
+  "local_result_sha256": "a103b7b11a4c3c8c2beda15262aa56123f86122ef1c0b49dce6eee10574c4ebd",
+  "source_blob": "5960744552e7f8eea815429e7bdad38b0cc2741d",
+  "method": "Compile two original pinned Requests 2.32.5 API definitions in isolation, replace only the two signatures/forwarding calls, record actual arguments at a stub callee.",
+  "rows": 12,
+  "equal": 6,
+  "different": 6,
+  "prediction": "Matched 12/12; omitted json differs, explicitly supplied json matches.",
+  "limits": "Stub callee, not actual downstream client or documented contract. Ordinary contextual refinement with equal observation language explains the result. Do not infer real-world prevalence, policy or full historical PR compatibility.",
+  "rivals": [
+    "Jayasuriya et al. 2024 DOI 10.1145/3643782",
+    "Barnes et al. 2013 https://www.cs.cmu.edu/~jmbarnes/papers/ase13.html"
+  ],
+  "gate": "No C5, LAW-R2, F38 or stage promotion."
+}
