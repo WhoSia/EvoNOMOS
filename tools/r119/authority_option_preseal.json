@@ -1,0 +1,49 @@
+{
+  "status": "PRE_EXECUTION",
+  "source": "a8c914380eed6b4fab26be4688fd91daefe46f28 tools/r118/sequence_receipt.json; historical R119 678d558c8ed684553962557f4a1f4a3e444521ce",
+  "correction": "The immediately preceding Chi reversal was a replication of R119, not a new discovery. This extension uses its recorded state observations; no new Go execution.",
+  "experiment": "Enumerate all second-stage permission masks and directed weighted toggles; compare exact graph shortest-path expected costs with closed form for local, global and presecured global-removal options.",
+  "scope": "Both local edits always available in probabilistic decision model. Only global removal can be denied conditional on divergence. Initial all rights. Symmetric positive integer per-file costs a,b,g. Failure penalty L >= a+g, fixed fallback for blocked demand. Reservation k>=0 guarantees removal, not strategic equilibrium. No measured probabilities or costs.",
+  "predictions": {
+    "local": "a+b+p*b",
+    "global": "g+p*((1-q)*(a+g)+q*L)",
+    "reserved": "g+k+p*(a+g)",
+    "reservation_beats_unreserved": "k < p*q*(L-a-g)",
+    "local_subgraph": "shared minimum <= independent under identical local permissions/costs and no mandatory shared overhead",
+    "rights": "from shared G, type-only goal requires type addition and global removal; from local T+C, charset removal alone suffices"
+  },
+  "falsifiers": [
+    "closed-form values disagree with graph-derived shortest paths",
+    "other D1 common source states strictly beat all three strategies under specified nonnegative prices and loss bound",
+    "equal-right local subgraph dominance fails"
+  ],
+  "comparison": "Classical shortest path, expected cost decision, incomplete contracts and real options; no general mathematical novelty asserted",
+  "grid": {
+    "a_b_g": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "p_q_numerators": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "denominator": 4,
+    "L_extra": [
+      0,
+      1,
+      4,
+      10
+    ],
+    "k": [
+      0,
+      1,
+      2,
+      4
+    ]
+  }
+}
