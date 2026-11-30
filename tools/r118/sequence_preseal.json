@@ -1,0 +1,49 @@
+{
+  "status": "PRE_EXECUTION_HYPOTHESIS",
+  "parent": "3ed4e94adb0cd58277cffd11a8262f138f462142",
+  "source": "R118 historical matched Chi arms, replay.py pins",
+  "question": "Does the previously observed shared-parser advantage survive a subsequent demand relaxing only charset rejection, under unit per-action insertion/removal and continuous type rejection?",
+  "states": {
+    "independent": [
+      "type",
+      "charset"
+    ],
+    "shared": [
+      "type",
+      "charset",
+      "global"
+    ]
+  },
+  "requirements": {
+    "common": "R118 common token rejection and 12 protected probes",
+    "divergent": "R118 type-only rejection and 12 protected probes",
+    "transition": "Every post-common intermediate state preserves all protected probes and type rejection; charset behavior may change as the requirement is superseded."
+  },
+  "cost": "one insertion or removal of one declared source-file action; no labor interpretation; same local and shared actions as R118 plus removal of an action in either architecture",
+  "predictions": {
+    "minimum_common": {
+      "independent": 2,
+      "shared": 1
+    },
+    "conditional_followup_from_cheapest_common": {
+      "independent": 1,
+      "shared": 2
+    },
+    "joint_minimum": {
+      "independent": 3,
+      "shared": 3
+    },
+    "shared_safe_order": "insert type, then remove global; reverse order loses type rejection"
+  },
+  "falsifiers": [
+    "A protected observation fails",
+    "A reachable safe cheaper path contradicts any predicted minimum",
+    "Any distinct source action realizes a better path within the declared grammar"
+  ],
+  "limitations": [
+    "Research-authored requirements and historical treatment arms, not independently sampled upstream demand",
+    "No proof over unrestricted repairs or actual maintainer costs",
+    "Classical shortest path/LTS is full-information rival; no novelty claim",
+    "No C5, F38 or LAW-R2 escalation"
+  ]
+}
