@@ -1,0 +1,277 @@
+{
+  "status": "DEVELOPMENT_SINGLE_CODER",
+  "preseal": "9f53fc6b1b1a51d9545117ad090783f22e82348a",
+  "summary": {
+    "n": 12,
+    "returned_discussions": 110,
+    "body_specific_C": 8,
+    "body_generic_C": 2,
+    "discussion_C": 3,
+    "combined_specific_C": 10,
+    "body_V": 3,
+    "combined_V": 6,
+    "body_R": 3,
+    "combined_R": 5
+  },
+  "rows": [
+    {
+      "repo": "psf/requests",
+      "pr": 6121,
+      "author": "setla",
+      "body_url": "https://github.com/psf/requests/pull/6121",
+      "body": {
+        "D": "New redirect exception.",
+        "C": "Proposed inheritance from existing exception types to preserve catch compatibility."
+      },
+      "discussion_returned": 1,
+      "discussion": [
+        {
+          "code": "V",
+          "actor": "sigmavirus24",
+          "url": "https://github.com/psf/requests/pull/6121#pullrequestreview-963260125",
+          "evidence": "Explicit policy against expanding the API."
+        }
+      ],
+      "unknown_rule": "Uncoded = no qualifying selected evidence; not absence. Discussion examples selected, not exhaustive."
+    },
+    {
+      "repo": "psf/requests",
+      "pr": 6469,
+      "author": "Zhong-z",
+      "body_url": "https://github.com/psf/requests/pull/6469",
+      "body": {
+        "D": "Separate client and server HTTP errors.",
+        "C": "Preserve HTTPError catch and message matching.",
+        "R": "Author considered simplifying message text."
+      },
+      "discussion_returned": 1,
+      "discussion": [
+        {
+          "code": "V",
+          "actor": "sigmavirus24",
+          "url": "https://github.com/psf/requests/pull/6469#issuecomment-1581049725",
+          "evidence": "Feature freeze excludes new API additions."
+        }
+      ],
+      "unknown_rule": "Uncoded = no qualifying selected evidence; not absence. Discussion examples selected, not exhaustive."
+    },
+    {
+      "repo": "psf/requests",
+      "pr": 7049,
+      "author": "tboy1337",
+      "body_url": "https://github.com/psf/requests/pull/7049",
+      "body": {
+        "D": "Explicit JSON parameters plus cookie fixes.",
+        "O": "Reports missing return in cookie helper.",
+        "C": "Promises existing data-parameter calls remain usable."
+      },
+      "discussion_returned": 1,
+      "discussion": [
+        {
+          "code": "O",
+          "actor": "sigmavirus24",
+          "url": "https://github.com/psf/requests/pull/7049#pullrequestreview-3356072769",
+          "evidence": "States PUT and PATCH already support JSON."
+        }
+      ],
+      "unknown_rule": "Uncoded = no qualifying selected evidence; not absence. Discussion examples selected, not exhaustive."
+    },
+    {
+      "repo": "rack/rack",
+      "pr": 1864,
+      "author": "simi",
+      "body_url": "https://github.com/rack/rack/pull/1864",
+      "body": {
+        "C_generic": "Body invokes compatibility without specifying its target; title identifies exception superclass change."
+      },
+      "discussion_returned": 14,
+      "discussion": [
+        {
+          "code": "C",
+          "actor": "jeremyevans",
+          "url": "https://github.com/rack/rack/pull/1864#pullrequestreview-938064574",
+          "evidence": "States exception superclass should not change incompatibly."
+        }
+      ],
+      "unknown_rule": "Uncoded = no qualifying selected evidence; not absence. Discussion examples selected, not exhaustive."
+    },
+    {
+      "repo": "rack/rack",
+      "pr": 2099,
+      "author": "JunichiIto",
+      "body_url": "https://github.com/rack/rack/pull/2099",
+      "body": {
+        "D": "Improve HTML escaping performance.",
+        "O": "Reports apostrophe encoding changes from hexadecimal to decimal form.",
+        "V": "Proposed implementation requires Ruby 2.3 or later; author unsure of supported range."
+      },
+      "discussion_returned": 24,
+      "discussion": [
+        {
+          "code": "V",
+          "actor": "jeremyevans",
+          "url": "https://github.com/rack/rack/pull/2099#issuecomment-1646878298",
+          "evidence": "Corrects supported Ruby range assumption and withdraws fallback request."
+        },
+        {
+          "code": "R",
+          "actor": "eregon",
+          "url": "https://github.com/rack/rack/pull/2099#issuecomment-1650381123",
+          "evidence": "Contrasts delegation forms with different backtrace visibility."
+        },
+        {
+          "code": "C",
+          "actor": "ioquatix",
+          "url": "https://github.com/rack/rack/pull/2099#issuecomment-2160878793",
+          "evidence": "Supports restoring previous acceptance of non-String arguments, acknowledging performance cost."
+        }
+      ],
+      "unknown_rule": "Uncoded = no qualifying selected evidence; not absence. Discussion examples selected, not exhaustive."
+    },
+    {
+      "repo": "rack/rack",
+      "pr": 2358,
+      "author": "ioquatix",
+      "body_url": "https://github.com/rack/rack/pull/2358",
+      "body": {
+        "D": "Release 3.2 maintenance and cleanup.",
+        "C": "Explicitly excludes named deprecated features from continued preservation.",
+        "V": "Versioned release and proposed support dates."
+      },
+      "discussion_returned": 6,
+      "discussion": [
+        {
+          "code": "V",
+          "actor": "jeremyevans",
+          "url": "https://github.com/rack/rack/pull/2358#discussion_r2241521627",
+          "evidence": "Discusses differentiated security support across release lines."
+        },
+        {
+          "code": "V",
+          "actor": "rafaelfranca",
+          "url": "https://github.com/rack/rack/pull/2358#pullrequestreview-3072331908",
+          "evidence": "Reports downstream application still on 2.2 and maintenance burden if support ends."
+        }
+      ],
+      "unknown_rule": "Uncoded = no qualifying selected evidence; not absence. Discussion examples selected, not exhaustive."
+    },
+    {
+      "repo": "grpc/grpc-go",
+      "pr": 3309,
+      "author": "dfawley",
+      "body_url": "https://github.com/grpc/grpc-go/pull/3309",
+      "body": {},
+      "discussion_returned": 3,
+      "discussion": [
+        {
+          "code": "R",
+          "actor": "menghanl",
+          "url": "https://github.com/grpc/grpc-go/pull/3309#issuecomment-575348523",
+          "evidence": "Asks whether to delay until balancer changes."
+        },
+        {
+          "code": "R",
+          "actor": "dfawley",
+          "url": "https://github.com/grpc/grpc-go/pull/3309#issuecomment-576794600",
+          "evidence": "Proposes proceeding independently."
+        }
+      ],
+      "unknown_rule": "Uncoded = no qualifying selected evidence; not absence. Discussion examples selected, not exhaustive."
+    },
+    {
+      "repo": "grpc/grpc-go",
+      "pr": 3742,
+      "author": "dfawley",
+      "body_url": "https://github.com/grpc/grpc-go/pull/3742",
+      "body": {
+        "D": "Remove transitional aliases.",
+        "C": "Describes migration-window scope of aliases for removed experimental API.",
+        "V": "Explicit temporary migration window and final planned step."
+      },
+      "discussion_returned": 1,
+      "discussion": [],
+      "unknown_rule": "Uncoded = no qualifying selected evidence; not absence. Discussion examples selected, not exhaustive."
+    },
+    {
+      "repo": "grpc/grpc-go",
+      "pr": 7847,
+      "author": "aranjans",
+      "body_url": "https://github.com/grpc/grpc-go/pull/7847",
+      "body": {
+        "D": "Implement OpenTelemetry tracing.",
+        "C": "Claims existing OpenCensus tracing continues during migration."
+      },
+      "discussion_returned": 0,
+      "discussion": [],
+      "unknown_rule": "Uncoded = no qualifying selected evidence; not absence. Discussion examples selected, not exhaustive."
+    },
+    {
+      "repo": "go-chi/chi",
+      "pr": 890,
+      "author": "vasayxtx",
+      "body_url": "https://github.com/go-chi/chi/pull/890",
+      "body": {
+        "D": "Expose elapsed response writing time.",
+        "C_generic": "Warns compatibility may break; no particular protection promise.",
+        "R": "Separate interface with client type assertions."
+      },
+      "discussion_returned": 3,
+      "discussion": [
+        {
+          "code": "R",
+          "actor": "VojtechVitek",
+          "url": "https://github.com/go-chi/chi/pull/890#pullrequestreview-2313057290",
+          "evidence": "Suggests opt-in design due to performance concern."
+        },
+        {
+          "code": "R",
+          "actor": "VojtechVitek",
+          "url": "https://github.com/go-chi/chi/pull/890#issuecomment-2358802852",
+          "evidence": "Proposes event hook as alternative."
+        }
+      ],
+      "unknown_rule": "Uncoded = no qualifying selected evidence; not absence. Discussion examples selected, not exhaustive."
+    },
+    {
+      "repo": "go-chi/chi",
+      "pr": 897,
+      "author": "Spartan09",
+      "body_url": "https://github.com/go-chi/chi/pull/897",
+      "body": {
+        "D": "Allow method-prefixed route patterns.",
+        "C": "Preserve handling of patterns without method prefix."
+      },
+      "discussion_returned": 4,
+      "discussion": [],
+      "unknown_rule": "Uncoded = no qualifying selected evidence; not absence. Discussion examples selected, not exhaustive."
+    },
+    {
+      "repo": "go-chi/chi",
+      "pr": 967,
+      "author": "VojtechVitek",
+      "body_url": "https://github.com/go-chi/chi/pull/967",
+      "body": {
+        "D": "Introduce replacement client-IP middleware.",
+        "C": "Keep deprecated existing function working.",
+        "R": "Separate replacement rather than in-place modification."
+      },
+      "discussion_returned": 52,
+      "discussion": [
+        {
+          "code": "V",
+          "actor": "VojtechVitek",
+          "url": "https://github.com/go-chi/chi/pull/967#issuecomment-2603217650",
+          "evidence": "Reports dependency becomes usable after dropping older Go support."
+        },
+        {
+          "code": "C",
+          "actor": "VojtechVitek",
+          "url": "https://github.com/go-chi/chi/pull/967#discussion_r3278013389",
+          "evidence": "Claims existing logging shape retained for non-opt-in clients; different output for opt-in clients."
+        }
+      ],
+      "unknown_rule": "Uncoded = no qualifying selected evidence; not absence. Discussion examples selected, not exhaustive."
+    }
+  ],
+  "limits": "Current body, not historical snapshots; prior exposure to outcomes; titles only contextual, body codes separate; selected discussion evidence, not exhaustive coding of all 110 returned items; no ratification inference, no interrater reliability, no prevalence estimate."
+}
