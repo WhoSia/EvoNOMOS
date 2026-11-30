@@ -1,0 +1,104 @@
+{
+  "preseal": "6a45ee2ff1bcc592c2bebf5aa2df2c89df996354",
+  "cohort": [
+    {
+      "repo": "go-chi/chi",
+      "ids": [],
+      "search_metadata": []
+    },
+    {
+      "repo": "psf/requests",
+      "ids": [
+        7019,
+        7023,
+        7025,
+        7026
+      ],
+      "search_metadata": [
+        {
+          "number": 7019,
+          "created_at": null,
+          "state": null
+        },
+        {
+          "number": 7023,
+          "created_at": null,
+          "state": null
+        },
+        {
+          "number": 7025,
+          "created_at": null,
+          "state": null
+        },
+        {
+          "number": 7026,
+          "created_at": null,
+          "state": null
+        }
+      ]
+    },
+    {
+      "repo": "gin-gonic/gin",
+      "ids": [
+        4346,
+        4347,
+        4350,
+        4351
+      ],
+      "search_metadata": [
+        {
+          "number": 4346,
+          "created_at": null,
+          "state": null
+        },
+        {
+          "number": 4347,
+          "created_at": null,
+          "state": null
+        },
+        {
+          "number": 4350,
+          "created_at": null,
+          "state": null
+        },
+        {
+          "number": 4351,
+          "created_at": null,
+          "state": null
+        }
+      ]
+    },
+    {
+      "repo": "labstack/echo",
+      "ids": [
+        2815,
+        2818,
+        2819,
+        2820
+      ],
+      "search_metadata": [
+        {
+          "number": 2815,
+          "created_at": null,
+          "state": null
+        },
+        {
+          "number": 2818,
+          "created_at": null,
+          "state": null
+        },
+        {
+          "number": 2819,
+          "created_at": null,
+          "state": null
+        },
+        {
+          "number": 2820,
+          "created_at": null,
+          "state": null
+        }
+      ]
+    }
+  ],
+  "limit": "search connector drops creation timestamps and state; order/window require detail readback; no replacement for empty result"
+}
