@@ -1,0 +1,82 @@
+{
+  "status": "DEVELOPMENT_NATIVE_PASS",
+  "stage": "LAW-R1-P44",
+  "preseal": "1507ca0efefdfeb92bddd6285e475df3ec249a3a",
+  "cohort": "eb282265ae09deed970d54ffcef426e8d986128e",
+  "runner": "fe2015bb8c3a613391de6216ad2ad86ae5d5f09c",
+  "runner_blob": "156e8402c4426462450e1bfadf42b9c6d250b3a5",
+  "runner_sha256": "8575be2b06bcdb2d9a6b4be1271fe5c53f527961f5a4c611c80ea4f8a6d02f42",
+  "results_sha256": "9950f7d6aaed36d5650b7331e027b5f44b71893b51a48b36bb589a7e6849d22f",
+  "environment": "Python 3.13.5, Requests 2.32.5, no network; isolated package copies; source files independently matched v2.32.5 upstream blob IDs",
+  "failed_attempt": "Worker import-origin assertion failed because interpreter startup preloaded requests; evicted requests.* from worker sys.modules, then asserted imported file origin and reran without changing frozen inputs or oracles.",
+  "cohort_outcomes": {
+    "requests": [
+      0,
+      3,
+      0
+    ],
+    "rack": [
+      3,
+      0,
+      0
+    ],
+    "grpc": [
+      2,
+      1,
+      0
+    ],
+    "chi": [
+      2,
+      0,
+      1
+    ],
+    "columns": [
+      "merged",
+      "closed_unmerged",
+      "open"
+    ],
+    "date_window_verified_from_details": true,
+    "comments_inspected": 5,
+    "selection": "keyword-enriched returned frame, first three returned unique per repo; not representative, no independent annotation"
+  },
+  "witnesses": [
+    {
+      "pr": "https://github.com/psf/requests/pull/6469",
+      "obligation_claim": "Preserve base exception catch and exact error message",
+      "review": "https://github.com/psf/requests/pull/6469#issuecomment-1581049725",
+      "decision_evidence": "Explicit feature freeze, not accepting new API additions",
+      "tested": 40,
+      "projection_equal": 40,
+      "error_cases": 24,
+      "exact_type_changed": 24,
+      "scope": "Transplanted narrow exception subclass proposal, not historical PR head; added classes use pass rather than PR docstrings; not proof all old clients compatible."
+    },
+    {
+      "pr": "https://github.com/psf/requests/pull/7049",
+      "review": "https://github.com/psf/requests/pull/7049#pullrequestreview-3356072769",
+      "tested": 8,
+      "prepared_equal": 8,
+      "old_third_positional": "TypeError for both",
+      "new_third_positional": "prepared JSON for both",
+      "decision_evidence": "Reviewer explicitly notes existing PUT/PATCH JSON support",
+      "scope": "Signature/forwarding subpatch only; no cookies changes; Session.send intercepted locally, actual request preparation not server behavior."
+    }
+  ],
+  "additional_discussion": [
+    {
+      "pr": "https://github.com/rack/rack/pull/2099",
+      "links": [
+        "https://github.com/rack/rack/pull/2099#pullrequestreview-1542114610",
+        "https://github.com/rack/rack/pull/2099#issuecomment-1646878298",
+        "https://github.com/rack/rack/pull/2099#issuecomment-1657042585"
+      ],
+      "finding": "Reviewer initially requested fallback, withdrew request after checking supported interpreter versions; alternatives explicitly compared speed, backtrace and interpreter support. No independent native reproduction here."
+    },
+    {
+      "pr": "https://github.com/go-chi/chi/pull/890",
+      "link": "https://github.com/go-chi/chi/pull/890#pullrequestreview-2313057290",
+      "finding": "Author notes compatibility concern; reviewer raises performance and opt-in alternative. No performance or authority inference."
+    }
+  ],
+  "decision": "Potential empirical paper on evidence-conditioned admissibility; not new mathematics. No causal inference, F38 activation, C5 or LAW-R2 promotion. Need independent coding, stronger matched empirical baseline and prospective time-cutoff evidence. P42/P43 historical."
+}
