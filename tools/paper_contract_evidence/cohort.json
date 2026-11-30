@@ -1,0 +1,61 @@
+{
+  "preseal": "8f270e037a81126d4f371d2affeac21e40d401ea",
+  "query_result_counts": [
+    8,
+    3,
+    6,
+    4
+  ],
+  "selected": [
+    [
+      "psf/requests",
+      6121
+    ],
+    [
+      "psf/requests",
+      6469
+    ],
+    [
+      "psf/requests",
+      7049
+    ],
+    [
+      "rack/rack",
+      1864
+    ],
+    [
+      "rack/rack",
+      2099
+    ],
+    [
+      "rack/rack",
+      2358
+    ],
+    [
+      "grpc/grpc-go",
+      3309
+    ],
+    [
+      "grpc/grpc-go",
+      3742
+    ],
+    [
+      "grpc/grpc-go",
+      7847
+    ],
+    [
+      "go-chi/chi",
+      890
+    ],
+    [
+      "go-chi/chi",
+      897
+    ],
+    [
+      "go-chi/chi",
+      967
+    ]
+  ],
+  "search_created_at": "all null in connector search; ordering not independently verified",
+  "note": "search_issues returned incompatible issue records; dedicated search_prs used with same term/date/order; no replacements"
+}
