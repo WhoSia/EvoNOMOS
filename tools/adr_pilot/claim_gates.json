@@ -136,12 +136,31 @@
         "work": "Jayasuriya et al. (2024), Understanding the Impact of APIs Behavioral Breaking Changes on Client Applications",
         "doi": "10.1145/3643782",
         "overlap": "Client-test-based behavioral compatibility evaluation."
+      },
+      {
+        "work": "Dorfer (2026), Flip Distance Between Triangulations of Convex Polygons is NP-Complete",
+        "url": "https://arxiv.org/abs/2602.22874v2",
+        "overlap": "Complexity of a specific geometric reconfiguration problem; preprint status, no automatic hardness transfer to HARC. Full text not audited in this turn."
       }
     ],
     "candidate_distinction": "Joint source-grounded admissibility model over time-indexed independently evidenced edit authority Γ, versioned protected-client observations/contracts C, runtime resource ownership/lifetime obligations ρ, future demand family D and costs, and repair sequences satisfying constraints at every intermediate state. This is a candidate distinction, not a novelty-cleared result.",
     "strongest_baseline": "Equal-information composition of history-based repair/co-change, static/logical dependency and CIA metrics, socio-technical coordination, breaking-change policy, and ordinary time-indexed access control plus contextual refinement/frame checking. Include ordinary time-expanded planning, reconfiguration, and MSS/T-MSS where assumptions match; directed/time-varying rights alone do not establish novelty.",
     "falsifier": "If the strongest equal-information composition reproduces HARC's admissible repair sets/frontiers/certificates, or HARC fails a pre-registered prospective held-out comparison with independently adjudicated Γ/C/D, stop or narrow the novelty claim.",
     "evidence_limits": "Rack and grpc-go results are source-grounded execution verification after patches were read, not blind prediction of unseen future changes. Commit authorship or PR approval alone does not establish legal ownership or complete edit rights. Public PDF links are in Drive 00_MISSING_LITERATURE.txt; raw PDF bytes were not transferred to Drive, so the works remain missing.",
-    "gate": "No C5/LAW-R2 escalation. P42/P43 historical; P44 current. Preserve standard contextual/frame proof classification; no proof-superiority claim."
+    "gate": "No C5/LAW-R2 escalation. P42/P43 historical; P44 current. Preserve standard contextual/frame proof classification; no proof-superiority claim.",
+    "literature_custody_20261201": {
+      "status": "PDF_FILES_LOCATED_NOT_FULLTEXT_AUDITED",
+      "note": "Central ledger numbering changed as the owner acquired PDFs. Crosswalk by title/identifier, not recycled entry number. Prior references already cover Coester–Tudose, Gan–Sun–Umboh, Bubeck et al., Barnes et al., Chondamrongkul–Sun and Jayasuriya et al.; retain them. Dorfer added as a scoped preprint rival. The latest raw missing ledger no longer contains the old 040–045 entries; do not re-add acquired files.",
+      "files": [
+        "2602.22874v2.pdf",
+        "2605.10927v1.pdf",
+        "2607.07098v1.pdf",
+        "LIPIcs.ITCS.2021.21.pdf",
+        "ase13.pdf",
+        "Software-evolutionary-architecture-Automated-planning-for-functional-changes.pdf",
+        "jayasuriya-fse-2024.pdf"
+      ],
+      "limits": "Located by Drive intake filenames and available bibliographic metadata, not full byte/content audit or literature review."
+    }
   }
 }
