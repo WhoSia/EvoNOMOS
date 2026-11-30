@@ -1,0 +1,40 @@
+{
+  "status": "SCENARIO_ONLY_PRE_EXECUTION",
+  "base": "91ddf82d5ba7edc501928715c551449e3e57627d",
+  "purpose": "Answer Claude 20:35/20:50 request: derive paired Brier variance from an explicit hypothetical signal model, simulate conditional t power and joint accrual instead of assuming sd independent of prevalence.",
+  "model": {
+    "m": 5,
+    "p": [
+      0.02,
+      0.05,
+      0.1,
+      0.2
+    ],
+    "rho": [
+      0,
+      0.2,
+      0.5
+    ],
+    "eta": [
+      0,
+      0.05,
+      0.2
+    ],
+    "skill": [
+      0.1,
+      0.25
+    ],
+    "outcomes": "independent clusters, beta-binomial within; rho=0 binomial",
+    "signal": "binary signal S conditional on Y, symmetric error eta; conditional signals independent given labels; marginal posterior Q=P(Y=1|S) uses known p",
+    "forecast": "baseline p; alternate p+lambda*(Q-p), lambda chosen to attain desired mean Brier gain skill*p*(1-p); unavailable if maximum Bayes skill below target",
+    "variance": "enumerate k positive labels and two conditional signal counts; exact cluster Brier difference distribution and event indicator",
+    "planning": "normal-paired t noncentral power and binomial positive-cluster gate; candidate n=max(n_t,n_event), floor20 cap10000; Monte Carlo 10000 draws from multinomial cluster category count distribution; exact paired sample t, zero variance recorded as nonrejection (undefined test), empirical joint probability; Wilson 95% interval. No search for guaranteed minimal simulated n; no real forecast, independent adjudication, or activation."
+  },
+  "falsifiers": [
+    "eta=0 exact moments mismatch Claude formula",
+    "expected Brier improvement differs from target",
+    "probability mass not 1",
+    "zero variance case silently treated as success"
+  ],
+  "limits": "Synthetic calibrated signal, outcome conditional generation is not deployable forecaster; no empirical predictive skill or planning sample size; fixed p known to both arms; no censoring or cross-org dependence. Compare approximations, do not activate S3."
+}
