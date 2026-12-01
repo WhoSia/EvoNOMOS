@@ -1,0 +1,71 @@
+{
+  "status": "NATIVE_METHOD_REPLAY_PASS_RANK_REVERSAL_NOT_OBSERVED",
+  "preseal": "761b31310ad827faf91d354144a18023c4020f84",
+  "runner": "3c20e17fc44343d17ab66fe02c964054a1d82bf1",
+  "runner_blob": "1d9e893626020618072ebcf5a7ad87f8529bad4c",
+  "runner_sha256": "3386ad5e1587f1620c2ef8570e6245be0124a98717763ead0d11c23323882e6d",
+  "results_sha256": "54c90306d813ba4b6578e8fda2ebee7dc61459690dad50bca8346a3fad2df1bd",
+  "environment": {
+    "ruby": "3.3.8",
+    "erb": "4.0.3",
+    "branch": "ERB::Escape"
+  },
+  "source_links": [
+    "https://github.com/rack/rack/pull/2099",
+    "https://github.com/rack/rack/pull/2202"
+  ],
+  "results": {
+    "old": [
+      8,
+      8,
+      14
+    ],
+    "direct": [
+      7,
+      8,
+      8
+    ],
+    "restored": [
+      7,
+      8,
+      14
+    ],
+    "wrapper": [
+      7,
+      8,
+      14
+    ],
+    "nil_fallback": [
+      7,
+      8,
+      9
+    ],
+    "columns": [
+      "string_exact",
+      "string_normalized",
+      "broad_normalized"
+    ],
+    "median_seconds_80000_calls": {
+      "old": 0.06244692999999302,
+      "direct": 0.008501924999990251,
+      "restored": 0.00734177900000077,
+      "wrapper": 0.01181730799999059,
+      "nil_fallback": 0.009711937999981046
+    },
+    "feasible": {
+      "string_exact": [],
+      "string_normalized": [
+        "direct",
+        "restored",
+        "wrapper",
+        "nil_fallback"
+      ],
+      "broad_normalized": [
+        "restored",
+        "wrapper"
+      ]
+    },
+    "best": "restored by sample median under both nonempty contracts; no strict rank reversal"
+  },
+  "limits": "Known outcome retrospective development; original method excerpts in small modules, not full Rack checkout; no upstream blob identity claim for extracted runner. DNS failure for direct source retrieval. Source file blob IDs from connector. Timings seven repeats on one Ruby installation, not causal performance estimate; no historical interpreter claim, no confidence interval. Runtime contract not ratified universally. No C5, S3, LAW-R2 escalation."
+}
