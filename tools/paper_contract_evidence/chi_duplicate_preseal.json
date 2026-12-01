@@ -1,0 +1,39 @@
+{
+  "status": "RETROSPECTIVE_DUPLICATE_PATCH_PRESEAL",
+  "base": "211419f9a3995ceb94d81e5ce49de8781fccf722",
+  "upstream": "https://github.com/go-chi/chi/issues/1067",
+  "source": {
+    "base": "a54874f0e2f12647a19e82ee70dfa8185014100c",
+    "blob": "367e0fcd92c42e38019aa7c1aac67a86a4ffcfaa",
+    "heads": {
+      "1068": [
+        "906059d1564ed31ab5bee6bb4a281763a4ae046e",
+        "c6dd98b381f2753341ada39f1e311d08c5da3d0e"
+      ],
+      "1071": [
+        "ba1f76b6f95624ab72005ea7b696670565404b52",
+        "f2df7a7634f23f2a9116e5b5abc9c0fcc4e08dad"
+      ],
+      "1078": [
+        "0b1a2aaad19a23e6efef32edf63cfba0d9e0a0c3",
+        "8eafb8ad2b2624ac7caea8a352cfed1ee4878151"
+      ],
+      "1085": [
+        "db6f3e2b9e37c7c9a8f82e1ff9307562ebf7e725",
+        "b2de875283e9a61e51dc5ad6872ae1b3fdcdb35e"
+      ],
+      "1093": [
+        "5b1020b1c1b0fa1591e7351a5d93ab14ebc5c850",
+        "34b0d8cc8bf4ca4c3970c26fefc9d0690245ebe3"
+      ]
+    }
+  },
+  "known": "P42 previously tested #1093, not independent case. Five PRs and dispositions already read; no blinding. Five code alternatives share one defect and base, not five independent demands.",
+  "experiment": "Exact full wrap_writer.go bytes for six arms, deterministic Go test generated separately. Cross 2^3 tee/discard/source WriterTo flags, length 0/3/40000, four downstream/tee fault scenarios (normal, downstream partial error, tee full-count error, tee partial error), plus 2 paths (direct Write and ReadFrom). Compare full observation traces except BytesWritten against old; check actual sink length and returned count separately under discard; no assert that upstream comment defines discarded count. Compare candidate vectors with each other; retain any shared defect. Normalize Go AST ignoring comments and positions; compare production-only normalized bodies, not tests or entire PR.",
+  "predictions": [
+    "All five candidates same bounded behavior; only ReadFrom+Tee positive transferred byte count can differ from old; with partial tee write in discard mode, count may differ from total input and is not an asserted universal contract.",
+    "Known later #1110 title indicates discard issue; do not treat discovery as blind.",
+    "Identical observed technical class includes different dispositions; duplicate reasons explicitly documented only where available. No causal effect or estimate of merit."
+  ],
+  "limits": "No source changes upstream; not whole Chi checkout, no real workload, no independent adoption forecast, no new structural law."
+}
