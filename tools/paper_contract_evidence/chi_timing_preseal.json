@@ -1,0 +1,38 @@
+{
+  "status": "DEVELOPMENT_PRESEAL",
+  "parent": "dffbd28c58a81533867404c9f2d054ee6c019e3b",
+  "upstream": {
+    "pr": "https://github.com/go-chi/chi/pull/890",
+    "base": "fcdb1329609a395afb1dac4c5f2bc777b35f0f17",
+    "head": "1bfa1de69a4aeb417966d3adb9ee374def9613de",
+    "old_blob": "cf5c44de1379000149e813dfbe7ab8ca4a313625",
+    "proposed_blob": "1ae1cd1237c38cfc4d6f85a4843703ed76ce5e03",
+    "file": "middleware/wrap_writer.go"
+  },
+  "arms": {
+    "old": "Exact old source",
+    "proposal": "Exact PR source",
+    "extension": "Remove only new method declaration from old public interface; retain proposal instrumentation and method on concrete types. Not true opt-in timing."
+  },
+  "tests": {
+    "compile": [
+      "old caller",
+      "research-authored explicit external implementer",
+      "research-authored embedded external implementer",
+      "new caller using direct method",
+      "new caller using optional capability assertion"
+    ],
+    "behavior": [
+      "old output status/bytes/body across all arms",
+      "explicit and implicit WriteHeader followed by Write",
+      "io.ReaderFrom path with delayed writer, explicit header; inspect elapsed increment"
+    ],
+    "timing": "5 repetitions, delays 30ms, assertions based on source-supported margins; retain noisy failures. No network. Compare only illustrative exclusive duration semantics, not claim PR author specified all paths precisely."
+  },
+  "predictions": [
+    "proposal breaks explicit implementer; extension preserves it; both support assertion for library-created writer",
+    "implicit header counted twice by proposal; explicit header once; fast ReaderFrom path after header omitted; extension alone cannot fix these",
+    "old caller and embedded implementer compile under all arms"
+  ],
+  "limits": "Retrospective development, known patch, synthetic client types not verified real external users. No empirical performance overhead or observed labor, no C5/LAW-R2."
+}
