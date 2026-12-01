@@ -1,0 +1,47 @@
+{
+  "status": "DEVELOPMENT_PRESEAL",
+  "base": "99c166086614e7c89d36c67c82e5fb7052e8805f",
+  "upstream": {
+    "old": {
+      "commit": "444dc8a130663159ed490f25948b73ff9b5fbba0",
+      "blob": "79cbbefc2f101ba2dedc3fb9e407854543bd1340"
+    },
+    "direct": {
+      "commit": "1939a54a9a03f060e9b742fdb98dae2e9236f6dc",
+      "blob": "e4fcc1a9f95c3004e21b45815165b41f0105a0a9"
+    },
+    "restored": {
+      "commit": "d40896dc57216a1e39dcc3e39ba1a9d53a8d16ea",
+      "blob": "46ec9680ba57de2f459a4f4be31a0b6ba9a808e9"
+    }
+  },
+  "scope": "Execute exact method/constant excerpts from connector, not full source checkout (DNS blocked). Compare historical old/direct/restored, and explicit CGI wrapper and nil-only fallback from PR discussions as candidate alternatives. No security exploit tests. Ruby 3.3.8 local. Preserve output/error class and reported string representation vs decoded semantic equivalence; diagnostics separate. Performance benchmark descriptive only, fixed seeded order and 7 repeats, no causal labor estimate.",
+  "inputs": [
+    "plain",
+    "ampersand",
+    "angle",
+    "apostrophe",
+    "doublequote",
+    "unicode",
+    "empty",
+    "nil",
+    "integer",
+    "false",
+    "symbol",
+    "object to_s",
+    "object to_str",
+    "string subclass"
+  ],
+  "contracts": {
+    "string_exact": "same string results as old, apostrophe exception retained in separate policy",
+    "string_normalized": "same string results after decoding numeric apostrophe representation only",
+    "broad_normalized": "same normalized value or error class as old for all declared inputs",
+    "demand": "use standard library escape implementation; exclude old regex arm for demand"
+  },
+  "predictions": [
+    "direct will fail nil and integer; nil-only alternative fails at least integer; restored branch and to_s wrapper may differ on to_str object, check and retain",
+    "do not treat a narrower client contract as historically ratified",
+    "broad contract may change feasible set; rank by measured median time only among feasible alternatives; if rank reversal fails retain it"
+  ],
+  "limits": "Retrospective selected case, known diff and reported bug. No general architecture ranking, native method extraction not full Rack regression suite, no S3/C5 promotion."
+}
