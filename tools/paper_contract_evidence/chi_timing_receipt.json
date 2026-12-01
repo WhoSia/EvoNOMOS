@@ -1,0 +1,84 @@
+{
+  "status": "NATIVE_PASS_SEMANTIC_COUNTEREXAMPLE",
+  "preseal": "5fef8e530fb18ba647fea39385f218056e0175b9",
+  "runner": "38af8a6536dc45799166d394e038f316641d1883",
+  "runner_blob": "531da77f737cffc7102835694bc77f9a6b6aa2f7",
+  "runner_sha256": "4a77dd54a8aa0607e8db7984ba02d9655681b24795a4eb3aee10422939bbe398",
+  "results_sha256": "6f712741e7c782fbd17f07135313be1cc17c033677157425bf197c3db745734f",
+  "environment": "Go 1.23.2 linux/amd64, GOPROXY off; isolated module, full pinned wrap_writer.go, not full Chi checkout",
+  "source_recovery": "Direct raw GitHub download failed DNS. Connector text transcription initially failed Git hash check due to one comment punctuation character; corrected against exact connector line. Both final local source blobs match upstream IDs.",
+  "source_blobs": {
+    "old": "cf5c44de1379000149e813dfbe7ab8ca4a313625",
+    "proposal": "1ae1cd1237c38cfc4d6f85a4843703ed76ce5e03",
+    "extension": "b57684e89adfd2ac20df0b320e96cec9fbe5c345"
+  },
+  "compile_cases": 15,
+  "runtime_cases": 45,
+  "compile": {
+    "columns": [
+      "old_caller",
+      "explicit_implementer",
+      "embedded_implementer",
+      "direct_new_caller",
+      "assertion_new_caller"
+    ],
+    "old": [
+      true,
+      true,
+      true,
+      false,
+      true
+    ],
+    "proposal": [
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
+    "extension": [
+      true,
+      true,
+      true,
+      false,
+      true
+    ]
+  },
+  "timing_medians_ms": {
+    "proposal": {
+      "explicit": [
+        60.423,
+        60.419
+      ],
+      "implicit": [
+        60.544,
+        90.75
+      ],
+      "readfrom": [
+        60.461,
+        30.204
+      ]
+    },
+    "extension": {
+      "explicit": [
+        60.487,
+        60.482
+      ],
+      "implicit": [
+        60.504,
+        90.73
+      ],
+      "readfrom": [
+        60.448,
+        30.211
+      ]
+    },
+    "columns": [
+      "wall",
+      "reported"
+    ]
+  },
+  "checks": "45/45 legacy status/bytes/body match; all 15 compile outcomes expected; both timed arms each 5/5 explicit within 5ms, 5/5 implicit overcount >20ms, 5/5 ReadFrom omission with unchanged accumulator and body wall >=25ms. Old arm no timing capability.",
+  "interpretation": "Interface extension restores synthetic explicit implementer compilation, but neither fixes nested timing nor missing fast path. Separate interface does not remove instrumentation overhead; not genuine opt-in implementation. Compile success of assertion is not proof of availability on all third-party values. This is a source-grounded witness to independently testable type and runtime obligations; no new Go compatibility law or general architectural causal result.",
+  "limits": "Retrospective, selected PR source. External implementers and delayed writer are research-authored, not actual downstream corpus. Exclusive elapsed-wall semantics are research oracle, not ratified API contract; no historical performance estimate or production benchmark. Raw output local pending Drive transfer. P44 running; C5 blocked; LAW-R2 HOLD; S3 HOLD."
+}
