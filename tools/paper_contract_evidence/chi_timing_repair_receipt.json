@@ -1,0 +1,30 @@
+{
+  "status": "NATIVE_DETERMINISTIC_PASS_CONTRACT_DEPENDENT",
+  "preseal": "6dfb96a174844d55af22eed2443f170f3e07b36d",
+  "runner": "692de00d92a894966b4f0aca4d1e648279cb918d",
+  "runner_blob": "387d690d0b7e3efdd4e02ffab92c0f738deae84d",
+  "runner_sha256": "0385e643a253a477a2294921affdcbb9649b5c7acc12e83cedbf1a68852989c4",
+  "results_sha256": "acf96c6f0be77ba5cd8416f9bb51d4dd179d8e919a4eb88f005568f7a325aeb2",
+  "environment": "Go 1.23.2 linux/amd64 offline isolated module",
+  "source_blobs": {
+    "old": "cf5c44de1379000149e813dfbe7ab8ca4a313625",
+    "primitive": "de1bf633f82cacc864c272d0001ee5e553ef4b0c",
+    "envelope": "7306d614b95d37fae5e8a4ce5c8a5fb829e2b7ee"
+  },
+  "summary": {
+    "arms": 3,
+    "rows_per_arm": 19,
+    "rows_total": 57,
+    "legacy_equal": 38,
+    "timed_oracle_pass": 34,
+    "timed_cross_contract_difference": 5,
+    "disabled_cases": 4,
+    "disabled_clock_reads": 0
+  },
+  "contracts": {
+    "primitive": "downstream WriteHeader/Write/ReadFrom/Flush time, excluding separate tee call; ReadFrom may include time reading source",
+    "envelope": "outermost instrumented wrapper call interval, including tee, depth guard for nested calls"
+  },
+  "witness": "Tee Write, Tee ReadFrom, Tee error give 8 vs 21 synthetic time units; without tee the deterministic clocks agree. Legacy tee ReadFrom counts 6 bytes for body abc (inherited behavior preserved, not endorsed). Constructor leaves exported legacy interface unchanged and returns separate observer closure, enabling clock only when requested. Zero clock reads does not imply zero runtime/memory overhead.",
+  "limits": "Research-authored candidate alternatives and oracle, prior proposal inspected. Exact old wrap_writer.go only, not full Chi checkout. No separate external-client recompile in this turn, no true wall-time performance, panic, reentrant/concurrent behavior, Push/Hijack duration, or all wrapper capability combinations. No general causal law, no new mathematical theorem, no C5/S3/LAW-R2 escalation."
+}
