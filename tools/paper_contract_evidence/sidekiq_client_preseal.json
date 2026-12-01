@@ -1,0 +1,23 @@
+{
+  "status": "RETROSPECTIVE_CLIENT_WITNESS_PRESEAL",
+  "parent": "f4f107d85fcc6ee08a269a4cf321db74a8c404fe",
+  "source": {
+    "sidekiq": "v7.2.4",
+    "helper_blob": "b7626500ea2e6b6e9febd74378925cae4215bda2",
+    "retry_template_blob": "52ad9ac4a27f3226bfa09a80debd414c10107880",
+    "scheduled_template_blob": "cebab037b14f4467e1172f9e49fbfad3db4ccd09",
+    "gemspec_blob": "29b405a320b47d4a18aa5a38d26b0adf1c156ad6",
+    "reported_issue": "https://github.com/sidekiq/sidekiq/issues/6325",
+    "upstream": "rack_escape_preseal.json"
+  },
+  "scope": "Historical method excerpts plus exact Sidekiq h helper and two retry template expressions; synthetic hash inputs, not complete Sidekiq/Redis/Rails checkout, not reproduction of reported scheduled route. Source-read before preseal; no blind inference.",
+  "inputs": [
+    null,
+    "normal",
+    123,
+    false
+  ],
+  "cross_product": "error_class × error_message, 16 inputs per Rack arm",
+  "predictions": "old/restored/wrapper render all 16; direct fails any non-string; nil fallback still fails integer and may lose false value. Compare exact rendered text and completion separately. No attack payloads.",
+  "limits": "Reported failure corroborates dependence, not proof of legal contract or full client coverage. No general law or new benchmark claim."
+}
