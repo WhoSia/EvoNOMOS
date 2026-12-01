@@ -1,0 +1,65 @@
+{
+  "status": "PASS_INSTALLED_RUNTIME_NOT_HISTORICAL_CHECKOUT",
+  "preseal": "72a98ef8d2c6358fe4f759357e292a79f9794917",
+  "runner": "beca338dc1cd81b027660d09ff1f7f8d10f54141",
+  "runner_blob": "6a01ca7d1683ee58df2b270ff39f1dadbbeb2671",
+  "runner_sha256": "c2abeed514a435099675bb12055d885ce0d2ca66d5fb14fdd1d877affad5dae8",
+  "result_sha256": "f7a3f3ed9b1eabb9e70313a87fb8ae90279dadd69bfdf88befd523e5cfcffb7a",
+  "environment": {
+    "python": "3.13.5",
+    "attrs": "26.1.0",
+    "installed_make_sha256": "1fb387d9e592e429c1ccb5233451355b299f3eb985d6bf1fbf644f76df4cb980"
+  },
+  "pairs": 384,
+  "executions": 1152,
+  "results": {
+    "tuple": 24,
+    "named": 384,
+    "tuple_old_order": 384
+  },
+  "strata": {
+    "same_order": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "same_names_reordered": [
+      30,
+      0,
+      30,
+      30
+    ],
+    "drop_only": [
+      54,
+      12,
+      54,
+      54
+    ],
+    "add_only": [
+      144,
+      6,
+      144,
+      144
+    ],
+    "add_and_drop": [
+      150,
+      0,
+      150,
+      150
+    ]
+  },
+  "columns": [
+    "cases",
+    "tuple",
+    "named",
+    "tuple_old_order"
+  ],
+  "collision": "Fixed destination abc, identical tuple (11,22,33) and six possible original orders require six distinct name-value mappings. Any decoder without extra info can identify at most one exactly per fixed output, equally weighted success at most 1/6. Known order or names suffices on this family; not universal schema migration guarantee.",
+  "limits": "Historical source methods inspected, installed current runtime only. No arbitrary pickle loading. Synthetic generated classes; no actual historical database migration, field rename or type change, empirical probabilities, labor cost or proof of original bug reproduction. Classical schema evolution and information collision explain witness; no C5 promotion.",
+  "rivals": [
+    "Piccioni, Oriol & Meyer 2013, 10.1109/TSE.2011.123",
+    "Banerjee et al. 1987 Semantics and implementation of schema evolution in object-oriented databases",
+    "Java serialization symbolic field binding"
+  ]
+}
