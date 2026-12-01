@@ -1,0 +1,62 @@
+{
+  "status": "NATIVE_MATCHED_DUPLICATE_WITNESS",
+  "preseal": "97dd029d660d7806fb9bf3b83dec346fa7b31e19",
+  "runner": "dcc5a98990f9f5a5720df566564244d3cefb80a2",
+  "runner_blob": "683283426f218b184f39bf167ccf797df47dfa48",
+  "ast_runner": "d49bd8afaf25e29d87d4e956107312e07202f798",
+  "ast_runner_blob": "65a8d442c1962d04696216563bd29a5f46112156",
+  "results_sha256": "05ed9194207dadf60e376a9dfa6f9cd362345e9a701e6431b7d6b421b27d0d62",
+  "environment": "Go 1.23.2 linux/amd64; exact six pinned source files, isolated offline module, not full Chi checkout",
+  "observations": {
+    "rows_per_arm": 192,
+    "rows_total": 1152,
+    "candidate_equal_to_1085": {
+      "1068": 192,
+      "1071": 192,
+      "1078": 192,
+      "1085": 192,
+      "1093": 192
+    },
+    "old_noncount_projection_equal": 192,
+    "corrected_count_cases": 32,
+    "discard_nonempty_sink_cases": 16
+  },
+  "ast": {
+    "normalization": "Go parser without comments, ast.Fprint filtered position and object/scope fields. Initial go/format output retained blank-line differences; replaced with structural comparison.",
+    "groups": [
+      [
+        "1068",
+        "1078",
+        "1085"
+      ],
+      [
+        "1071",
+        "1093"
+      ]
+    ],
+    "hashes": [
+      "3b9809746fe8c503cac04bbcef43bfaecd47caef3d4a1916835927ba42cbc9ba",
+      "81e5ef43477bf2451840cab00068811a74c2b24a71a6c6da54c2d1199cef5152"
+    ]
+  },
+  "decisions": {
+    "1068": "closed unmerged; author explicitly closed to reduce queue",
+    "1071": "closed unmerged; author explicitly duplicate of #1068",
+    "1078": "closed unmerged; reason unknown",
+    "1085": "merged after approval",
+    "1093": "closed unmerged; maintainer explicitly duplicate of #1085"
+  },
+  "links": [
+    "https://github.com/go-chi/chi/issues/1067",
+    "https://github.com/go-chi/chi/pull/1068#issuecomment-4317247051",
+    "https://github.com/go-chi/chi/pull/1071#issuecomment-4138659292",
+    "https://github.com/go-chi/chi/pull/1085#pullrequestreview-4303758017",
+    "https://github.com/go-chi/chi/pull/1093#issuecomment-4467139207"
+  ],
+  "rivals": [
+    "10.1109/TSE.2020.3018726",
+    "10.1145/3241980",
+    "10.5220/0013289000003928"
+  ],
+  "limits": "Single known issue, selected duplicate PRs; prior P42 #1093 replay acknowledged. No independent demands or general semantic equivalence. Production file only; PR test suites and entire diff not equivalent claims. Synthetic observations omit wall time and other contexts. Actual acceptance can differ among same observed production behavior; no causal identification of merge preference. All candidates inherit no-tee Discard bypass; later #1110 title already known. No security exploit testing. No C5/S3/LAW-R2 promotion. Raw result local only."
+}
