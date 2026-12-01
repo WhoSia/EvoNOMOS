@@ -1,0 +1,32 @@
+{
+  "status": "DEVELOPMENT_PRESEAL",
+  "base": "a72dbe6e13e0de6b8895880060368251d0474fad",
+  "source": "Chi #890 old cf5c44de1379000149e813dfbe7ab8ca4a313625 and proposed 1ae1cd1237c38cfc4d6f85a4843703ed76ce5e03",
+  "question": "Does interface segregation alone suffice for timing semantics, and do different observation boundaries require different instrumentation structure?",
+  "arms": {
+    "old": "exact old source",
+    "proposal": "exact PR head",
+    "primitive": "old interface, opt-in clock, instrument underlying WriteHeader/Write/ReadFrom/Flush calls separately, exclude tee",
+    "envelope": "same opt-in clock and interface, outermost public operation envelope, includes tee and nested operations once"
+  },
+  "oracle": {
+    "primitive": "sum of time in downstream header/write/readfrom/flush calls; excludes tee",
+    "envelope": "union of outer wrapper operation intervals; includes tee; sequential operation only",
+    "time": "deterministic fake clock stepped by synthetic downstream and tee operations; do not claim actual wall performance"
+  },
+  "cases": [
+    "explicit header+write",
+    "implicit header+write",
+    "duplicate header",
+    "direct ReadFrom explicit and implicit header",
+    "tee Write",
+    "tee ReadFrom",
+    "Flush on fresh writer",
+    "Write with error",
+    "tee error",
+    "disabled mode"
+  ],
+  "protection": "status, byte counter, body, tee output, error, optional interfaces vs exact old source; retain inherited quirks, including tee ReadFrom byte count. No claim of full client coverage.",
+  "prediction": "Primitive and envelope agree without tee; envelope includes tee, primitive excludes. Both preserve old interface and old behavior in tested cases; disabled clock must never be read; cannot claim universally zero overhead. PR proposal tested separately with wall clock in prior receipt; no fake-clock retrofit presented as exact source.",
+  "limits": "Retrospective selected source, hypothetical measurement contracts, synthetic tests not user adoption, no novelty from ordinary instrumentation or Go interface extension. No C5/S3/LAW-R2 promotion."
+}
