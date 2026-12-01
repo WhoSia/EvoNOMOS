@@ -1,0 +1,36 @@
+{
+  "status": "PASS_DOWNSTREAM_EXCERPT_ONLY",
+  "preseal": "f5c0792a33ef72bcccfc3e1b36fcf5195145c45c",
+  "runner": "f37e73216a48c76fdbc459b7616242635fa223a1",
+  "runner_blob": "f7861f61620fd04c1189a4310a83ef86c746c463",
+  "runner_sha256": "e495c7857f2cddbef412ffc58817c9e16df6cd2c85792786f2d0a3f779dd07df",
+  "results_sha256": "d9b54c8387f9346579b38e386bd5c3cdfcde3bcda26956ae08e659f3c90cff30",
+  "environment": {
+    "ruby": "3.3.8",
+    "erb": "4.0.3"
+  },
+  "summary": {
+    "old": {
+      "completed": 16,
+      "exact_old": 16
+    },
+    "direct": {
+      "completed": 1,
+      "exact_old": 1
+    },
+    "restored": {
+      "completed": 16,
+      "exact_old": 16
+    },
+    "wrapper": {
+      "completed": 16,
+      "exact_old": 16
+    },
+    "nil_fallback": {
+      "completed": 9,
+      "exact_old": 4
+    }
+  },
+  "source_issue": "https://github.com/sidekiq/sidekiq/issues/6325",
+  "limits": "Actual downstream helper and two retry template expressions with synthetic inputs, not complete scheduled page reproduction. Retrospective known issue. No general law, frequency estimate, normative obligation or cost reversal inferred. Prior API interaction snapshot work is a strong rival. S3 HOLD C5 BLOCKED."
+}
