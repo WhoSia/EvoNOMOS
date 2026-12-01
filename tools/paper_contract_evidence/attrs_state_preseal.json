@@ -1,0 +1,13 @@
+{
+  "status": "DEVELOPMENT_STATE_SCHEMA_PRESEAL",
+  "parent": "b0fe0cec2ecc474dd77746c396cb10b8d2a5c978",
+  "source": {
+    "issue": "https://github.com/python-attrs/attrs/pull/1085",
+    "historical_tuple": "22.1.0 / 4d1afe3fc8a445e7244b48f60512f453d4720361",
+    "regression_base": "882805e173ba970f381ed8f162b650eb7fbc1160 / 1bb0f5089595455a2738827879843342ecd7dd8b",
+    "fix": "8eb51fe3c0b5a0f401e79c93c28d1839f7de75b0 / 014b7bc230d3f33bb971b7512000e05e5f929af7"
+  },
+  "runtime": "installed attrs 26.1.0, direct invocation of actual generated __getstate__/__setstate__ methods on benign classes; no historical checkout or pickle loading. Historical tuple simulated from exact documented order; current implementation inspected.",
+  "design": "6 permutations of (a,b,c) old schemas, 64 ordered nonempty subsets of (a,b,c,d) new schemas. Source values distinct positional 11,22,33. Three arms: legacy tuple, current named dictionary, legacy tuple with separately supplied old order converted into named map. Same goal: preserve common names and their values, leave new-only fields unset. Count exact projection, not runtime performance. For any fixed destination permutation abc, same tuple across six old orders requires six distinct projections; any deterministic state-only decoder cannot satisfy more than one of those six equally represented worlds. Verify equality of mapping and named+order arms, retain negative results and count all 384 pairs per arm.",
+  "limits": "Actual library runtime with synthetic schemas, not actual client history, no measured adaptation cost, no new information theory, not universal serialization claim. Prior information-boundary work relevant. No C5 or LAW-R2 promotion."
+}
