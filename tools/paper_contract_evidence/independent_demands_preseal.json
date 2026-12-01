@@ -1,0 +1,15 @@
+{
+  "status": "DEVELOPMENT_COHORT_PRESEAL",
+  "base": "05159fbab3ea4ceb36a261339f44f733f5e80dd3",
+  "question": "Can actual independently authored demands and explicit preservation clauses be identified before proposing a matched structural cost experiment?",
+  "repositories": [
+    "pallets/click",
+    "python-attrs/attrs",
+    "pallets/markupsafe"
+  ],
+  "query_template": "repo:{repo} \"backward compatibility\" in:title,body created:2021-01-01..2025-12-31",
+  "selection": "Request created ascending, cap 8 each, first 3 unique returned IDs per repo; do not replace inaccessible, empty or irrelevant entries. No claim exhaustive or independently randomized. Verify actual dates and ordering from details. Exclude security-specific implementation details from records.",
+  "coding": "D explicit requested behavior, C specific preservation or exclusion, O observed old behavior, V version policy, R alternatives; U unknown. PR body currently returned may differ from opening time. Record distinct issue clusters only if explicit link; no inferred independent sampling. Separate production files, tests, documentation, costs only descriptive proxies.",
+  "baseline": "Classical compatibility + ordinary planning with equal information; no architecture-counterfactual claim from observed diffs. Compare feasible case coverage; stop rather than force synthetic reversal.",
+  "limits": "Development cohort not blinded; no C5 or F38 activation, no independence of authors/projects implied by repo names. Prior repo-name commit search empty does not prove no prior exposure."
+}
