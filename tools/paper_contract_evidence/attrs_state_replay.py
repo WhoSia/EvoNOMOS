@@ -47,7 +47,6 @@ def run():
     source=Path(inspect.getsourcefile(attr._make._ClassBuilder)).read_bytes()
     return {'python':sys.version,'attrs':importlib.metadata.version('attrs'),'installed_make_sha256':hashlib.sha256(source).hexdigest(),'pairs':len(rows),'executions':len(rows)*3,'totals':totals,'strata':strata,'collision':collision,'rows':rows}
 
-
 if __name__=='__main__':
     result=run()
     Path(__file__).with_name('results.json').write_text(json.dumps(result,indent=2)+'\n')
