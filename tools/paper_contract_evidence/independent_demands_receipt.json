@@ -1,0 +1,58 @@
+{
+  "status": "DEVELOPMENT_INTAKE_ONLY",
+  "preseal": "b0fe0cec2ecc474dd77746c396cb10b8d2a5c978",
+  "returned": 6,
+  "requested_max": 9,
+  "rows": [
+    {
+      "repo": "pallets/click",
+      "pr": 1797,
+      "created": "2021-03-01",
+      "type": "dependency bot update",
+      "merged": true
+    },
+    {
+      "repo": "pallets/click",
+      "pr": 2315,
+      "created": "2022-07-01",
+      "type": "CI bot update",
+      "merged": true
+    },
+    {
+      "repo": "pallets/click",
+      "pr": 3056,
+      "created": "2025-09-07",
+      "type": "human-authored behavior proposal",
+      "merged": false,
+      "D": "help context with interspersed arguments",
+      "V": "maintainer states argument ordering intentionally disambiguates command parsing",
+      "evidence": "https://github.com/pallets/click/pull/3056#issuecomment-3264114162"
+    },
+    {
+      "repo": "python-attrs/attrs",
+      "pr": 1085,
+      "created": "2023-01-13",
+      "type": "human-authored behavior repair",
+      "merged": true,
+      "D": "restore pre-22.2.0 tuple state reading",
+      "O": "reported existing cache data could not restore object attributes",
+      "C": "preserve access to historical state",
+      "evidence": "https://github.com/python-attrs/attrs/pull/1085"
+    },
+    {
+      "repo": "pallets/markupsafe",
+      "pr": 315,
+      "created": "2022-07-01",
+      "type": "CI bot update",
+      "merged": true
+    },
+    {
+      "repo": "pallets/markupsafe",
+      "pr": 318,
+      "created": "2022-08-01",
+      "type": "CI bot update",
+      "merged": true
+    }
+  ],
+  "limits": "All returned IDs kept. Search timestamp fields null; detail dates checked ascending within returned subsets; no completeness claim. Four unrelated automated changes, two behavior cases, one execution witness using current attrs. No measured cost reversal, no independent evaluation, no C5 escalation."
+}
