@@ -1,0 +1,40 @@
+{
+  "status": "RETROSPECTIVE_TRANSFER_PRESEAL",
+  "date": "2026-12-04",
+  "parent": "32943361db3767b3e9ba0133e32c733c8457db60",
+  "source": {
+    "pr": "https://github.com/pallets/click/pull/3056",
+    "base": "10b77f98f2b2334943cd80b14717a935650cb3d6",
+    "head": "dcbc1d03be793e7aa9b1bc68630930557405a949",
+    "head_decorators_blob": "3eb5cc905bdbc53ea9c29d472a2f79ef59e00695",
+    "base_core_blob": "679336a45218bc3b141a4dab303394758f89de3d",
+    "review": "https://github.com/pallets/click/pull/3056#issuecomment-3264114162"
+  },
+  "scope": "Transfer only PR raw-token help target heuristic into installed Click 8.1.8, not exact historical package. Explicit root help callback and Group subclass store raw args. Compare strict default ordering, interspersed group without heuristic, interspersed group with heuristic. Synthetic CLI with two commands alpha/beta, root --target value and shared --verbose. Output target marker, exit code and execution log; no side effects beyond in-process log.",
+  "cases": [
+    "--help",
+    "--help alpha",
+    "alpha --help",
+    "beta --help",
+    "--target alpha beta --help",
+    "--target beta alpha --help",
+    "--target=alpha beta --help",
+    "--target alpha --help beta",
+    "--target nowhere beta --help",
+    "--target alpha --help",
+    "alpha --verbose",
+    "--verbose alpha",
+    "alpha --verbose --help",
+    "--verbose alpha --help",
+    "--target alpha beta",
+    "--target beta alpha"
+  ],
+  "oracle": "For existing strict-order help behavior, reference is strict arm. Separate PR author demand (help after subcommand with forced interspersed config) from preserving root-help precedence and ignoring option values. Ordinary command execution with shared flags recorded, not normative judgment of all interspersed syntax.",
+  "predictions": [
+    "heuristic recovers simple trailing subcommand help",
+    "leading root help is redirected contrary to existing strict order",
+    "option value equal to a command name can steal target, unlike --target=alpha",
+    "help-only patch cannot disambiguate shared option ownership"
+  ],
+  "limits": "Retrospective review known; constructed client not actual downstream; no universal grammar impossibility claim without specifying competing semantics. No cost or causal adoption estimate. No C5 promotion."
+}
