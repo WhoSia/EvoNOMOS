@@ -1,0 +1,33 @@
+{
+  "status": "TRANSFER_WITNESS_PASS_WITH_COMPATIBILITY_FAILURES",
+  "date": "2026-12-04",
+  "preseal": "67579817044f021b2dba40bf38e7b4a1b269722c",
+  "runner": "6b8b65e7f41526cd2295b1367d45896f719e1b6a",
+  "runner_blob": "b58015d49890a6dec4639c56a6c7484fc1ce00e2",
+  "runner_sha256": "c97280bb5bdf73eec6a69b9ff5f123523ff5587dd870d1ec1b733843597bca17",
+  "results_sha256": "225f6608cad6380434b71d63e0b2452a4832b6b7be57a81b487f7ad2a80062b9",
+  "source": "https://github.com/pallets/click/pull/3056",
+  "review": "https://github.com/pallets/click/pull/3056#issuecomment-3264114162",
+  "environment": "installed Click 8.1.8; PR target-selection idea reimplemented; not historical package checkout",
+  "cases": 16,
+  "executions": 48,
+  "help_cases": 12,
+  "strict_help_target_matches": {
+    "interspersed": 4,
+    "raw_scan": 7
+  },
+  "strict_full_projection_matches": {
+    "interspersed": 4,
+    "raw_scan": 1
+  },
+  "projection": "exit code, standalone help target marker, callback execution log; not full output bytes",
+  "witnesses": [
+    "--help alpha changes ROOT to ALPHA",
+    "--target alpha beta --help changes BETA to ALPHA",
+    "--target=alpha beta --help returns BETA under strict and raw scan",
+    "alpha --verbose gives child verbose true under strict, root verbose true under interspersed/raw scan"
+  ],
+  "oracle_fix": "Initial marker extractor also matched subcommand descriptions listed in root help; corrected to standalone lines before final assertions. No test inputs replaced.",
+  "interpretation": "Raw scan improves target agreement but reduces joint target and callback agreement in this constructed client. Help target equality alone cannot establish behavior preservation. Shared option ownership differs independently of help patch. Classical parsing and ordinary regression testing explain witness; no novel theorem or general causal claim.",
+  "limits": "Retrospective known reviewer objection, research-authored CLI, not exact historical patch or actual downstream client, no labor costs or empirical prevalence. No C5/S3/LAW-R2 promotion. Raw result local."
+}
