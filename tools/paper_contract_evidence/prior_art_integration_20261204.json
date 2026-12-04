@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-04",
+  "status": "PRIOR_ART_INTEGRATION_DEVELOPMENT_ONLY",
+  "parent": "9d438ae677be4e3c1ba6f3c90c1233b1bad874a3",
+  "source_reviews": [
+    {
+      "doi": "10.1145/3241980",
+      "drive": "1aZ3OMUnaxRNm-TD-dwXAMwYkjUVZXsDj",
+      "sections": "Definition 1.1; sections 2–3; Appendix C propositions C.13,C.19; limitations",
+      "finding": "Test-equivalence guarantees equal test verdict under specified conditions; value and dependency based relations enable online partitioning of patch candidates. Do not conflate this with universal observational equivalence. Determinism assumption and incomplete test specifications acknowledged.",
+      "impact": "Chi bounded equivalence and quotienting are not novel."
+    },
+    {
+      "doi": "10.1109/TSE.2020.3018726",
+      "drive": "1X4KGr_O8NFToqDxltZEC7flZIKxg6kbP",
+      "sections": "6.1, Table 12, Table 15, 8",
+      "finding": "875 non-compared pairs excluded; 1147 remaining: 1082 accept one, 36 both, 29 neither. Manual 150-pair sample has 76 without explanation; reason counts may overlap. First commit date is proxy for work start, not actual labor. Review metrics can occur after submission.",
+      "impact": "Separate observed disposition, concurrent choice, explicit reason, artifact reuse; never use merged status as normative quality label."
+    },
+    {
+      "doi": "10.5220/0013289000003928",
+      "drive": "15U9IufEOI6pwrKg8KxJiIeS8PREWED3C",
+      "sections": "4,5.1,5.2,5.3",
+      "finding": "At selected threshold .38, PR-only vs combined issue/PR accuracy .906/.939 and recall .832/.905 in reported dataset. Predicted duplicate counts are not independent ground truth; threshold tuning and source dataset constrain transfer.",
+      "impact": "Use explicit issue links and human confirmation; text similarity only proposes clusters."
+    },
+    {
+      "doi": "10.1109/TSE.2011.123",
+      "drive": "1lNycCFhwCTKaiC8t12Z3TX6TehxfGI_L",
+      "sections": "4.1–4.4,6.3,7.1",
+      "finding": "PER is directed version reachability; ESCHER also enforces transformation conditions and destination invariant at runtime; 259/278 SMOs recognized including rename suggestions. No static soundness guarantee. Avoid strawman that ESCHER ignores semantic validation.",
+      "impact": "Equal-information typed state-transition planning and runtime assertions are required rivals, not bare reachability alone."
+    }
+  ],
+  "source_witness": {
+    "issue_cluster": "Rails add_source block",
+    "source": "Li et al. supplementary reuse example; not independent discovery",
+    "prs": [
+      {
+        "id": 20050,
+        "base": "2164646eb4abac76712520f3a0afb9a4438727c2",
+        "head": "a9b558766352c1cbc66c5f774ed222d77c66f02f",
+        "created": "2015-05-06T20:08:29Z",
+        "closed": "2015-10-20T22:35:46Z",
+        "merged": false
+      },
+      {
+        "id": 20697,
+        "base": "204c45e4be6e031c19d45e11dff77ecfed380773",
+        "head": "e6be33f1ddafdb3e85b9809d0280439fc83559ae",
+        "created": "2015-06-25T04:46:20Z",
+        "closed": "2015-06-25T21:56:13Z",
+        "merged": true
+      }
+    ],
+    "explicit_choice": "https://github.com/rails/rails/pull/20697#issuecomment-115106313",
+    "explicit_reuse_confirmation": "https://github.com/rails/rails/pull/20697#issuecomment-115123328",
+    "test_block_equal": true,
+    "test_added_lines": 7,
+    "production_strategy": "20050 prepend with extra mode flag; 20697 append grouped entries, existing no-block prepend retained. Different bases; no direct causal or minimal cost comparison.",
+    "limits": "PR diff only; historical merge commit fetch returned 422. No runtime execution or final branch provenance guarantee; test reuse explicitly confirmed in discussion and corresponding added test blocks."
+  },
+  "protocol": {
+    "unit": "issue/demand cluster, actual decision episode, artifact-level provenance",
+    "fields": [
+      "decision cutoff",
+      "explicit shared demand link",
+      "candidate availability at cutoff",
+      "base identity or validated transfer",
+      "demand oracle",
+      "protected observations and evidence",
+      "normative status",
+      "production/test/docs contributions separately",
+      "actual disposition",
+      "explicit decision reason",
+      "measured cost and proxy separately"
+    ],
+    "rules": [
+      "No outcome-based prospective claim using post-cutoff review text",
+      "Non-concurrent alternatives are not observed head-to-head choices",
+      "Reused tests do not make rejected production implementation accepted",
+      "Do not infer cost from changed lines or elapsed calendar time",
+      "No promotion without independent evidence and equal-information baseline"
+    ]
+  },
+  "ledger": {
+    "date": "2026-12-04",
+    "bytes": 19838,
+    "entries": 31,
+    "sha256": "c6f7eeed74b49da36cfad72940baee6ce63352b68fb7dcd3417b812d77d4be23",
+    "state": "remote raw checked BOM LF numbering, two EvoNOMOS entries remain. No new literature item identified, no overwrite."
+  },
+  "limits": "Targeted sections of four held papers, not comprehensive proof audit. Source witness retrospective, no new empirical prevalence or cost reversal. C5 BLOCKED, S3 HOLD, LAW-R2 HOLD."
+}
