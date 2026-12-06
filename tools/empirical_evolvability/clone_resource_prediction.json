@@ -1,0 +1,43 @@
+{
+  "status": "prospective controlled execution, retrospective historical case; earlier history exposed repair commit title and current source search snippet",
+  "source": {
+    "tag": "go1.22.0",
+    "blob": "b0f048a6566014875edd80606d12cb4b82fce2ce",
+    "issue": 68488
+  },
+  "fixture": {
+    "count": 8,
+    "bytesPerArray": 2097152,
+    "repetitions": 5,
+    "heapMeasure": "HeapAlloc after two GCs, relative to pre-allocation baseline; results live via KeepAlive",
+    "threshold": 8388608
+  },
+  "strategies": [
+    {
+      "name": "historical",
+      "nilPreserved": true,
+      "nonNilEmptyPreserved": true,
+      "retainsLargeArray": true
+    },
+    {
+      "name": "nilAppend",
+      "nilPreserved": true,
+      "nonNilEmptyPreserved": false,
+      "retainsLargeArray": false
+    },
+    {
+      "name": "guarded",
+      "nilPreserved": true,
+      "nonNilEmptyPreserved": true,
+      "retainsLargeArray": false
+    },
+    {
+      "name": "native",
+      "nilPreserved": true,
+      "nonNilEmptyPreserved": true,
+      "retainsLargeArray": false
+    }
+  ],
+  "predictions": "All strategies shallow-copy nonempty byte slices. Historical heap delta >8 MiB and others <8 MiB on every repetition. Nil append fails nonnil-empty preservation. Actual historical fix has explicit nil handling and constructs empty result without input backing reference, expected one function modified; prior commit title known, no historical blind claim.",
+  "failurePolicy": "Report every mismatch; no threshold adjustment; measured bytes are runtime observations not universal resource bound."
+}
