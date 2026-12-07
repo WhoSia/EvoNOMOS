@@ -1,0 +1,40 @@
+{
+  "schema": "evonomos.audit08.validation.v1",
+  "scope": "audit tooling tests, no real S3 evaluation",
+  "s3_preseal_commit": "4d1cecc9354208344a6f8f0bfea162d3075926cc",
+  "audit_results_commit": "281d39a192b55760b9271925b8773a004c66717a",
+  "tests": [
+    {
+      "path": "tools/adr_pilot/cluster_sign.py",
+      "blob": "915e34708021bfc639ecbe7b13e44c5e042174bc",
+      "command": [
+        "python",
+        "tools/adr_pilot/cluster_sign.py"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"exact_tail_checks\": 65,\n  \"fixture\": {\n    \"scope\": \"conditional fully observed non-tied organization signs; secondary only; S3 HOLD\",\n    \"organizations\": 5,\n    \"wins\": 1,\n    \"losses\": 1,\n    \"ties\": 1,\n    \"excluded\": {\n      \"invalid\": [\n        \"invalid_or_missing_pair\"\n      ],\n      \"unknown\": [\n        \"unknown_or_missing_label\"\n      ]\n    },\n    \"cluster_deltas_A2_minus_A1\": {\n      \"loss\": \"6/25\",\n      \"tie\": \"0\",\n      \"win\": \"-6/25\"\n    },\n    \"p_exact\": \"3/4\",\n    \"p_withheld_reason\": null\n  },\n  \"real_evaluation\": false,\n  \"mean_estimand_counterexample\": true\n}\n",
+      "stdout_sha256": "6c195a74c642e02d17c55c5a9351056dfec8d25283f8c2f3a0ce3d4d7be8430f",
+      "stderr": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "python": "3.13.5"
+    },
+    {
+      "path": "tools/audit/verify_empirical_receipts.py",
+      "blob": "97c47666251c20df6906de5636da6245e6d820e6",
+      "command": [
+        "python",
+        "tools/audit/verify_empirical_receipts.py",
+        "--root",
+        "source",
+        "--require-inputs",
+        "--self-test"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"scripts\": 22,\n  \"streams\": 44,\n  \"historical_preseal_verified\": 1,\n  \"external_inputs_verified\": 15,\n  \"external_inputs_unavailable\": [],\n  \"scope\": \"byte integrity, coverage and declared provenance only; not scientific replication\",\n  \"negative_controls_detected\": 5\n}\n",
+      "stdout_sha256": "2dd142fd93ef35b7560cffc9a96d29a6aac4b0274d9afcd7304a7ac44bee08e6",
+      "stderr": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "python": "3.13.5"
+    }
+  ]
+}
