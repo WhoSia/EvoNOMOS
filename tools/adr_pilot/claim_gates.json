@@ -286,5 +286,19 @@
       "Calibration not confirmatory; no real outcomes accessed"
     ],
     "claim_ceiling": "Directional presentation contrast only, not C5, structural law, or general evolvability."
+  },
+  "bls_normalization_20261207": {
+    "status": "CLASSICAL_BASELINE_VALIDATED_SCOPED",
+    "claim_ids": [
+      "C2",
+      "C4"
+    ],
+    "preseal": "f424e2734d71b89e7990e16cf95b1f3e5ce4672b",
+    "implementation": "cc4ceefc71e1358f062f631fa528030cd441ffe3",
+    "receipt": "53e3122446c1fb162768c42b26e84f34a34dd9d0",
+    "source_doi": "10.1145/146585.146588",
+    "falsifier": "DP/brute mismatch, potential identity or directed Lipschitz violation, discrete cost above continuous cost, normalization path invariance violation under common shifts.",
+    "evidence": "682 bounded exact two-state cases, 4055 transition checks; 516 raw path changes under common cost shifts, normalized paths invariant. Normalized algorithm is worse on grouped and alternating fixtures, hence no pointwise dominance.",
+    "scope": "Exploratory classical BLS application. No empirical cost, causal or novelty claim; existing gates unchanged."
   }
 }
