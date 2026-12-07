@@ -1,0 +1,51 @@
+{
+  "schema": "evonomos.order_cost_identification.preseal.v1",
+  "date": "2026-12-07",
+  "kind": "POST_PUBLICATION_SECONDARY_DESCRIPTIVE_ANALYSIS",
+  "claim_ids": [
+    "C2",
+    "C4"
+  ],
+  "source": {
+    "doi": "10.1016/j.infsof.2008.03.005",
+    "drive_id": "1gfo_Xf4pw1Iickurb201VbsbSzB9oAbC",
+    "sha256": "07d3076b903dc4665289b4a5928491dafa019fe989ead4aaad6509ef844ab7aa",
+    "table": "3, p.300",
+    "rows": [
+      {
+        "design": "CC",
+        "order": "easy",
+        "n": 28,
+        "success": 18,
+        "mean_success_minutes": 78
+      },
+      {
+        "design": "CC",
+        "order": "hard",
+        "n": 33,
+        "success": 8,
+        "mean_success_minutes": 68
+      },
+      {
+        "design": "DC",
+        "order": "easy",
+        "n": 31,
+        "success": 8,
+        "mean_success_minutes": 96
+      },
+      {
+        "design": "DC",
+        "order": "hard",
+        "n": 33,
+        "success": 4,
+        "mean_success_minutes": 63
+      }
+    ]
+  },
+  "question": "Which conclusions on effort and ranking are identified by published aggregate c4 statistics?",
+  "method": "Exact rational arithmetic treating reported integer means as rounded summaries. Success probability and success-conditional time distinct. Bound full group mean with unknown unsuccessful duration in [0,480] minutes (loose whole-session cap; not observed). Alternative decision loss L=p*m+(1-p)*lambda assigns a common hypothetical penalty to failure instead of its actual time; solve equality for lambda within each design. Also sensitivity to +/-0.5 minute rounding of each reported successful mean. Do not use adjusted estimates as raw inputs. No inference or causal attribution to order.",
+  "expected": "Easy groups have higher success fraction but longer success-conditional mean; full effort bounds overlap. The failure-penalty ordering crosses at a positive threshold within both designs. Counterexample witnesses use group-specific constant unknown failure duration to attain each endpoint (mathematical bounds only).",
+  "falsifier": "Input disagrees with Table 3; incorrect rational equality or endpoint ordering; nonoverlap of identified intervals; claim that penalty equals observed failed labor. No gate escalation.",
+  "runtime": "Python standard library fractions; native CLI; stdout/stderr hashes, environment and source hash; commit receipt before next empirical test.",
+  "stopping_rule": "One source-grounded aggregate analysis; no synthetic expansion. Next obtain participant-level failed attempt duration and repeated-stage traces or mark identification blocked."
+}
