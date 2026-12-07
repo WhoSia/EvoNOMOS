@@ -1,0 +1,48 @@
+{
+  "schema": "evonomos.contract_knowledge_intervention.protocol_draft.v1",
+  "date": "2026-12-08",
+  "status": "DRAFT_HOLD_NO_RECRUITMENT_NO_OUTCOMES",
+  "claim_ids": [
+    "C1",
+    "C2",
+    "C3"
+  ],
+  "prior_art": [
+    {
+      "doi": "10.1109/TSE.2015.2488625",
+      "role": "PatMain multi-site moderator analysis; filtered CO time model, not randomized knowledge intervention",
+      "supplement": "https://page.mi.fu-berlin.de/prechelt/Biblio/KrePreJur16-jointrep.pdf"
+    },
+    {
+      "url": "https://publikationen.bibliothek.kit.edu/en/1000030504",
+      "role": "PatDoc prior on pattern documentation; full-text comparison required before seal"
+    },
+    {
+      "doi": "10.1007/s10664-026-10889-1",
+      "role": "Independent downstream maintainer, not matched architecture intervention"
+    }
+  ],
+  "research_question": "Does contract/authority-specific knowledge, beyond conventional pattern explanations, change the relative cost and correctness of alternative implementations when the same unseen demand arrives?",
+  "candidate_frame": "Independent source-grounded pair of functionally equivalent implementations, e.g. PatMain CO PAT vs ALT if original package and license obtained; otherwise select a new real matched pair by criteria fixed before outcomes. No authored toy alone qualifies. Preserve all baselines and code hashes.",
+  "factors": {
+    "structure": [
+      "PAT",
+      "ALT"
+    ],
+    "briefing": [
+      "neutral orientation",
+      "ordinary architecture/pattern explanation",
+      "architecture explanation plus contract/authority map, replacing equal-length noncontract content"
+    ]
+  },
+  "assignment": "Block by site and independently measured pre-exposure skill; randomize six arms within blocks, one implementation per maintainer to avoid carryover. Freeze eligible artifacts, task order, assessor, sample size, allocation and seed custody before activation. No assignment now.",
+  "information_controls": "Identical public requirements, tool permissions, time budget, source access, baseline tests and target reveal time; briefings frozen and matched for reading time and token budget. Contract map from existing documented behavior/authority only, not future patch or hidden tests. Neutral and ordinary explanation must be useful honest controls. Preserve pre-existing docs. Measure reading/briefing time as part of total budget. Test held-out understanding separately, without exposing target solution.",
+  "outcome": {
+    "primary": "Restricted time to first independently verified contract-valid solution within common cap tau: Y=T if success before tau, else tau. All assigned participants retained, including unsuccessful attempts; no time-on-success conditioning. Unknown observation is not automatically failure; report missing separately and bounded contrast. Correctness-by-deadline and time spent reported separately, including failures.",
+    "contrast": "For fixed task/world and equal artifact weights, Delta=(mu_PAT,contract-mu_PAT,ordinary)-(mu_ALT,contract-mu_ALT,ordinary); negative means greater incremental reduction in restricted loss for PAT. Secondary compare ordinary vs neutral, and structure ranking in each arm. Claim of reversal requires both directional contrasts with predeclared meaningful margins and joint uncertainty, not merely nonzero interaction.",
+    "negative_controls": "Tasks with no contract/authority ambiguity, and generic knowledge quiz. If briefing leaks target, uses more time, changes source or permissions, or effect exists only for selected successes, invalidate. If contract vs ordinary provides no practically meaningful gain under equal budget, do not assert advantage."
+  },
+  "identification": "Krein's observed knowledge-by-variant interaction does not identify effect of intervening on knowledge. Two SCMs K=U and log(T)=a_s+b_s*K vs log(T)=a_s+b_s*U yield identical observed distributions under K=U but different do(K) effects. Randomize actual briefing, not post-treatment knowledge score. Mechanism mediation remains unestablished.",
+  "stop": "No prospective seal until original source package/license, independent evaluator, real contract tests, task sampling, briefings and sample size/analysis including clustering and missingness approved; no fabricated participants, no empirical result. Retain C2 HYPOTHESIS and C5/S3/LAW-R2 blocked.",
+  "receipt_requirements": "Source/input hashes, frozen assignments and independent adjudication, all attempted outcomes, runtime/tool versions, commands, exit status, output SHA. Human subjects require appropriate ethics and consent; not recruited."
+}
