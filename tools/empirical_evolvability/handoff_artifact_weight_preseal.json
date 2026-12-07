@@ -1,0 +1,20 @@
+{
+  "schema": "evonomos.handoff_artifact_weight.preseal.v1",
+  "date": "2026-12-08",
+  "scope": "Post-publication exploratory descriptive reanalysis; not prospective blind trial, no causal claims.",
+  "claim_ids": [
+    "C2",
+    "C4"
+  ],
+  "source": {
+    "doi": "10.1007/s10664-026-10889-1",
+    "repository": "codescene-research/echoes-of-ai-emse-2025",
+    "commit": "472ebca6d20af5d6de4264897ba98220ce521fd0",
+    "path": "data/task2_preprocessed.csv"
+  },
+  "question": "Does weighting each completed successor equally versus weighting each evolved predecessor equally change the descriptive treatment contrast in clean_time and CodeHealth? How much replication is at the artifact level?",
+  "method": "Use Python csv parser, only predecessor,treatment,clean_time,codehealth and anonymous successor ID for integrity. Include all valid rows for each outcome, report missing separately; group by treatment and predecessor, verify one treatment per predecessor and unique successor IDs (if not, stop with error). For each outcome compute mean over successors, mean of within-predecessor means, and median of within-predecessor means; report differences treatment minus control, cluster sizes and Kish effective sample size under row weighting. For descriptive sensitivity compute leave-one-predecessor-out range of equal-predecessor mean contrast. No p-value, no inferential independence assumption, no imputation; original publication medians and Bayesian estimates are distinct estimands. Do not equate predecessor ID with independent author if multiple submissions or shared provenance. Use published data only, no contact, no identifier outputs.",
+  "falsifier": "Schema mismatch or contradictory treatment assignment or arithmetic mismatch; report as failure. A sign reversal is not required and a null difference is a retained result. No C5/S3 activation.",
+  "stop": "One descriptive audit then propose random artifact handoff protocol; no additional sweeps.",
+  "runtime": "Native Python standard library preferred; record source/input SHA, Git blob, commands, exit status, output hashes. If download fails, connector transport or explicitly scoped in-isolate calculation, no fabricated native execution."
+}
