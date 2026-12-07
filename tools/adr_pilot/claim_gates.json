@@ -7,38 +7,112 @@
       "claim": "Conditional admissibility under declared contracts, contexts and edit rights",
       "evidence": "Bounded semantic proof and native authored cases; ordinary proof methods sufficient; setter counterexample narrows grammar claim",
       "falsifier": "A verified permitted safe context contradicts the stated implication under its exact assumptions",
-      "status": "SCOPED"
+      "status": "SCOPED",
+      "audit08_evidence": {
+        "scope": "Retrospective replay mapping, not original preseal or claim escalation.",
+        "scripts": [
+          "composition_oracle.mjs",
+          "dispatch_builtin_overlap.py",
+          "dispatch_composition.py",
+          "dispatch_environment.py",
+          "expression_axes.mjs",
+          "object_algebra_boundary.py",
+          "pluggy_failed_registration.py",
+          "pluggy_order.py",
+          "replace_tail.go",
+          "sqlite_recovery_observation.py",
+          "sqlite_schema_order.mjs",
+          "sqlite_transition_court.py"
+        ],
+        "falsifiers": "Per-row falsifier in ../empirical_evolvability/audit08_results.json"
+      }
     },
     {
       "id": "C2",
       "claim": "Architecture × demand sequence × maintainer interaction may reverse tradeoffs",
       "evidence": "Synthetic trajectories and bounded source cost proxies; confounding and no independent causal labor estimate",
       "falsifier": "Matched independent demand/actor comparison does not support a prespecified effect or reversal",
-      "status": "HYPOTHESIS"
+      "status": "HYPOTHESIS",
+      "audit08_evidence": {
+        "scope": "Retrospective replay mapping, not original preseal or claim escalation.",
+        "scripts": [
+          "architecture_strategy.mjs",
+          "argouml_revision_audit.mjs",
+          "bogner2019_prefix_frontier.mjs",
+          "recovery_budget_strategy.mjs",
+          "sort_contract.go",
+          "sqlite_transition_court.py"
+        ],
+        "falsifiers": "Per-row falsifier in ../empirical_evolvability/audit08_results.json"
+      }
     },
     {
       "id": "C3",
       "claim": "Observation and repair options depend on declared information channel and authorized operations",
       "evidence": "Native Chi, Requests and dateutil bounded observations; classical LTS/refinement/CSP tie; information collision relative to observed channels",
       "falsifier": "Same declared information and permitted grammar yield a certified counterexample to impossibility or a claimed exact frontier",
-      "status": "SCOPED"
+      "status": "SCOPED",
+      "audit08_evidence": {
+        "scope": "Retrospective replay mapping, not original preseal or claim escalation.",
+        "scripts": [
+          "block_capacity.py",
+          "clone_resource.go",
+          "composition_oracle.mjs",
+          "dispatch_builtin_overlap.py",
+          "dispatch_composition.py",
+          "dispatch_environment.py",
+          "expression_axes.mjs",
+          "object_algebra_boundary.py",
+          "pluggy_failed_registration.py",
+          "pluggy_order.py",
+          "relational_information.mjs",
+          "replace_tail.go",
+          "side_information.py",
+          "sort_contract.go",
+          "sqlite_recovery_observation.py",
+          "sqlite_schema_order.mjs",
+          "sqlite_transition_court.py",
+          "webshop_policy_quotient.mjs"
+        ],
+        "falsifiers": "Per-row falsifier in ../empirical_evolvability/audit08_results.json"
+      }
     },
     {
       "id": "C4",
       "claim": "Computational operationalization of finite declared repair/cost models",
       "evidence": "Exact finite algorithms and reproducible enumerations; known classical methods, no general computational advantage",
       "falsifier": "Independent replay disagrees with an exact declared-model result or certificate",
-      "status": "SCOPED"
+      "status": "SCOPED",
+      "audit08_evidence": {
+        "scope": "Retrospective replay mapping, not original preseal or claim escalation.",
+        "scripts": [
+          "architecture_strategy.mjs",
+          "argouml_revision_audit.mjs",
+          "block_capacity.py",
+          "composition_oracle.mjs",
+          "recovery_budget_strategy.mjs",
+          "relational_information.mjs",
+          "side_information.py",
+          "sqlite_schema_order.mjs",
+          "webshop_policy_quotient.mjs"
+        ],
+        "falsifiers": "Per-row falsifier in ../empirical_evolvability/audit08_results.json"
+      }
     },
     {
       "id": "C5",
       "claim": "General independent predictive structural law",
       "evidence": "No independent prospective outcome, no independent human adjudicator; S3 retrospective surrogate-reader pilot cannot substitute",
       "falsifier": "Equal-information independent task cohort fails prespecified predictive or causal criterion",
-      "status": "BLOCKED"
+      "status": "BLOCKED",
+      "audit08_evidence": {
+        "scope": "Retrospective replay mapping, not original preseal or claim escalation.",
+        "scripts": [],
+        "falsifiers": "Per-row falsifier in ../empirical_evolvability/audit08_results.json"
+      }
     }
   ],
-  "global_stop": "No claim escalation for repeated classical ties, no C5/LAW-R2 promotion; preserve negative results, fix empirical gates before expanding.",
+  "global_stop": "No claim escalation for repeated classical ties, no C5/LAW-R2 promotion; preserve negative results, fix empirical gates before expanding. Before a new empirical run, freeze scope/claim/falsifier and input/version constraints; preserve raw outputs, status, source/stream hashes and environment before advancing. Exploratory/replay mapping never becomes prospective.",
   "active_stage": "LAW-R1-P44 RUNNING",
   "S3_claim_ceiling": "Even a positive held-out A2−A1 result identifies at most an association/effect of presentation for the specified identical extracted facts, reader models, task and sampled frame; not better human design, semantic expressiveness, general evolvability, structural law, or C5. Extraction errors, censoring and public-data memorization limit interpretation.",
   "reconfiguration_claim_ceiling": {
@@ -165,35 +239,51 @@
   },
   "audit08": {
     "date": "2026-12-07",
-    "status": "REPLAY_BACKLOG_OPEN",
+    "status": "NATIVE_REPLAY_BACKLOG_CLOSED_HISTORICAL_CUSTODY_PARTIAL",
     "source_snapshot": "524aacc71c266c4c28c3b356af55d846a7e86c82",
-    "manifest": "../empirical_evolvability/audit08/manifest.json",
+    "manifest": "../empirical_evolvability/audit08_results.json",
     "scripts": 22,
-    "at_audit_base": 21,
-    "completed_replays": 9,
-    "zero_exit": 8,
+    "at_audit_base": 20,
+    "completed_replays": 22,
+    "zero_exit": 21,
     "reproduced_prediction_failures": 1,
-    "pending": 13,
-    "historical_output_bytes": "Not recovered; retrospective replay and journal transcription are separate. Never invent historical receipts/preseals.",
-    "gate": "No claim/status escalation or new empirical expansion in this batch until remaining replay evidence and input/version constraints are addressed; preserve actual failures; existing C1-C5 statuses unchanged."
+    "pending": 0,
+    "historical_output_bytes": "Original SQLite result file preserved; other original raw streams not recovered. Clone journal transcription and new native replay explicitly separate.",
+    "gate": "No new unreceipted experiment or claim escalation; prior replay backlog cleared, historical limitations remain, C5 and LAW-R2 blocked.",
+    "manifest_commit": "281d39a192b55760b9271925b8773a004c66717a",
+    "manifest_blob": "24d39c3f959e03aaf0d6c7b369af3164c88c565e",
+    "audit_ref": "127f1dbea368456eb50e5676943eeac2df2ee9b8",
+    "audit_added_files": 21,
+    "audit_prediction_files": 1,
+    "post_audit_added_scripts": 2,
+    "external_inputs_verified": 15,
+    "original_preseal_count": 1,
+    "clone_discrepancy": "Go 1.23.2 replay mismatch 5; Claude Go 1.24.7 reports 0. Pinned upstream sources differ; original version-selection prediction failure retained, not rewritten.",
+    "validator": "../audit/verify_empirical_receipts.py",
+    "validation_receipt": "../audit/audit08_validation_receipt.json",
+    "validation_commit": "931307a8e241e078a4b5d274713656fcbb61db71"
   },
   "S3_audit08": {
     "status": "HOLD",
     "date": "2026-12-07",
-    "response": "Accept an independent-cluster sign test only as a distinct directional estimand. It is not a test of equal mean Brier loss.",
+    "response": "Accept exact independent-cluster sign test as a distinct secondary directional estimand; do not substitute for paired mean Brier difference.",
+    "preseal": "s3_cluster_sign_preseal.json",
+    "preseal_commit": "4d1cecc9354208344a6f8f0bfea162d3075926cc",
+    "implementation": "cluster_sign.py",
+    "validation_receipt": "../audit/audit08_validation_receipt.json",
     "directional_candidate": {
-      "unit": "One prespecified repository cluster; all tasks and readers within the cluster are aggregated before signs. Do not count task-level observations as independent.",
-      "contrast": "D_j = cluster mean loss(A1) minus cluster mean loss(A2), same fixed tasks/readers and paired information; positive means A2 lower loss.",
-      "null": "Conditional on eligible decisive clusters, independent signs with P(D_j>0 | D_j != 0)<=1/2 for each cluster under the null.",
-      "test": "One-sided exact binomial upper tail sum_{k=w}^n binom(n,k)/2^n at prespecified alpha=.05. Composite sign-null and independence required; no optional stopping.",
-      "ties": "Proposed exact D_j=0 ties reported and omitted only for conditional directional estimand; ABSTAIN/INELIGIBLE/UNKNOWN separate with denominator and predeclared eligibility; no silent exclusions. Must be sealed before any new confirmatory outcome.",
-      "mean_warning": "E[D]=0 does not imply equiprobable signs: P(D=.1)=.9 and P(D=-.9)=.1. Retain mean estimand separately with justified bounded-mean inference; no sign-flip exchangeability assumption."
+      "unit": "Frozen independent organization clusters, shared provenance collapsed before split.",
+      "contrast": "D = paired cluster mean Brier(A2)-Brier(A1); negative is A2 win. Exact rational probabilities.",
+      "null": "Conditional on eligible fully observed nonties, independent signs and each cluster P(D<0)<=1/2.",
+      "test": "One-sided exact upper binomial tail; alpha=.05 secondary only.",
+      "ties": "Exact zero reported and removed from conditional sign denominator. Unknown or invalid clusters separately counted, retained in primary bounds; no refill. No nonties or unjustified assumptions: p=null.",
+      "mean_warning": "P(D=-.1)=.9 and P(D=.9)=.1 gives mean zero but A2 wins 90%. Mean primary inference remains HOLD; if no justified method, descriptive estimate and missing-outcome bounds only."
     },
     "activation_blockers": [
-      "No independent prospective cohort",
-      "No independent human adjudicator",
-      "No final tie/eligibility seal or sample/power commitment",
-      "Existing calibration cannot be promoted to confirmatory evidence"
+      "Independent prospective cohort and adjudicator absent",
+      "Source/license/time/independent labels, reader families, selection beacon and pre-outcome sample/power commitment unresolved",
+      "Independent cluster/sign-null assumptions not established",
+      "Calibration not confirmatory; no real outcomes accessed"
     ],
     "claim_ceiling": "Directional presentation contrast only, not C5, structural law, or general evolvability."
   }
