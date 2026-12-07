@@ -314,5 +314,20 @@
     "falsifier": "Table 3 mismatch, rational arithmetic error, nonoverlap of identified effort intervals, or treating hypothetical penalty as observed failed effort.",
     "evidence": "125 participants, four published aggregate c4 cells; order confounded with university, duration conditional on success. Unknown failure times under [0,480] and rounded success means yield overlapping effort bounds. Hypothetical loss changes ranking at CC 3110/37 and DC 4383/35 minutes.",
     "limits": "Post-publication calculation seal, not prospective independent confirmation. No participant-level failure duration or counterfactual switching costs. No C5, S3 or LAW-R2 activation."
+  },
+  "handoff_artifact_weight_20261208": {
+    "status": "DESCRIPTIVE_REWEIGHTING_ONLY",
+    "claim_ids": [
+      "C2",
+      "C4"
+    ],
+    "source_doi": "10.1007/s10664-026-10889-1",
+    "preseal": "713aed042b457071d8fd8d8e5f41a8df41e6ce64",
+    "amendment": "324726c9979fa22ede7ff8c8535b814f4bf466fd",
+    "implementation": "13ea3c44ecdf02dbf926f6a7d514210b3b776e3f",
+    "receipt": "be37b55943716ec53e8e89f8c83493ab90b8f64a",
+    "falsifier": "Schema, IDs, treatment, outcome domain, original medians or arithmetic mismatch.",
+    "evidence": "1001 records, 925 blank analysis-field rows, one unassigned time, 75 successor records, 51 predecessor IDs. Time available 72. Successor vs predecessor weighted mean time difference -43.59494949 vs -52.71316667 min, CodeHealth +.04639286 vs +.07157179. No sign reversal; descriptive only.",
+    "limits": "Valid submissions only, selected original artifacts, timing partly self-report, original author may submit multiple artifacts, no independent author-cluster inference, no new design law. Native five-field projection verified fieldwise; full upstream raw SHA256 unavailable."
   }
 }
