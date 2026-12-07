@@ -1,0 +1,28 @@
+{
+  "schema": "evonomos.task_order_cost.receipt.v1",
+  "preseal_commit": "9138eda98b8677b819850f2c8b1d99ad49417f08",
+  "implementation_commit": "6d2359d5f81771a3ac4102d72cded35367e2ed9d",
+  "claim_ids": [
+    "C2",
+    "C4"
+  ],
+  "falsifier": "Table 3 mismatch, arithmetic or overlap failure, penalty interpreted as observed time.",
+  "scope": "post-publication descriptive analysis",
+  "source_path": "tools/empirical_evolvability/task_order_cost.py",
+  "git_blob": "66ee62735405d4ee2292009c846f753e3a6f8e89",
+  "source_sha256": "eb4efdf8480de56fb2962c84ee99de88bd282127a5aa6ba312690dc86c50252d",
+  "input_pdf_sha256": "07d3076b903dc4665289b4a5928491dafa019fe989ead4aaad6509ef844ab7aa",
+  "command": [
+    "/opt/pyvenv/bin/python",
+    "task_order_cost.py"
+  ],
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "started_utc": "2026-12-07T12:04:00.727325+00:00",
+  "ended_utc": "2026-12-07T12:04:01.451180+00:00",
+  "exit_code": 0,
+  "stdout": "{\n  \"source\": \"Wang & Arisholm 2009 Table 3 p.300\",\n  \"rows\": [\n    [\n      \"CC\",\n      \"easy\",\n      28,\n      18,\n      78\n    ],\n    [\n      \"CC\",\n      \"hard\",\n      33,\n      8,\n      68\n    ],\n    [\n      \"DC\",\n      \"easy\",\n      31,\n      8,\n      96\n    ],\n    [\n      \"DC\",\n      \"hard\",\n      33,\n      4,\n      63\n    ]\n  ],\n  \"failure_duration_cap_minutes\": 480,\n  \"comparisons\": [\n    {\n      \"design\": \"CC\",\n      \"success_easy\": \"9/14\",\n      \"success_hard\": \"8/33\",\n      \"mean_success_easy\": 78,\n      \"mean_success_hard\": 68,\n      \"mean_all_easy_bounds\": [\n        \"1395/28\",\n        \"6213/28\"\n      ],\n      \"mean_all_hard_bounds\": [\n        \"180/11\",\n        \"12548/33\"\n      ],\n      \"failure_penalty_threshold\": \"3110/37\",\n      \"threshold_rounding_bounds\": [\n        \"30691/370\",\n        \"31509/370\"\n      ],\n      \"actual_effort_ranking_not_identified\": true\n    },\n    {\n      \"design\": \"DC\",\n      \"success_easy\": \"8/31\",\n      \"success_hard\": \"4/33\",\n      \"mean_success_easy\": 96,\n      \"mean_success_hard\": 63,\n      \"mean_all_easy_bounds\": [\n        \"764/31\",\n        \"11812/31\"\n      ],\n      \"mean_all_hard_bounds\": [\n        \"250/33\",\n        \"14174/33\"\n      ],\n      \"failure_penalty_threshold\": \"4383/35\",\n      \"threshold_rounding_bounds\": [\n        \"8669/70\",\n        \"8863/70\"\n      ],\n      \"actual_effort_ranking_not_identified\": true\n    }\n  ],\n  \"scope\": \"descriptive sensitivity; hypothetical loss replaces failed time; no causal inference\"\n}\n",
+  "stderr": "",
+  "stdout_sha256": "51d2b6596c2dc3a0b77a746ea5032a690070d2643044f3523484f6b5fd1e3c19",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
