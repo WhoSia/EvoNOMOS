@@ -44,5 +44,20 @@
   },
   "identification": "Krein's observed knowledge-by-variant interaction does not identify effect of intervening on knowledge. Two SCMs K=U and log(T)=a_s+b_s*K vs log(T)=a_s+b_s*U yield identical observed distributions under K=U but different do(K) effects. Randomize actual briefing, not post-treatment knowledge score. Mechanism mediation remains unestablished.",
   "stop": "No prospective seal until original source package/license, independent evaluator, real contract tests, task sampling, briefings and sample size/analysis including clustering and missingness approved; no fabricated participants, no empirical result. Retain C2 HYPOTHESIS and C5/S3/LAW-R2 blocked.",
-  "receipt_requirements": "Source/input hashes, frozen assignments and independent adjudication, all attempted outcomes, runtime/tool versions, commands, exit status, output SHA. Human subjects require appropriate ethics and consent; not recruited."
+  "receipt_requirements": "Source/input hashes, frozen assignments and independent adjudication, all attempted outcomes, runtime/tool versions, commands, exit status, output SHA. Human subjects require appropriate ethics and consent; not recruited.",
+  "revision_20261208": {
+    "status": "DRAFT_HOLD",
+    "reason": "PatDoc (Prechelt et al. 2002) pp.600–601 explicitly addresses form/content conflict. Matching reading time and length does not match semantic content or redundancy.",
+    "prior_art": "https://publikationen.bibliothek.kit.edu/34312002",
+    "revised_arms": [
+      "neutral orientation",
+      "ordinary architecture/pattern explanation",
+      "ordinary explanation plus contract/authority facts in prose",
+      "ordinary explanation plus same contract/authority facts in relational map"
+    ],
+    "design": "2 structures × 4 briefings; not activated. All original code, permissions, baseline documents and target reveal held constant. Compare prose vs map only for representation-specific effect; ordinary vs prose is a content allocation contrast, not a pure format effect. If equal-budget control requires removing material, report replacement facts explicitly and interpret as package effect.",
+    "fact_inventory": "Before target reveal, independent source-grounded atomic fact ledger with citation, scope and authority. Separate propositions from emphasis, repetition, placement and inference effort. Match fact IDs and check bidirectional entailment for prose/map, both independently reviewed; count repeated facts, text size, briefing time and readability, report residual differences; no perfect equivalence claim. If equality cannot be established, withhold pure representation interpretation.",
+    "feasibility_gate": "Independently assess whether each authorized structure admits a repair for each contract before interpreting briefing effects. Keep infeasible cases separate from search/understanding failures. SQLite witness documents identical logical data behavior with changes() mismatch; not a participant experiment.",
+    "activation": "Original matched artifacts, independent fact reviewer and evaluator, tasks, budget, margins, multiplicity, sample size, ethics/consent still required. No recruitment or outcome run."
+  }
 }
