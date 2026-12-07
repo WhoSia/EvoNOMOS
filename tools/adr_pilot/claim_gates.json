@@ -162,5 +162,39 @@
       ],
       "limits": "Located by Drive intake filenames and available bibliographic metadata, not full byte/content audit or literature review."
     }
+  },
+  "audit08": {
+    "date": "2026-12-07",
+    "status": "REPLAY_BACKLOG_OPEN",
+    "source_snapshot": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+    "manifest": "../empirical_evolvability/audit08/manifest.json",
+    "scripts": 22,
+    "at_audit_base": 21,
+    "completed_replays": 9,
+    "zero_exit": 8,
+    "reproduced_prediction_failures": 1,
+    "pending": 13,
+    "historical_output_bytes": "Not recovered; retrospective replay and journal transcription are separate. Never invent historical receipts/preseals.",
+    "gate": "No claim/status escalation or new empirical expansion in this batch until remaining replay evidence and input/version constraints are addressed; preserve actual failures; existing C1-C5 statuses unchanged."
+  },
+  "S3_audit08": {
+    "status": "HOLD",
+    "date": "2026-12-07",
+    "response": "Accept an independent-cluster sign test only as a distinct directional estimand. It is not a test of equal mean Brier loss.",
+    "directional_candidate": {
+      "unit": "One prespecified repository cluster; all tasks and readers within the cluster are aggregated before signs. Do not count task-level observations as independent.",
+      "contrast": "D_j = cluster mean loss(A1) minus cluster mean loss(A2), same fixed tasks/readers and paired information; positive means A2 lower loss.",
+      "null": "Conditional on eligible decisive clusters, independent signs with P(D_j>0 | D_j != 0)<=1/2 for each cluster under the null.",
+      "test": "One-sided exact binomial upper tail sum_{k=w}^n binom(n,k)/2^n at prespecified alpha=.05. Composite sign-null and independence required; no optional stopping.",
+      "ties": "Proposed exact D_j=0 ties reported and omitted only for conditional directional estimand; ABSTAIN/INELIGIBLE/UNKNOWN separate with denominator and predeclared eligibility; no silent exclusions. Must be sealed before any new confirmatory outcome.",
+      "mean_warning": "E[D]=0 does not imply equiprobable signs: P(D=.1)=.9 and P(D=-.9)=.1. Retain mean estimand separately with justified bounded-mean inference; no sign-flip exchangeability assumption."
+    },
+    "activation_blockers": [
+      "No independent prospective cohort",
+      "No independent human adjudicator",
+      "No final tie/eligibility seal or sample/power commitment",
+      "Existing calibration cannot be promoted to confirmatory evidence"
+    ],
+    "claim_ceiling": "Directional presentation contrast only, not C5, structural law, or general evolvability."
   }
 }
