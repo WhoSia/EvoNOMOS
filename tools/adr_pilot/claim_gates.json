@@ -300,5 +300,19 @@
     "falsifier": "DP/brute mismatch, potential identity or directed Lipschitz violation, discrete cost above continuous cost, normalization path invariance violation under common shifts.",
     "evidence": "682 bounded exact two-state cases, 4055 transition checks; 516 raw path changes under common cost shifts, normalized paths invariant. Normalized algorithm is worse on grouped and alternating fixtures, hence no pointwise dominance.",
     "scope": "Exploratory classical BLS application. No empirical cost, causal or novelty claim; existing gates unchanged."
+  },
+  "task_order_cost_20261207": {
+    "status": "DESCRIPTIVE_PARTIAL_IDENTIFICATION_ONLY",
+    "claim_ids": [
+      "C2",
+      "C4"
+    ],
+    "source_doi": "10.1016/j.infsof.2008.03.005",
+    "preseal": "9138eda98b8677b819850f2c8b1d99ad49417f08",
+    "implementation": "6d2359d5f81771a3ac4102d72cded35367e2ed9d",
+    "receipt": "6e9fcf964c8c3d7331e5f8aa8ac0820d01ff46b8",
+    "falsifier": "Table 3 mismatch, rational arithmetic error, nonoverlap of identified effort intervals, or treating hypothetical penalty as observed failed effort.",
+    "evidence": "125 participants, four published aggregate c4 cells; order confounded with university, duration conditional on success. Unknown failure times under [0,480] and rounded success means yield overlapping effort bounds. Hypothetical loss changes ranking at CC 3110/37 and DC 4383/35 minutes.",
+    "limits": "Post-publication calculation seal, not prospective independent confirmation. No participant-level failure duration or counterfactual switching costs. No C5, S3 or LAW-R2 activation."
   }
 }
