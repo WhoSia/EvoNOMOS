@@ -1,0 +1,230 @@
+{
+  "schema": "audit08-replay-manifest-v1",
+  "date": "2026-12-07",
+  "audit_base": "127f1dbe",
+  "source_snapshot": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+  "scope": "22 scripts at pinned current snapshot; 21 at Claude's audit base; mappings are RETROSPECTIVE scope/falsifier annotations, not preregistrations",
+  "historical_raw_result_policy": "Never replace missing historical bytes with reconstructed output or replay. No new claims while audit backlog is open.",
+  "rows": [
+    {
+      "path": "tools/empirical_evolvability/architecture_strategy.mjs",
+      "blob": "f270f95a2273de5ee1274b0624b32f41b63208f4",
+      "claim_id": "C2",
+      "falsifier": "A matched synthetic task/cost sequence contradicts the stated offline optimum or a reported reversal; never infer measured labor.",
+      "preseal": null,
+      "replay_status": "PENDING",
+      "result_file": null,
+      "inputs": null
+    },
+    {
+      "path": "tools/empirical_evolvability/argouml_revision_audit.mjs",
+      "blob": "bdfed859d66673bf155f1eb7e116b7aac199bd12",
+      "claim_id": "C4",
+      "falsifier": "Pinned SVN export has duplicate-revision/path counts inconsistent with reported deduplication; no maintenance-hours inference.",
+      "preseal": null,
+      "replay_status": "PENDING",
+      "result_file": null,
+      "inputs": "Original svnTortoiseExport.txt required"
+    },
+    {
+      "path": "tools/empirical_evolvability/block_capacity.py",
+      "blob": "af4241fc6f262bd0c6c9833498f23015d59617ee",
+      "claim_id": "C4",
+      "falsifier": "A same-color pair is adjacent, or the declared finite coloring/cardinality differs.",
+      "preseal": null,
+      "replay_status": "COMPLETED",
+      "result_file": "python_results.json",
+      "inputs": null
+    },
+    {
+      "path": "tools/empirical_evolvability/bogner2019_prefix_frontier.mjs",
+      "blob": "0bf4ca43bd781d1893860822b5cbb6ea40462099",
+      "claim_id": "C2",
+      "falsifier": "Pinned source CSV or task-prefix aggregation disagrees with descriptive frontiers; no independent causal claim.",
+      "preseal": null,
+      "replay_status": "PENDING",
+      "result_file": null,
+      "inputs": "Original data.csv blob c8e6b939aef7da60c2e2100ed273e2f2f5efc431 required"
+    },
+    {
+      "path": "tools/empirical_evolvability/clone_resource.go",
+      "blob": "cf602cc528451f977af7bc5efcc39a323290bc8d",
+      "claim_id": "C3",
+      "falsifier": "Any frozen semantic or heap-threshold classification differs on a repetition in the identified runtime; preserve failures.",
+      "preseal": "clone_resource_prediction.json (existing)",
+      "replay_status": "PREDICTION_FAILURE_REPRODUCED",
+      "result_file": "clone_resource_results.json",
+      "inputs": null
+    },
+    {
+      "path": "tools/empirical_evolvability/composition_oracle.mjs",
+      "blob": "db3c2108116dba6b321b7b522a6b4f8d161f72fc",
+      "claim_id": "C3",
+      "falsifier": "Declared finite static/temporal relation admits a counterexample to the stated oracle separation.",
+      "preseal": null,
+      "replay_status": "PENDING",
+      "result_file": null,
+      "inputs": null
+    },
+    {
+      "path": "tools/empirical_evolvability/dispatch_builtin_overlap.py",
+      "blob": "a9f27dee216accfe1e56261ac35b911d3c599eb9",
+      "claim_id": "C1",
+      "falsifier": "Declared built-in intersection dispatch result differs from ambiguity/shared output under the stated registry.",
+      "preseal": null,
+      "replay_status": "COMPLETED",
+      "result_file": "python_results.json",
+      "inputs": null
+    },
+    {
+      "path": "tools/empirical_evolvability/dispatch_composition.py",
+      "blob": "5038d834f39427f42f22fea393bf2d54d0c6f106",
+      "claim_id": "C1",
+      "falsifier": "A declared registration-order/overlap fixture contradicts the predicted classification or joint repair.",
+      "preseal": null,
+      "replay_status": "COMPLETED",
+      "result_file": "python_results.json",
+      "inputs": null
+    },
+    {
+      "path": "tools/empirical_evolvability/dispatch_environment.py",
+      "blob": "70960b19f245d5f777061847fc8908ab2849967b",
+      "claim_id": "C3",
+      "falsifier": "ABC membership changes do not produce the recorded dispatch results with the same registry/MRO.",
+      "preseal": null,
+      "replay_status": "COMPLETED",
+      "result_file": "python_results.json",
+      "inputs": null
+    },
+    {
+      "path": "tools/empirical_evolvability/expression_axes.mjs",
+      "blob": "a95bc1e75b996c0adaf7e13a361423299782c5f3",
+      "claim_id": "C1",
+      "falsifier": "Pinned separate-compilation fixture gives a compilation/runtime result different from the declared case.",
+      "preseal": null,
+      "replay_status": "PENDING",
+      "result_file": null,
+      "inputs": null
+    },
+    {
+      "path": "tools/empirical_evolvability/object_algebra_boundary.py",
+      "blob": "7caf410090d2721ba2b7c43fb8ea11cecddb7786",
+      "claim_id": "C1",
+      "falsifier": "Frozen baseline class files or declared extension success/failure witness differs.",
+      "preseal": null,
+      "replay_status": "PENDING",
+      "result_file": null,
+      "inputs": null
+    },
+    {
+      "path": "tools/empirical_evolvability/pluggy_failed_registration.py",
+      "blob": "d4679cb45dc0a2e6b518e1183fea2272f30930c6",
+      "claim_id": "C1",
+      "falsifier": "Installed pluggy 1.6.0 rejection state differs from the recorded partial registration/unregister trace.",
+      "preseal": null,
+      "replay_status": "COMPLETED",
+      "result_file": "python_results.json",
+      "inputs": null
+    },
+    {
+      "path": "tools/empirical_evolvability/pluggy_order.py",
+      "blob": "bf73218bbe99f2c022ef8b226b71d8bf9c3d5c88",
+      "claim_id": "C1",
+      "falsifier": "A declared policy pair violates the predicted equivalence among ordered/list/multiset observations.",
+      "preseal": null,
+      "replay_status": "COMPLETED",
+      "result_file": "python_results.json",
+      "inputs": null
+    },
+    {
+      "path": "tools/empirical_evolvability/recovery_budget_strategy.mjs",
+      "blob": "a14ec476c9c1b1824f09ebee0a95fcc52f7d3a0b",
+      "claim_id": "C2",
+      "falsifier": "Declared synthetic cost/path model contradicts the reported feasible frontier or offline optimum; no DART or causal labor claim.",
+      "preseal": null,
+      "replay_status": "PENDING",
+      "result_file": null,
+      "inputs": null
+    },
+    {
+      "path": "tools/empirical_evolvability/relational_information.mjs",
+      "blob": "b9d3422f0da76af31055305329afd0d5b1e14f5d",
+      "claim_id": "C3",
+      "falsifier": "A finite declared relation contradicts the reported common-output feasibility or distinguishability calculation.",
+      "preseal": null,
+      "replay_status": "PENDING",
+      "result_file": null,
+      "inputs": null
+    },
+    {
+      "path": "tools/empirical_evolvability/replace_tail.go",
+      "blob": "8c241e24ec506ed6dca9430a0ff71d9d04772640",
+      "claim_id": "C1",
+      "falsifier": "A declared historical-transcription/native slice fixture contradicts the stated tail-clearing and value observations.",
+      "preseal": null,
+      "replay_status": "PENDING",
+      "result_file": null,
+      "inputs": null
+    },
+    {
+      "path": "tools/empirical_evolvability/side_information.py",
+      "blob": "98175e56c3d539450db2caf7dd619d2fae54eeda",
+      "claim_id": "C3",
+      "falsifier": "A finite graph/partition or decoder witness contradicts the reported equivalence or encoding count.",
+      "preseal": null,
+      "replay_status": "COMPLETED",
+      "result_file": "python_results.json",
+      "inputs": null
+    },
+    {
+      "path": "tools/empirical_evolvability/sort_contract.go",
+      "blob": "8f51e4f5c04eee3a499995e09718adcb2dbbd1c8",
+      "claim_id": "C1",
+      "falsifier": "A declared native sorting fixture violates the stated order/stability or comparator contract classification.",
+      "preseal": null,
+      "replay_status": "PENDING",
+      "result_file": null,
+      "inputs": null
+    },
+    {
+      "path": "tools/empirical_evolvability/sqlite_recovery_observation.py",
+      "blob": "6966ef2f9fe53fb5219e722bde5f22123aeab30f",
+      "claim_id": "C3",
+      "falsifier": "Native SQLite row restoration/sequence allocation fixture yields a different next ID under the declared operation.",
+      "preseal": null,
+      "replay_status": "COMPLETED",
+      "result_file": "python_results.json",
+      "inputs": null
+    },
+    {
+      "path": "tools/empirical_evolvability/sqlite_schema_order.mjs",
+      "blob": "01e66ec0abb6f9d499ee6aecc70b972d16775c48",
+      "claim_id": "C3",
+      "falsifier": "A declared finite schema-order/recovery fixture contradicts the reported observation distinction.",
+      "preseal": null,
+      "replay_status": "PENDING",
+      "result_file": null,
+      "inputs": null
+    },
+    {
+      "path": "tools/empirical_evolvability/sqlite_transition_court.py",
+      "blob": "cb05b0b6a835c723637c8ca92f13d34e40677016",
+      "claim_id": "C1",
+      "falsifier": "A declared native SQLite transition violates its stated preserved observations or feasibility/cost accounting.",
+      "preseal": null,
+      "replay_status": "PENDING",
+      "result_file": null,
+      "inputs": null
+    },
+    {
+      "path": "tools/empirical_evolvability/webshop_policy_quotient.mjs",
+      "blob": "fc157f59ad1be1ed22f5f0bd49e252c62d7d206b",
+      "claim_id": "C3",
+      "falsifier": "A declared finite WebShop policy observation partition has a counterexample to the stated quotient.",
+      "preseal": null,
+      "replay_status": "PENDING",
+      "result_file": null,
+      "inputs": null
+    }
+  ]
+}
