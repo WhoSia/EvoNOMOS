@@ -1,0 +1,27 @@
+{
+  "schema": "evonomos.s3.cluster_sign_preseal.v1",
+  "date": "2026-12-07",
+  "status": "SEALED_RULES_ONLY_S3_HOLD_NO_REAL_EVALUATION_AUTHORIZED",
+  "audit": "https://drive.google.com/file/d/1kMyQJNGnIQfpIYnIy7iUoeVrAuxj9URS/view",
+  "prior_protocol": {
+    "path": "tools/adr_pilot/protocol_draft.json",
+    "blob": "7fa6eaa5ce5e82726b727bcca08254ca6a629b12"
+  },
+  "primary": {
+    "unchanged": "A2 minus A1 paired Brier, negative favors A2; equal organization, decision-within-organization and declared-model weights; complete-case and full-frame bounds separately.",
+    "mean_inference": "HOLD; normal t not size-certified; exact sign test cannot replace the mean estimand. If valid primary inference remains unavailable, report descriptive estimate and missing-outcome bounds only."
+  },
+  "secondary": {
+    "estimand": "Conditional direction of advantage among nonzero, fully observed independent organization clusters, not expected loss or human/architecture benefit.",
+    "D": "Mean over all eligible decisions within cluster of mean over predeclared reader models of [(p_A2-y)^2-(p_A1-y)^2]. Use exact rational conversion of original sealed finite decimal probabilities, no post-outcome rounding.",
+    "eligibility": "Use baseline-frozen organizations, decisions, reader models and all paired predictions. Collapse shared provenance before split. Exclude cluster from sign test if any eligible label unknown or paired record invalid; report all such clusters separately and retain them in full-frame primary bounds; no refill or silent exclusions.",
+    "ties": "Exact D=0 only. Report ties; remove them from conditional sign denominator. Negative is A2 win, positive loss. If zero nonties, p=null, no inference.",
+    "null": "Conditional on prespecified frame, complete observation and nontie, independent cluster signs and each cluster P(D<0 | D!=0, fully observed)<=1/2 under null. Independence and sign-null assumptions must be independently justified; no inference if not.",
+    "alternative": "A2 more likely to win than lose in the specified sign estimand.",
+    "tail": "one-sided exact binomial upper tail sum_{j=w}^m choose(m,j)/2^m with m=w+l. No sign-flip of magnitudes. Alpha .05 secondary diagnostic only, no gate promotion or standalone confirmatory conclusion; report w,l,ties,unknown cluster count and p (or withheld reason).",
+    "guard": "Counterexample: P(D=-.1)=.9, P(D=.9)=.1, E[D]=0 yet win probability=.9; sign test is not an equal-mean Brier test. Reverse examples also possible."
+  },
+  "activation": "HOLD until source/license/time/independent labels, two reader families, independent cohort/selection beacon, pre-outcome sample size and mean inference, cluster independence and all existing gates independently reviewed. Do not access real evaluation outcomes or run actual S3 under this seal.",
+  "verification": "Synthetic exact arithmetic unit tests only, no real labels, no power/size claim under dependent or censored clusters.",
+  "claim_ceiling": "C5 BLOCKED. S3 is representation-specific retrospective surrogate-reader comparison, no structural law."
+}
