@@ -1,0 +1,47 @@
+{
+  "schema": "evonomos.mts_bls_normalization.preseal.v1",
+  "date": "2026-12-07",
+  "claim_ids": [
+    "C2",
+    "C4"
+  ],
+  "scope": "Exploratory mathematical baseline validation, not blinded historical prediction or new law; analytic counterexample already derived before seal; no actual maintenance cost data.",
+  "source": {
+    "doi": "10.1145/146585.146588",
+    "drive_id": "1jojL6Tmgum9w7E1njsZoR1nu7cqKsq1P",
+    "sha256": "29032cb7bbae5f9947621974c726f16b114e389c10f1f82af65b1408bd5d9e6a",
+    "pages": "752, 755–758, Lemma 3.1 and Theorem 6.1"
+  },
+  "runtime": "Python 3 standard library fractions; exact rational time; offline DP and exhaustive path oracle.",
+  "question": "Can common additive service costs alter the original nearly-oblivious strategy, although they leave offline optima unchanged? Can normalization remove this sensitivity while preserving the original competitive guarantee?",
+  "fixture": {
+    "distance": [
+      [
+        0,
+        6
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "start": 0,
+    "tasks": [
+      [
+        4,
+        1
+      ]
+    ],
+    "shift": 6,
+    "additional": "Existing grouped and alternating 12-task histories from architecture_strategy.mjs. Equal-cost and asymmetric positive triangle matrices as diagnostic controls; bounded exhaustive 2-state words length <=4 alphabet [0,0],[1,4],[4,1],[10,7]."
+  },
+  "predictions": [
+    "For raw BLS discrete conversion: single [4,1] stays A, [10,7] switches to B; respective total 4 and 13; shifted offline optimum 10.",
+    "After subtracting each task minimum, both produce same path A and original-cost totals 4 and 10.",
+    "DP optimum shifts exactly by sum of offsets; normalized policy path invariant to nonnegative common offsets.",
+    "Continuous trajectory potential F_k=2 sum f - f(s_k) equals accumulated thresholds plus reverse movement at transitions; f(s)-f(s') <= d(s',s). Discrete converted cost <= continuous cost."
+  ],
+  "rules": "Minimize f(s)+d(s,current) over s != current; deterministic lowest-index tie; zero thresholds traversed immediately, no positive-duration residence for zero-duration states; choose first minimum-cost state with positive residence within each task interval. Transitions at exact boundary are carried into next interval. No change to existing WFA. Record all failed checks. Stop after declared fixtures, no claim escalation.",
+  "falsifier": "Any failed prediction, DP/brute mismatch, potential/directed Lipschitz mismatch, discrete cost exceeding continuous cost, or normalized path changing under common offset. Report negative findings unchanged.",
+  "limits": "Fixed finite complete positive directed metric; not evolving admissibility or measured cost. Normalization theorem follows elementary additive shift and classical BLS, not novel theorem; no S3/C5 activation."
+}
