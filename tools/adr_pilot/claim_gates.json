@@ -342,6 +342,22 @@
     "prior_art": "Krein 2016, PatDoc 2002, Borg 2026; moderator or documentation effects not novel",
     "falsifier": "No practically meaningful incremental gain against equal-budget ordinary explanation, or leakage/unequal permissions, or success-conditioned effect only.",
     "evidence": "No new participants or outcome run. Published filtered model crossover approximate 3.608 on knowledge scale, not causal threshold. Original PatMain package inaccessible.",
-    "activation": "Independent matched sources/license, frozen briefings, task selection, sample size, independent assessor and ethical approval/consent required. No gate promotion."
+    "activation": "Independent matched sources/license, frozen briefings, task selection, sample size, independent assessor and ethical approval/consent required. No gate promotion.",
+    "revision": "4be34be9676b65ef2a9c10951b8de317fd7dd13a",
+    "content_form_boundary": "2×4 revised design; separate content allocation from same-fact representation. Independent semantic fact inventory and feasibility gate; no activation."
+  },
+  "sqlite_legacy_observable_20261208": {
+    "status": "SOURCE_GUIDED_MECHANISM_WITNESS_SCOPED",
+    "claim_ids": [
+      "C1",
+      "C3",
+      "C4"
+    ],
+    "preseal": "e0947441ca81f19afde79e1a25e4abcf80a7b8a1",
+    "implementation": "fa53da92186f71dbba50d557ca6cb2c0bcbad0f6",
+    "receipt": "a76e1385554f046017d71a90fd25070af318874a",
+    "falsifier": "Oracle mismatch, sidecar changes() mismatch, view preserving tested single-row changes(), negative controls passing.",
+    "evidence": "SQLite 3.46.1, 17 logical steps per matched arm, 10 legacy change-count probes each; sidecar 0 mismatches, view 9 mismatches. Both preserve tested base and effective values. Direct column breaks shape; expression-only lacks independent override.",
+    "limits": "Constructed trace, explicit IDs, ASCII, FK enabled. No human data, independent demand, performance or full SQL compatibility claim. Official documented trigger behavior, not novel."
   }
 }
