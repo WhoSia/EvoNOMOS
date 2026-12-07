@@ -1,0 +1,501 @@
+{
+  "schema": "audit08-retrospective-replay-v1",
+  "date": "2026-12-07",
+  "source_commit": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "architecture": "x86_64",
+    "sqlite": "3.46.1",
+    "pluggy": "1.6.0"
+  },
+  "historical_raw_outputs_recovered": false,
+  "preseal": "none found in audited directory for these eight; retrospective reproduction, no retroactive preseal",
+  "serialization": "stdout reconstructed from lossless parsed actual local JSON using indentation 2 and LF, SHA256 recorded directly from original stdout bytes; readback must verify",
+  "results": [
+    {
+      "name": "dispatch_builtin_overlap.py",
+      "source_blob": "a9f27dee216accfe1e56261ac35b911d3c599eb9",
+      "source_sha256": "70e7bdadff8490e884392973096784d82dc80ae8fba6138ed5bf2c187b839a14",
+      "exit_code": 0,
+      "command": "python dispatch_builtin_overlap.py",
+      "stdout": "{\n  \"python\": \"3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]\",\n  \"input_types\": [\n    \"list\",\n    \"dict\",\n    \"tuple\",\n    \"set\",\n    \"range\",\n    \"str\",\n    \"int\",\n    \"tuple_iterator\"\n  ],\n  \"trials\": [\n    {\n      \"order\": [\n        \"Sized\",\n        \"Iterable\"\n      ],\n      \"before\": [\n        \"ambiguous\",\n        \"ambiguous\",\n        \"ambiguous\",\n        \"ambiguous\",\n        \"ambiguous\",\n        \"ambiguous\",\n        \"base\",\n        \"shared\"\n      ],\n      \"after\": [\n        \"shared\",\n        \"shared\",\n        \"shared\",\n        \"shared\",\n        \"shared\",\n        \"shared\",\n        \"base\",\n        \"shared\"\n      ]\n    },\n    {\n      \"order\": [\n        \"Iterable\",\n        \"Sized\"\n      ],\n      \"before\": [\n        \"ambiguous\",\n        \"ambiguous\",\n        \"ambiguous\",\n        \"ambiguous\",\n        \"ambiguous\",\n        \"ambiguous\",\n        \"base\",\n        \"shared\"\n      ],\n      \"after\": [\n        \"shared\",\n        \"shared\",\n        \"shared\",\n        \"shared\",\n        \"shared\",\n        \"shared\",\n        \"base\",\n        \"shared\"\n      ]\n    }\n  ]\n}\n",
+      "stderr": "",
+      "stdout_sha256": "da261d139a5f8d9d4de2368c81a25107ab47ec7130912021265426370823f6dc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+        "input_types": [
+          "list",
+          "dict",
+          "tuple",
+          "set",
+          "range",
+          "str",
+          "int",
+          "tuple_iterator"
+        ],
+        "trials": [
+          {
+            "order": [
+              "Sized",
+              "Iterable"
+            ],
+            "before": [
+              "ambiguous",
+              "ambiguous",
+              "ambiguous",
+              "ambiguous",
+              "ambiguous",
+              "ambiguous",
+              "base",
+              "shared"
+            ],
+            "after": [
+              "shared",
+              "shared",
+              "shared",
+              "shared",
+              "shared",
+              "shared",
+              "base",
+              "shared"
+            ]
+          },
+          {
+            "order": [
+              "Iterable",
+              "Sized"
+            ],
+            "before": [
+              "ambiguous",
+              "ambiguous",
+              "ambiguous",
+              "ambiguous",
+              "ambiguous",
+              "ambiguous",
+              "base",
+              "shared"
+            ],
+            "after": [
+              "shared",
+              "shared",
+              "shared",
+              "shared",
+              "shared",
+              "shared",
+              "base",
+              "shared"
+            ]
+          }
+        ]
+      },
+      "status": "REPLAY_COMPLETED"
+    },
+    {
+      "name": "dispatch_composition.py",
+      "source_blob": "5038d834f39427f42f22fea393bf2d54d0c6f106",
+      "source_sha256": "cb487cec766e31bc84e103cfde818120dbce997898681269e205841a78b790eb",
+      "exit_code": 0,
+      "command": "python dispatch_composition.py",
+      "stdout": "{\n  \"python\": \"3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]\",\n  \"trials\": [\n    {\n      \"overlap\": false,\n      \"order\": [],\n      \"outputs\": [\n        \"base\",\n        \"base\",\n        \"base\"\n      ]\n    },\n    {\n      \"overlap\": false,\n      \"order\": [\n        \"A\"\n      ],\n      \"outputs\": [\n        \"A\",\n        \"base\",\n        \"A\"\n      ]\n    },\n    {\n      \"overlap\": false,\n      \"order\": [\n        \"B\"\n      ],\n      \"outputs\": [\n        \"base\",\n        \"B\",\n        \"base\"\n      ]\n    },\n    {\n      \"overlap\": false,\n      \"order\": [\n        \"A\",\n        \"B\"\n      ],\n      \"outputs\": [\n        \"A\",\n        \"B\",\n        \"A\"\n      ]\n    },\n    {\n      \"overlap\": false,\n      \"order\": [\n        \"B\",\n        \"A\"\n      ],\n      \"outputs\": [\n        \"A\",\n        \"B\",\n        \"A\"\n      ]\n    },\n    {\n      \"overlap\": true,\n      \"order\": [],\n      \"outputs\": [\n        \"base\",\n        \"base\",\n        \"base\"\n      ]\n    },\n    {\n      \"overlap\": true,\n      \"order\": [\n        \"A\"\n      ],\n      \"outputs\": [\n        \"A\",\n        \"base\",\n        \"A\"\n      ]\n    },\n    {\n      \"overlap\": true,\n      \"order\": [\n        \"B\"\n      ],\n      \"outputs\": [\n        \"base\",\n        \"B\",\n        \"B\"\n      ]\n    },\n    {\n      \"overlap\": true,\n      \"order\": [\n        \"A\",\n        \"B\"\n      ],\n      \"outputs\": [\n        \"A\",\n        \"B\",\n        \"ambiguous\"\n      ]\n    },\n    {\n      \"overlap\": true,\n      \"order\": [\n        \"B\",\n        \"A\"\n      ],\n      \"outputs\": [\n        \"A\",\n        \"B\",\n        \"ambiguous\"\n      ]\n    }\n  ],\n  \"joint_repair_orders\": 2\n}\n",
+      "stderr": "",
+      "stdout_sha256": "00b24813a1fa35dfcfe46f93df99021f07a774af1816bd697ac2c487a1f1dbed",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+        "trials": [
+          {
+            "overlap": false,
+            "order": [],
+            "outputs": [
+              "base",
+              "base",
+              "base"
+            ]
+          },
+          {
+            "overlap": false,
+            "order": [
+              "A"
+            ],
+            "outputs": [
+              "A",
+              "base",
+              "A"
+            ]
+          },
+          {
+            "overlap": false,
+            "order": [
+              "B"
+            ],
+            "outputs": [
+              "base",
+              "B",
+              "base"
+            ]
+          },
+          {
+            "overlap": false,
+            "order": [
+              "A",
+              "B"
+            ],
+            "outputs": [
+              "A",
+              "B",
+              "A"
+            ]
+          },
+          {
+            "overlap": false,
+            "order": [
+              "B",
+              "A"
+            ],
+            "outputs": [
+              "A",
+              "B",
+              "A"
+            ]
+          },
+          {
+            "overlap": true,
+            "order": [],
+            "outputs": [
+              "base",
+              "base",
+              "base"
+            ]
+          },
+          {
+            "overlap": true,
+            "order": [
+              "A"
+            ],
+            "outputs": [
+              "A",
+              "base",
+              "A"
+            ]
+          },
+          {
+            "overlap": true,
+            "order": [
+              "B"
+            ],
+            "outputs": [
+              "base",
+              "B",
+              "B"
+            ]
+          },
+          {
+            "overlap": true,
+            "order": [
+              "A",
+              "B"
+            ],
+            "outputs": [
+              "A",
+              "B",
+              "ambiguous"
+            ]
+          },
+          {
+            "overlap": true,
+            "order": [
+              "B",
+              "A"
+            ],
+            "outputs": [
+              "A",
+              "B",
+              "ambiguous"
+            ]
+          }
+        ],
+        "joint_repair_orders": 2
+      },
+      "status": "REPLAY_COMPLETED"
+    },
+    {
+      "name": "dispatch_environment.py",
+      "source_blob": "70960b19f245d5f777061847fc8908ab2849967b",
+      "source_sha256": "5beda0fd7b40c160fefffdf99befcef0511dd8f61fda3f77e60351e5cbe2ff5f",
+      "exit_code": 0,
+      "command": "python dispatch_environment.py",
+      "stdout": "{\n  \"python\": \"3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]\",\n  \"registry_unchanged\": true,\n  \"nominal_mro_unchanged\": true,\n  \"observations\": [\n    {\n      \"stage\": \"warm base cache\",\n      \"output\": \"base\",\n      \"membership\": [\n        false,\n        false\n      ],\n      \"token\": 105\n    },\n    {\n      \"stage\": \"repeat\",\n      \"output\": \"base\",\n      \"membership\": [\n        false,\n        false\n      ],\n      \"token\": 105\n    },\n    {\n      \"stage\": \"external A membership\",\n      \"output\": \"A\",\n      \"membership\": [\n        true,\n        false\n      ],\n      \"token\": 106\n    },\n    {\n      \"stage\": \"warm A cache\",\n      \"output\": \"A\",\n      \"membership\": [\n        true,\n        false\n      ],\n      \"token\": 106\n    },\n    {\n      \"stage\": \"external B membership\",\n      \"output\": \"ambiguous\",\n      \"membership\": [\n        true,\n        true\n      ],\n      \"token\": 107\n    },\n    {\n      \"stage\": \"repeat ambiguity\",\n      \"output\": \"ambiguous\",\n      \"membership\": [\n        true,\n        true\n      ],\n      \"token\": 107\n    }\n  ]\n}\n",
+      "stderr": "",
+      "stdout_sha256": "c84a0a94293fdaf3395b7c622919862319a4fad5ab12bc981c29db3499ba0348",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+        "registry_unchanged": true,
+        "nominal_mro_unchanged": true,
+        "observations": [
+          {
+            "stage": "warm base cache",
+            "output": "base",
+            "membership": [
+              false,
+              false
+            ],
+            "token": 105
+          },
+          {
+            "stage": "repeat",
+            "output": "base",
+            "membership": [
+              false,
+              false
+            ],
+            "token": 105
+          },
+          {
+            "stage": "external A membership",
+            "output": "A",
+            "membership": [
+              true,
+              false
+            ],
+            "token": 106
+          },
+          {
+            "stage": "warm A cache",
+            "output": "A",
+            "membership": [
+              true,
+              false
+            ],
+            "token": 106
+          },
+          {
+            "stage": "external B membership",
+            "output": "ambiguous",
+            "membership": [
+              true,
+              true
+            ],
+            "token": 107
+          },
+          {
+            "stage": "repeat ambiguity",
+            "output": "ambiguous",
+            "membership": [
+              true,
+              true
+            ],
+            "token": 107
+          }
+        ]
+      },
+      "status": "REPLAY_COMPLETED"
+    },
+    {
+      "name": "pluggy_failed_registration.py",
+      "source_blob": "d4679cb45dc0a2e6b518e1183fea2272f30930c6",
+      "source_sha256": "d9bbd711c7cd43b20d625107ceebf94c9156cbb181a7eb195bca0f6a0f1862fb",
+      "exit_code": 0,
+      "command": "python pluggy_failed_registration.py",
+      "stdout": "{\n  \"before\": {\n    \"registered\": false,\n    \"names\": [],\n    \"a\": [],\n    \"z\": []\n  },\n  \"after_rejection\": {\n    \"registered\": true,\n    \"names\": [\n      \"bad\"\n    ],\n    \"a\": [\n      11\n    ],\n    \"z\": []\n  },\n  \"after_unregister\": {\n    \"registered\": false,\n    \"names\": [],\n    \"a\": [],\n    \"z\": []\n  }\n}\n",
+      "stderr": "",
+      "stdout_sha256": "e18d2811dfc70540bc155f73943a9151f569aee95453253d7539c44c6c5d96b3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "before": {
+          "registered": false,
+          "names": [],
+          "a": [],
+          "z": []
+        },
+        "after_rejection": {
+          "registered": true,
+          "names": [
+            "bad"
+          ],
+          "a": [
+            11
+          ],
+          "z": []
+        },
+        "after_unregister": {
+          "registered": false,
+          "names": [],
+          "a": [],
+          "z": []
+        }
+      },
+      "status": "REPLAY_COMPLETED"
+    },
+    {
+      "name": "pluggy_order.py",
+      "source_blob": "bf73218bbe99f2c022ef8b226b71d8bf9c3d5c88",
+      "source_sha256": "66df3b0f5141ea86bf020f459752193fdcb47ed231d94854d42723f99c820383",
+      "exit_code": 0,
+      "command": "python pluggy_order.py",
+      "stdout": "{\n  \"pairs\": 81,\n  \"first_equal\": 49,\n  \"list_equal\": 49,\n  \"bag_equal\": 81\n}\n",
+      "stderr": "",
+      "stdout_sha256": "b9e5d4ade31d8ec74cb70e503e8d461100a89314907c645975ac6cab0ed0c675",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "pairs": 81,
+        "first_equal": 49,
+        "list_equal": 49,
+        "bag_equal": 81
+      },
+      "status": "REPLAY_COMPLETED"
+    },
+    {
+      "name": "sqlite_recovery_observation.py",
+      "source_blob": "6966ef2f9fe53fb5219e722bde5f22123aeab30f",
+      "source_sha256": "ebcc041b7c47a261ff1ecc7d42086d6016127a1f40c0bae13151cfc2f8adb9b4",
+      "exit_code": 0,
+      "command": "python sqlite_recovery_observation.py",
+      "stdout": "{\n  \"sqlite\": \"3.46.1\",\n  \"trials\": [\n    {\n      \"autoincrement\": false,\n      \"method\": \"baseline\",\n      \"rows_equal\": true,\n      \"sequence_before\": null,\n      \"sequence_after\": null,\n      \"next_id\": 2\n    },\n    {\n      \"autoincrement\": false,\n      \"method\": \"compensate\",\n      \"rows_equal\": true,\n      \"sequence_before\": null,\n      \"sequence_after\": null,\n      \"next_id\": 2\n    },\n    {\n      \"autoincrement\": false,\n      \"method\": \"rollback\",\n      \"rows_equal\": true,\n      \"sequence_before\": null,\n      \"sequence_after\": null,\n      \"next_id\": 2\n    },\n    {\n      \"autoincrement\": false,\n      \"method\": \"ignore\",\n      \"rows_equal\": true,\n      \"sequence_before\": null,\n      \"sequence_after\": null,\n      \"next_id\": 2\n    },\n    {\n      \"autoincrement\": false,\n      \"method\": \"abort\",\n      \"rows_equal\": true,\n      \"sequence_before\": null,\n      \"sequence_after\": null,\n      \"next_id\": 2\n    },\n    {\n      \"autoincrement\": true,\n      \"method\": \"baseline\",\n      \"rows_equal\": true,\n      \"sequence_before\": 1,\n      \"sequence_after\": 1,\n      \"next_id\": 2\n    },\n    {\n      \"autoincrement\": true,\n      \"method\": \"compensate\",\n      \"rows_equal\": true,\n      \"sequence_before\": 1,\n      \"sequence_after\": 2,\n      \"next_id\": 3\n    },\n    {\n      \"autoincrement\": true,\n      \"method\": \"rollback\",\n      \"rows_equal\": true,\n      \"sequence_before\": 1,\n      \"sequence_after\": 1,\n      \"next_id\": 2\n    },\n    {\n      \"autoincrement\": true,\n      \"method\": \"ignore\",\n      \"rows_equal\": true,\n      \"sequence_before\": 1,\n      \"sequence_after\": 2,\n      \"next_id\": 3\n    },\n    {\n      \"autoincrement\": true,\n      \"method\": \"abort\",\n      \"rows_equal\": true,\n      \"sequence_before\": 1,\n      \"sequence_after\": 1,\n      \"next_id\": 2\n    }\n  ]\n}\n",
+      "stderr": "",
+      "stdout_sha256": "ae124167d024ec58f0cd6717fa9cf7c06aa7ad781cd7772da8833740ace79e57",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "sqlite": "3.46.1",
+        "trials": [
+          {
+            "autoincrement": false,
+            "method": "baseline",
+            "rows_equal": true,
+            "sequence_before": null,
+            "sequence_after": null,
+            "next_id": 2
+          },
+          {
+            "autoincrement": false,
+            "method": "compensate",
+            "rows_equal": true,
+            "sequence_before": null,
+            "sequence_after": null,
+            "next_id": 2
+          },
+          {
+            "autoincrement": false,
+            "method": "rollback",
+            "rows_equal": true,
+            "sequence_before": null,
+            "sequence_after": null,
+            "next_id": 2
+          },
+          {
+            "autoincrement": false,
+            "method": "ignore",
+            "rows_equal": true,
+            "sequence_before": null,
+            "sequence_after": null,
+            "next_id": 2
+          },
+          {
+            "autoincrement": false,
+            "method": "abort",
+            "rows_equal": true,
+            "sequence_before": null,
+            "sequence_after": null,
+            "next_id": 2
+          },
+          {
+            "autoincrement": true,
+            "method": "baseline",
+            "rows_equal": true,
+            "sequence_before": 1,
+            "sequence_after": 1,
+            "next_id": 2
+          },
+          {
+            "autoincrement": true,
+            "method": "compensate",
+            "rows_equal": true,
+            "sequence_before": 1,
+            "sequence_after": 2,
+            "next_id": 3
+          },
+          {
+            "autoincrement": true,
+            "method": "rollback",
+            "rows_equal": true,
+            "sequence_before": 1,
+            "sequence_after": 1,
+            "next_id": 2
+          },
+          {
+            "autoincrement": true,
+            "method": "ignore",
+            "rows_equal": true,
+            "sequence_before": 1,
+            "sequence_after": 2,
+            "next_id": 3
+          },
+          {
+            "autoincrement": true,
+            "method": "abort",
+            "rows_equal": true,
+            "sequence_before": 1,
+            "sequence_after": 1,
+            "next_id": 2
+          }
+        ]
+      },
+      "status": "REPLAY_COMPLETED"
+    },
+    {
+      "name": "block_capacity.py",
+      "source_blob": "af4241fc6f262bd0c6c9833498f23015d59617ee",
+      "source_sha256": "f388629461d6698f8d7f790ab3ce1ec493ebb439aca784eea0d24e7cb1ed3501",
+      "exit_code": 0,
+      "command": "python block_capacity.py",
+      "stdout": "[\n  {\n    \"block\": 2,\n    \"vertices\": 25,\n    \"colors\": 5,\n    \"independent_witness\": 5,\n    \"within_color_pairs\": 50,\n    \"independent_coordinate_colors\": 9\n  },\n  {\n    \"block\": 4,\n    \"vertices\": 625,\n    \"colors\": 25,\n    \"independent_witness\": 25,\n    \"within_color_pairs\": 7500,\n    \"independent_coordinate_colors\": 81\n  }\n]\n",
+      "stderr": "",
+      "stdout_sha256": "f9f58989d2755b835f95c8769c4fb58cd75f016c002d10a9d2ada894d72dad9e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": [
+        {
+          "block": 2,
+          "vertices": 25,
+          "colors": 5,
+          "independent_witness": 5,
+          "within_color_pairs": 50,
+          "independent_coordinate_colors": 9
+        },
+        {
+          "block": 4,
+          "vertices": 625,
+          "colors": 25,
+          "independent_witness": 25,
+          "within_color_pairs": 7500,
+          "independent_coordinate_colors": 81
+        }
+      ],
+      "status": "REPLAY_COMPLETED"
+    },
+    {
+      "name": "side_information.py",
+      "source_blob": "98175e56c3d539450db2caf7dd619d2fae54eeda",
+      "source_sha256": "9cec2142eb6a2a91499142f281119728736169f2c55c96c4713d21fcfa191b01",
+      "exit_code": 0,
+      "command": "python side_information.py",
+      "stdout": "{\n  \"graphs\": 1024,\n  \"partitions\": 52,\n  \"greatest\": 52,\n  \"no_greatest\": 972,\n  \"C5_single\": 3,\n  \"C5_optimal_partitions\": 5,\n  \"C5_block_two\": 5,\n  \"C5_online_transcripts\": 9,\n  \"C5_both_ends_block_two\": 4,\n  \"supported_block_pairs\": 100\n}\n",
+      "stderr": "",
+      "stdout_sha256": "2ed9f1efdea3855a91461e5387cceb13a1f28cfe7d01d0536858c094b166ed06",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "graphs": 1024,
+        "partitions": 52,
+        "greatest": 52,
+        "no_greatest": 972,
+        "C5_single": 3,
+        "C5_optimal_partitions": 5,
+        "C5_block_two": 5,
+        "C5_online_transcripts": 9,
+        "C5_both_ends_block_two": 4,
+        "supported_block_pairs": 100
+      },
+      "status": "REPLAY_COMPLETED"
+    }
+  ]
+}
