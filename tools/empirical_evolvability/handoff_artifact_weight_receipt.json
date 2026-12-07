@@ -1,0 +1,51 @@
+{
+  "schema": "evonomos.handoff_artifact_weight.receipt.v1",
+  "preseal_commit": "713aed042b457071d8fd8d8e5f41a8df41e6ce64",
+  "amendment_commit": "324726c9979fa22ede7ff8c8535b814f4bf466fd",
+  "implementation_commit": "13ea3c44ecdf02dbf926f6a7d514210b3b776e3f",
+  "claim_ids": [
+    "C2",
+    "C4"
+  ],
+  "falsifier": "Nonunique IDs, mixed treatment, invalid outcomes, published medians mismatch, weighting arithmetic mismatch.",
+  "scope": "Post-publication descriptive reanalysis; native Python on five-column projection; not causal or independent confirmation. First run before implementation commit, repeated after implementation commit.",
+  "source_path": "tools/empirical_evolvability/handoff_artifact_weight.py",
+  "git_blob": "271e486091a39ac4189aa24c619c5359a077cc3e",
+  "source_sha256": "e6cb403660daa7478110a662c1d20cee98f91d50ee9b6b2879c0001da91a2f37",
+  "upstream": {
+    "repository": "codescene-research/echoes-of-ai-emse-2025",
+    "commit": "472ebca6d20af5d6de4264897ba98220ce521fd0",
+    "path": "data/task2_preprocessed.csv",
+    "git_blob_reported_by_connector": "13c0c42c21f81c6520ac3909f14d3e21610d64b9",
+    "full_byte_sha256": null,
+    "reason": "Direct download DNS failed; connector read and five-column projection."
+  },
+  "projection_sha256": "6257d9bca2858f5e35db16f38de40486105fbcbe8ee0fb982c74e9f2a0f278c5",
+  "projection_fields": [
+    "github",
+    "predecessor",
+    "treatment",
+    "clean_time",
+    "codehealth"
+  ],
+  "command": [
+    "/opt/pyvenv/bin/python",
+    "handoff_artifact_weight.py",
+    "projection.csv"
+  ],
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "started_utc": "2026-12-07T15:45:39.019071+00:00",
+  "ended_utc": "2026-12-07T15:45:39.734197+00:00",
+  "exit_code": 0,
+  "stdout": "{\n  \"blank_analysis_rows\": 925,\n  \"orphan_rows\": 1,\n  \"outcomes\": {\n    \"codehealth\": {\n      \"ai\": {\n        \"cluster_size_counts\": {\n          \"1\": 13,\n          \"2\": 10,\n          \"3\": 1,\n          \"4\": 1\n        },\n        \"kish_weight_concentration\": 20.51282051,\n        \"missing\": 0,\n        \"predecessor_mean\": 8.49753333,\n        \"predecessor_median_of_means\": 8.485,\n        \"predecessors\": 25,\n        \"successor_mean\": 8.48725,\n        \"successor_median\": 8.47,\n        \"valid\": 40\n      },\n      \"contrast_ai_minus_human\": {\n        \"leave_one_predecessor_range\": [\n          0.06053333,\n          0.08933333\n        ],\n        \"predecessor_mean\": 0.07157179,\n        \"predecessor_median_of_means\": 0.09,\n        \"successor_mean\": 0.04639286\n      },\n      \"human\": {\n        \"cluster_size_counts\": {\n          \"1\": 20,\n          \"2\": 4,\n          \"3\": 1,\n          \"4\": 1\n        },\n        \"kish_weight_concentration\": 20.08196721,\n        \"missing\": 0,\n        \"predecessor_mean\": 8.42596154,\n        \"predecessor_median_of_means\": 8.395,\n        \"predecessors\": 26,\n        \"successor_mean\": 8.44085714,\n        \"successor_median\": 8.42,\n        \"valid\": 35\n      }\n    },\n    \"minutes\": {\n      \"ai\": {\n        \"cluster_size_counts\": {\n          \"1\": 13,\n          \"2\": 11,\n          \"4\": 1\n        },\n        \"kish_weight_concentration\": 20.83561644,\n        \"missing\": 1,\n        \"predecessor_mean\": 163.59316667,\n        \"predecessor_median_of_means\": 142.55833333,\n        \"predecessors\": 25,\n        \"successor_mean\": 175.87777778,\n        \"successor_median\": 136.06666667,\n        \"valid\": 39\n      },\n      \"contrast_ai_minus_human\": {\n        \"leave_one_predecessor_range\": [\n          -65.3651875,\n          -23.957875\n        ],\n        \"predecessor_mean\": -52.71316667,\n        \"predecessor_median_of_means\": -37.44166667,\n        \"successor_mean\": -43.59494949\n      },\n      \"human\": {\n        \"cluster_size_counts\": {\n          \"1\": 19,\n          \"2\": 5,\n          \"4\": 1\n        },\n        \"kish_weight_concentration\": 19.8,\n        \"missing\": 2,\n        \"predecessor_mean\": 216.30633333,\n        \"predecessor_median_of_means\": 180.0,\n        \"predecessors\": 25,\n        \"successor_mean\": 219.47272727,\n        \"successor_median\": 172.63333333,\n        \"valid\": 33\n      }\n    }\n  },\n  \"predecessor_ids\": 51,\n  \"total_rows\": 1001,\n  \"valid_successors\": 75\n}\n",
+  "stderr": "",
+  "stdout_sha256": "88117403f88bf1bb4690f261dc09e487f075b0f8c65a03133092cd6c1e5e288f",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "projection_readback": {
+    "rows": 1001,
+    "exact_fieldwise_match_to_pinned_connector_csv": true,
+    "upstream_blob": "13c0c42c21f81c6520ac3909f14d3e21610d64b9",
+    "scope": "All five columns and all 1001 records; not full original file bytes."
+  }
+}
