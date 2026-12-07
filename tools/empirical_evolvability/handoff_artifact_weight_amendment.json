@@ -1,0 +1,14 @@
+{
+  "schema": "evonomos.handoff_artifact_weight.amendment.v1",
+  "parent_preseal": "713aed042b457071d8fd8d8e5f41a8df41e6ce64",
+  "date": "2026-12-08",
+  "status": "POST_SCHEMA_INSPECTION_BEFORE_AGGREGATE_COMPUTATION",
+  "observations": "Pinned CSV uses treatment ai/human, has padding and one orphan clean_time=33.0 with no ID/treatment/predecessor. README time units inconsistent with original frequentist/completion_time.ipynb, which explicitly converts seconds to minutes.",
+  "decision": "Retain the schema observation; ignore only rows with all five analysis fields empty, separately count and exclude orphan rows lacking required IDs/treatment, abort on any partially identified row or inconsistent treatment. Use seconds/60 for clean_time. Use available completed rows only, no population inference. Compute native with projection of five necessary fields from pinned GitHub blob if raw download blocked; source blob recorded, projection bytes SHA256 recorded, no claim native full-file hash until actual raw bytes acquired.",
+  "source_blob": "13c0c42c21f81c6520ac3909f14d3e21610d64b9",
+  "claim_ids": [
+    "C2",
+    "C4"
+  ],
+  "falsifier": "Nonunique successor IDs, ambiguous treatment, nonfinite/nonpositive time or out-of-range CodeHealth, failure to reproduce published medians within rounding, incorrect weighting arithmetic."
+}
