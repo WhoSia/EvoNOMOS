@@ -1,0 +1,1197 @@
+{
+  "schema": "evonomos.audit08.evidence.v1",
+  "audit_source": "https://drive.google.com/file/d/1kMyQJNGnIQfpIYnIy7iUoeVrAuxj9URS/view",
+  "audit_ref": "127f1dbea368456eb50e5676943eeac2df2ee9b8",
+  "replay_ref": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+  "comparison_base": "ebded902bb641d7a5606b3c711fff6a1c301c3fb",
+  "coverage": {
+    "audit_added_files": 21,
+    "audit_executable_scripts": 20,
+    "audit_prediction_files": 1,
+    "post_audit_added_scripts": 2,
+    "replayed": 22,
+    "zero_exit": 21,
+    "prediction_failure": 1,
+    "exact_source_and_input_blobs": 37
+  },
+  "scope": "Post-outcome native replay, not original experimental output. Original preseal not retroactively created. These are execution receipts, not independent scientific replication, new laws, or causal claims. All original scripts and the frozen clone prediction are unchanged. No CI run claimed. The S3 and C5 gates remain HOLD/BLOCKED.",
+  "environment": {
+    "platform": "Linux x86_64",
+    "python": "3.13.5",
+    "python_sqlite": "3.46.1",
+    "pluggy": "1.6.0",
+    "node": "v22.16.0",
+    "node_components": {
+      "node": "22.16.0",
+      "acorn": "8.14.1",
+      "ada": "2.9.2",
+      "amaro": "0.4.1",
+      "ares": "1.34.5",
+      "brotli": "1.1.0",
+      "cjs_module_lexer": "2.1.0",
+      "cldr": "47.0",
+      "icu": "77.1",
+      "llhttp": "9.2.1",
+      "modules": "127",
+      "napi": "10",
+      "nbytes": "0.1.1",
+      "ncrypto": "0.0.1",
+      "nghttp2": "1.64.0",
+      "openssl": "3.0.16",
+      "simdjson": "3.12.2",
+      "simdutf": "6.4.2",
+      "sqlite": "3.49.1",
+      "tz": "2025b",
+      "undici": "6.21.2",
+      "unicode": "16.0",
+      "uv": "1.49.2",
+      "uvwasi": "0.0.21",
+      "v8": "12.4.254.21-node.26",
+      "zlib": "1.3.0.1-motley-780819f",
+      "zstd": "1.5.7"
+    },
+    "go": "go version go1.23.2 linux/amd64",
+    "javac": "javac 21.0.12.1",
+    "java": "openjdk version \"21.0.12.1\" 2026-08-18\nOpenJDK Runtime Environment (build 21.0.12.1+1-1-deb13u1-Debian)\nOpenJDK 64-Bit Server VM (build 21.0.12.1+1-1-deb13u1-Debian, mixed mode, sharing)",
+    "env_overrides": {
+      "LC_ALL": "C.UTF-8",
+      "TZ": "UTC",
+      "GOTOOLCHAIN": "local",
+      "GOPROXY": "off",
+      "GOSUMDB": "off",
+      "PYTHONHASHSEED": "0",
+      "removed": [
+        "JAVA_TOOL_OPTIONS",
+        "JDK_JAVA_OPTIONS",
+        "_JAVA_OPTIONS"
+      ]
+    }
+  },
+  "results": [
+    {
+      "schema": "evonomos.audit08.replay.v1",
+      "kind": "POST_OUTCOME_REPLAY_NOT_ORIGINAL_RUN",
+      "source_ref": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+      "source_path": "tools/empirical_evolvability/architecture_strategy.mjs",
+      "git_blob": "f270f95a2273de5ee1274b0624b32f41b63208f4",
+      "sha256": "544285bce78bfd3db9e74ea721197ba6c7dff0c5ab93d7be703e44d029dbd1be",
+      "origin": {
+        "repo": "WhoSia/EvoNOMOS",
+        "ref": "524aacc71c266c4c28c3b356af55d846a7e86c82"
+      },
+      "input_manifest": {},
+      "command": [
+        "node",
+        "tools/empirical_evolvability/architecture_strategy.mjs"
+      ],
+      "cwd": "source root with verified inputs",
+      "environment_ref": "environment.json",
+      "started_utc": "2026-12-07T09:01:14.183771+00:00",
+      "ended_utc": "2026-12-07T09:01:14.548684+00:00",
+      "elapsed_seconds": 0.365,
+      "exit_code": 0,
+      "status": "completed",
+      "stdout_bytes": 3022,
+      "stdout_sha256": "8990dbad6f2d96d096efa2841ec5abbfe06a08f90a8b271f8871832b2968fa72",
+      "stdout": "{\n  \"tests\": {\n    \"exact\": 1093,\n    \"causal\": 21324,\n    \"regret\": 3279,\n    \"three\": 364\n  },\n  \"grouped\": {\n    \"keep\": {\n      \"cost\": 30,\n      \"switches\": 0,\n      \"path\": [\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0\n      ]\n    },\n    \"greedy\": {\n      \"cost\": 30,\n      \"switches\": 0,\n      \"path\": [\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0\n      ]\n    },\n    \"wfa\": {\n      \"cost\": 48,\n      \"switches\": 2,\n      \"path\": [\n        0,\n        0,\n        0,\n        0,\n        1,\n        1,\n        1,\n        1,\n        1,\n        1,\n        0,\n        0\n      ]\n    },\n    \"fixed\": {\n      \"cost\": 30,\n      \"switches\": 0,\n      \"path\": [\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0\n      ]\n    },\n    \"opt\": {\n      \"cost\": 24,\n      \"switches\": 2,\n      \"path\": [\n        1,\n        1,\n        1,\n        1,\n        1,\n        1,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0\n      ]\n    }\n  },\n  \"alternating\": {\n    \"keep\": {\n      \"cost\": 30,\n      \"switches\": 0,\n      \"path\": [\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0\n      ]\n    },\n    \"greedy\": {\n      \"cost\": 30,\n      \"switches\": 0,\n      \"path\": [\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0\n      ]\n    },\n    \"wfa\": {\n      \"cost\": 30,\n      \"switches\": 0,\n      \"path\": [\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0\n      ]\n    },\n    \"fixed\": {\n      \"cost\": 30,\n      \"switches\": 0,\n      \"path\": [\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0\n      ]\n    },\n    \"opt\": {\n      \"cost\": 30,\n      \"switches\": 0,\n      \"path\": [\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0,\n        0\n      ]\n    }\n  },\n  \"three_state_example\": {\n    \"tasks\": [\n      [\n        4,\n        1,\n        2\n      ],\n      [\n        4,\n        1,\n        2\n      ],\n      [\n        5,\n        5,\n        1\n      ],\n      [\n        5,\n        5,\n        1\n      ],\n      [\n        1,\n        4,\n        2\n      ],\n      [\n        1,\n        4,\n        2\n      ]\n    ],\n    \"offline\": {\n      \"cost\": 13,\n      \"service\": 10,\n      \"movement\": 3,\n      \"switches\": 1,\n      \"path\": [\n        2,\n        2,\n        2,\n        2,\n        2,\n        2\n      ]\n    },\n    \"wfa\": {\n      \"cost\": 17,\n      \"service\": 14,\n      \"movement\": 3,\n      \"switches\": 1,\n      \"path\": [\n        0,\n        0,\n        2,\n        2,\n        2,\n        2\n      ]\n    }\n  }\n}\n",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "",
+      "stdout_format": "json",
+      "claim_ids": [
+        "C2",
+        "C4"
+      ],
+      "falsifier": "Offline DP differs from exhaustive optimum, an online policy beats the offline bound, or a prefix decision changes with unseen future.",
+      "claim_mapping_status": "retrospective triage after original outcome; not a preseal",
+      "original_preseal": {
+        "status": "no independently verified before-original-outcome seal in audited GitHub delta; no retroactive preseal"
+      },
+      "original_raw_status": "not located in current runtime; replay only"
+    },
+    {
+      "schema": "evonomos.audit08.replay.v1",
+      "kind": "POST_OUTCOME_REPLAY_NOT_ORIGINAL_RUN",
+      "source_ref": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+      "source_path": "tools/empirical_evolvability/argouml_revision_audit.mjs",
+      "git_blob": "bdfed859d66673bf155f1eb7e116b7aac199bd12",
+      "sha256": "50a0f0f9acb8af68b1e2bb01ef12462aa2e60425015f0a081952a20f36c03cb0",
+      "origin": {
+        "repo": "WhoSia/EvoNOMOS",
+        "ref": "524aacc71c266c4c28c3b356af55d846a7e86c82"
+      },
+      "input_manifest": {
+        "inputs/argouml/svnTortoiseExport.txt": {
+          "git_blob": "cbfaee3bd72f8fab45d4157f03c8e9ce49de8961",
+          "sha256": "e074caaf5424881aebbc009d4787e962fdc6231d6a96e7c30bb2cb14154a4842",
+          "origin": {
+            "repo": "jabiercoding/argouml-spl-adoption-dataset",
+            "path": "ArgoUML2SPL_VCS/svnTortoiseExport.txt",
+            "local": "inputs/argouml/svnTortoiseExport.txt"
+          }
+        }
+      },
+      "command": [
+        "node",
+        "tools/empirical_evolvability/argouml_revision_audit.mjs",
+        "inputs/argouml/svnTortoiseExport.txt"
+      ],
+      "cwd": "source root with verified inputs",
+      "environment_ref": "environment.json",
+      "started_utc": "2026-12-07T09:01:14.184010+00:00",
+      "ended_utc": "2026-12-07T09:01:14.263536+00:00",
+      "elapsed_seconds": 0.08,
+      "exit_code": 0,
+      "status": "completed",
+      "stdout_bytes": 3910,
+      "stdout_sha256": "cf03f9a711f9f1c883a55f62694c8ad45ac0fd4d5530089d8e67e56feb0efa9d",
+      "stdout": "{\n  \"headings\": 169,\n  \"unique\": 156,\n  \"duplicate\": 13,\n  \"duplicateJava\": 294,\n  \"all\": {\n    \"revisions\": 156,\n    \"javaTouches\": 3745,\n    \"crossModule\": 14,\n    \"active\": 69\n  },\n  \"postImportDiagnostic\": {\n    \"revisions\": 112,\n    \"javaTouches\": 1418,\n    \"crossModule\": 14,\n    \"active\": 47\n  },\n  \"cross\": [\n    {\n      \"rev\": 53,\n      \"java\": 45,\n      \"modules\": [\n        \"argouml-app\",\n        \"argouml-core-diagrams-sequence2\",\n        \"argouml-core-model-euml\"\n      ]\n    },\n    {\n      \"rev\": 77,\n      \"java\": 12,\n      \"modules\": [\n        \"argouml-app\",\n        \"argouml-core-model-euml\",\n        \"argouml-core-model-mdr\"\n      ]\n    },\n    {\n      \"rev\": 83,\n      \"java\": 66,\n      \"modules\": [\n        \"argouml-app\",\n        \"argouml-core-diagrams-sequence2\",\n        \"argouml-core-model\"\n      ]\n    },\n    {\n      \"rev\": 84,\n      \"java\": 47,\n      \"modules\": [\n        \"argouml-app\",\n        \"argouml-core-model\"\n      ]\n    },\n    {\n      \"rev\": 88,\n      \"java\": 65,\n      \"modules\": [\n        \"argouml-app\",\n        \"argouml-core-diagrams-sequence2\",\n        \"argouml-core-model\"\n      ]\n    },\n    {\n      \"rev\": 89,\n      \"java\": 50,\n      \"modules\": [\n        \"argouml-app\",\n        \"argouml-core-model\",\n        \"argouml-core-model-mdr\"\n      ]\n    },\n    {\n      \"rev\": 109,\n      \"java\": 89,\n      \"modules\": [\n        \"argouml-app\",\n        \"argouml-core-diagrams-sequence2\",\n        \"argouml-core-model\",\n        \"argouml-core-model-euml\",\n        \"argouml-core-model-mdr\"\n      ]\n    },\n    {\n      \"rev\": 115,\n      \"java\": 89,\n      \"modules\": [\n        \"argouml-app\",\n        \"argouml-core-diagrams-sequence2\",\n        \"argouml-core-model\",\n        \"argouml-core-model-euml\",\n        \"argouml-core-model-mdr\"\n      ]\n    },\n    {\n      \"rev\": 119,\n      \"java\": 84,\n      \"modules\": [\n        \"argouml-app\",\n        \"argouml-core-model\",\n        \"argouml-core-model-euml\",\n        \"argouml-core-model-mdr\"\n      ]\n    },\n    {\n      \"rev\": 120,\n      \"java\": 65,\n      \"modules\": [\n        \"argouml-app\",\n        \"argouml-core-diagrams-sequence2\",\n        \"argouml-core-model-euml\",\n        \"argouml-core-model-mdr\"\n      ]\n    },\n    {\n      \"rev\": 121,\n      \"java\": 84,\n      \"modules\": [\n        \"argouml-app\",\n        \"argouml-core-diagrams-sequence2\"\n      ]\n    },\n    {\n      \"rev\": 122,\n      \"java\": 46,\n      \"modules\": [\n        \"argouml-core-model\",\n        \"argouml-core-model-euml\",\n        \"argouml-core-model-mdr\"\n      ]\n    },\n    {\n      \"rev\": 127,\n      \"java\": 301,\n      \"modules\": [\n        \"argouml-app\",\n        \"argouml-core-diagrams-sequence2\",\n        \"argouml-core-model-euml\",\n        \"argouml-core-model-mdr\"\n      ]\n    },\n    {\n      \"rev\": 132,\n      \"java\": 195,\n      \"modules\": [\n        \"argouml-app\",\n        \"argouml-core-diagrams-sequence2\",\n        \"argouml-core-model-euml\",\n        \"argouml-core-model-mdr\"\n      ]\n    }\n  ],\n  \"mergers\": [\n    {\n      \"rev\": 88,\n      \"java\": 65,\n      \"modules\": [\n        \"argouml-app\",\n        \"argouml-core-diagrams-sequence2\",\n        \"argouml-core-model\"\n      ]\n    },\n    {\n      \"rev\": 89,\n      \"java\": 50,\n      \"modules\": [\n        \"argouml-app\",\n        \"argouml-core-model\",\n        \"argouml-core-model-mdr\"\n      ]\n    }\n  ],\n  \"adjacentCrossModulePairs\": 5,\n  \"permutationExpected\": 1.625,\n  \"active\": 47,\n  \"duplicateRevisions\": [\n    80,\n    82,\n    83,\n    81,\n    84,\n    85,\n    86,\n    87,\n    107,\n    109,\n    110,\n    128,\n    130\n  ],\n  \"top\": [\n    {\n      \"rev\": 127,\n      \"java\": 301,\n      \"modules\": 4\n    },\n    {\n      \"rev\": 132,\n      \"java\": 195,\n      \"modules\": 4\n    },\n    {\n      \"rev\": 109,\n      \"java\": 89,\n      \"modules\": 5\n    },\n    {\n      \"rev\": 115,\n      \"java\": 89,\n      \"modules\": 5\n    },\n    {\n      \"rev\": 119,\n      \"java\": 84,\n      \"modules\": 4\n    },\n    {\n      \"rev\": 121,\n      \"java\": 84,\n      \"modules\": 2\n    }\n  ]\n}\n",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "",
+      "stdout_format": "json",
+      "claim_ids": [
+        "C2",
+        "C4"
+      ],
+      "falsifier": "Pinned export has conflicting duplicate revisions, missing revisions, or independent path recount disagrees; commit clustering is not a demand persistence test.",
+      "claim_mapping_status": "retrospective triage after original outcome; not a preseal",
+      "original_preseal": {
+        "status": "no independently verified before-original-outcome seal in audited GitHub delta; no retroactive preseal"
+      },
+      "original_raw_status": "not located in current runtime; replay only",
+      "input_transport_note": "Original source blob verified after encoding connector Unicode as Latin-1/Windows-1252 (same bytes for present characters); original CLI reads UTF-8, so non-ASCII text may decode with replacement characters. Counts and duplicate check reproduced. No claim of text fidelity beyond byte custody."
+    },
+    {
+      "schema": "evonomos.audit08.replay.v1",
+      "kind": "POST_OUTCOME_REPLAY_NOT_ORIGINAL_RUN",
+      "source_ref": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+      "source_path": "tools/empirical_evolvability/block_capacity.py",
+      "git_blob": "af4241fc6f262bd0c6c9833498f23015d59617ee",
+      "sha256": "f388629461d6698f8d7f790ab3ce1ec493ebb439aca784eea0d24e7cb1ed3501",
+      "origin": {
+        "repo": "WhoSia/EvoNOMOS",
+        "ref": "524aacc71c266c4c28c3b356af55d846a7e86c82"
+      },
+      "input_manifest": {},
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "tools/empirical_evolvability/block_capacity.py"
+      ],
+      "cwd": "source root with verified inputs",
+      "environment_ref": "environment.json",
+      "started_utc": "2026-12-07T09:01:14.185175+00:00",
+      "ended_utc": "2026-12-07T09:01:15.762858+00:00",
+      "elapsed_seconds": 1.578,
+      "exit_code": 0,
+      "status": "completed",
+      "stdout_bytes": 331,
+      "stdout_sha256": "f9f58989d2755b835f95c8769c4fb58cd75f016c002d10a9d2ada894d72dad9e",
+      "stdout": "[\n  {\n    \"block\": 2,\n    \"vertices\": 25,\n    \"colors\": 5,\n    \"independent_witness\": 5,\n    \"within_color_pairs\": 50,\n    \"independent_coordinate_colors\": 9\n  },\n  {\n    \"block\": 4,\n    \"vertices\": 625,\n    \"colors\": 25,\n    \"independent_witness\": 25,\n    \"within_color_pairs\": 7500,\n    \"independent_coordinate_colors\": 81\n  }\n]\n",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "",
+      "stdout_format": "json",
+      "claim_ids": [
+        "C3",
+        "C4"
+      ],
+      "falsifier": "Declared product-graph coloring has adjacent same-color vertices or the claimed independent witness/capacity bound fails.",
+      "claim_mapping_status": "retrospective triage after original outcome; not a preseal",
+      "original_preseal": {
+        "status": "no independently verified before-original-outcome seal in audited GitHub delta; no retroactive preseal"
+      },
+      "original_raw_status": "not located in current runtime; replay only"
+    },
+    {
+      "schema": "evonomos.audit08.replay.v1",
+      "kind": "POST_OUTCOME_REPLAY_NOT_ORIGINAL_RUN",
+      "source_ref": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+      "source_path": "tools/empirical_evolvability/bogner2019_prefix_frontier.mjs",
+      "git_blob": "0bf4ca43bd781d1893860822b5cbb6ea40462099",
+      "sha256": "30fd3d62b2ec1fa3dab95b77c5f8861ba70b805f255c4ac53d2a5d4407801b07",
+      "origin": {
+        "repo": "WhoSia/EvoNOMOS",
+        "ref": "524aacc71c266c4c28c3b356af55d846a7e86c82"
+      },
+      "input_manifest": {
+        "inputs/bogner/data.csv": {
+          "git_blob": "c8e6b939aef7da60c2e2100ed273e2f2f5efc431",
+          "sha256": "d4387469c54351bdb02a0dea3f918fe0e6ff6b1dd15e4018ba6a2c930f633301",
+          "origin": {
+            "repo": "xJREB/research-modifiability-pattern-experiment",
+            "ref": "3be783824076af4fa42636bf551de5ef3e878c35",
+            "path": "_results/data.csv",
+            "local": "inputs/bogner/data.csv"
+          }
+        }
+      },
+      "command": [
+        "node",
+        "tools/empirical_evolvability/bogner2019_prefix_frontier.mjs",
+        "inputs/bogner/data.csv"
+      ],
+      "cwd": "source root with verified inputs",
+      "environment_ref": "environment.json",
+      "started_utc": "2026-12-07T09:01:14.185081+00:00",
+      "ended_utc": "2026-12-07T09:01:14.248203+00:00",
+      "elapsed_seconds": 0.063,
+      "exit_code": 0,
+      "status": "completed",
+      "stdout_bytes": 2125,
+      "stdout_sha256": "63985e454e6786b6358682679756e20298da7c7f616a0da26b0babfaaf08c89a",
+      "stdout": "{\n  \"sourceBlob\": \"c8e6b939aef7da60c2e2100ed273e2f2f5efc431\",\n  \"n\": [\n    36,\n    33\n  ],\n  \"horizon\": 5400,\n  \"supportSize\": 93,\n  \"endCounts\": [\n    [\n      26,\n      15,\n      7\n    ],\n    [\n      22,\n      11,\n      10\n    ]\n  ],\n  \"denom\": 1188,\n  \"deltaNumerators\": [\n    -66,\n    -99,\n    129\n  ],\n  \"comparisons\": [\n    {\n      \"negative\": 89,\n      \"zero\": 1,\n      \"positive\": 3,\n      \"min\": -186,\n      \"max\": 36\n    },\n    {\n      \"negative\": 33,\n      \"zero\": 10,\n      \"positive\": 50,\n      \"min\": -99,\n      \"max\": 78\n    },\n    {\n      \"negative\": 0,\n      \"zero\": 24,\n      \"positive\": 69,\n      \"min\": 0,\n      \"max\": 195\n    }\n  ],\n  \"cappedMinutes\": [\n    [\n      47.04861111111111,\n      78.05324074074073,\n      87.18194444444445\n    ],\n    [\n      53.439393939393945,\n      77.76464646464646,\n      82.01666666666667\n    ]\n  ],\n  \"budgets\": [\n    {\n      \"minutes\": 0,\n      \"counts\": [\n        [\n          0,\n          0,\n          0\n        ],\n        [\n          0,\n          0,\n          0\n        ]\n      ]\n    },\n    {\n      \"minutes\": 15,\n      \"counts\": [\n        [\n          5,\n          0,\n          0\n        ],\n        [\n          1,\n          0,\n          0\n        ]\n      ]\n    },\n    {\n      \"minutes\": 30,\n      \"counts\": [\n        [\n          17,\n          0,\n          0\n        ],\n        [\n          13,\n          1,\n          1\n        ]\n      ]\n    },\n    {\n      \"minutes\": 45,\n      \"counts\": [\n        [\n          22,\n          2,\n          0\n        ],\n        [\n          17,\n          3,\n          1\n        ]\n      ]\n    },\n    {\n      \"minutes\": 60,\n      \"counts\": [\n        [\n          23,\n          9,\n          1\n        ],\n        [\n          18,\n          6,\n          4\n        ]\n      ]\n    },\n    {\n      \"minutes\": 75,\n      \"counts\": [\n        [\n          25,\n          11,\n          3\n        ],\n        [\n          20,\n          9,\n          7\n        ]\n      ]\n    },\n    {\n      \"minutes\": 90,\n      \"counts\": [\n        [\n          26,\n          15,\n          7\n        ],\n        [\n          22,\n          11,\n          10\n        ]\n      ]\n    }\n  ]\n}\n",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "",
+      "stdout_format": "json",
+      "claim_ids": [
+        "C2"
+      ],
+      "falsifier": "Pinned data independently recomputed prefix counts/frontier differ; no claim of causal/poplulation dominance.",
+      "claim_mapping_status": "retrospective triage after original outcome; not a preseal",
+      "original_preseal": {
+        "status": "no independently verified before-original-outcome seal in audited GitHub delta; no retroactive preseal"
+      },
+      "original_raw_status": "not located in current runtime; replay only"
+    },
+    {
+      "schema": "evonomos.audit08.replay.v1",
+      "kind": "POST_OUTCOME_REPLAY_NOT_ORIGINAL_RUN",
+      "source_ref": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+      "source_path": "tools/empirical_evolvability/clone_resource.go",
+      "git_blob": "cf602cc528451f977af7bc5efcc39a323290bc8d",
+      "sha256": "65372641af349c9914e4644821441e97a6084b881f5e8b78b6b787f580889d19",
+      "origin": {
+        "repo": "WhoSia/EvoNOMOS",
+        "ref": "524aacc71c266c4c28c3b356af55d846a7e86c82"
+      },
+      "input_manifest": {
+        "tools/empirical_evolvability/clone_resource_prediction.json": {
+          "git_blob": "a61fbdfcde30dac6bbd4a4c89360df1da4b5b7e1",
+          "sha256": "fe44a0e4de65f34c5a2e359a768cca147bfa4b99d2303c5253263f6814ed1bd9",
+          "origin": {
+            "repo": "WhoSia/EvoNOMOS",
+            "ref": "524aacc71c266c4c28c3b356af55d846a7e86c82"
+          }
+        }
+      },
+      "command": [
+        "go",
+        "run",
+        "tools/empirical_evolvability/clone_resource.go"
+      ],
+      "cwd": "source root with verified inputs",
+      "environment_ref": "environment.json",
+      "started_utc": "2026-12-07T09:01:09.803204+00:00",
+      "ended_utc": "2026-12-07T09:01:14.182664+00:00",
+      "elapsed_seconds": 4.38,
+      "exit_code": 1,
+      "status": "nonzero",
+      "stdout_bytes": 492,
+      "stdout_sha256": "ecd631badcb9d758ed63eeb77d5385efc38fd79f316763383d88c284200909dc",
+      "stdout": "go1.23.2\nhistorical nil=true nonnilEmpty=true contents=true independent=true heapDeltaBytes= 16787600 16777520 16777408 16777504 16777408\nnilAppend nil=true nonnilEmpty=false contents=true independent=true heapDeltaBytes= 208 288 192 288 288\nguarded nil=true nonnilEmpty=true contents=true independent=true heapDeltaBytes= 192 576 288 288 288\nnative nil=true nonnilEmpty=true contents=true independent=true heapDeltaBytes= 16777504 16777504 16777408 16777504 16777408\nprediction mismatches=5\n",
+      "stderr_bytes": 176,
+      "stderr_sha256": "f06d394fd5dbdc63ccfce794e428ac360807e25dda7aef82292ac61dd127c79d",
+      "stderr": "panic: frozen prediction mismatch\n\ngoroutine 1 [running]:\nmain.main()\n\t/mnt/data/evonomos_audit08/source/tools/empirical_evolvability/clone_resource.go:69 +0x48b\nexit status 2\n",
+      "stdout_format": "text",
+      "claim_ids": [
+        "C3"
+      ],
+      "falsifier": "Any of the frozen nilness/content/independence or five heap threshold classifications per arm disagrees; native retention prediction fails on Go 1.23.2.",
+      "claim_mapping_status": "retrospective triage after original outcome; not a preseal",
+      "original_preseal": {
+        "commit": "b294653e9d123ef516f478213fc2cb1f91d6a2ff",
+        "path": "tools/empirical_evolvability/clone_resource_prediction.json",
+        "blob": "a61fbdfcde30dac6bbd4a4c89360df1da4b5b7e1",
+        "status": "existing historical prospective controlled-execution seal; historical source outcome was not blind"
+      },
+      "original_raw_status": "not located in current runtime; replay only",
+      "original_run_notebook_transcription": {
+        "kind": "NOTION_RECORDED_MEASUREMENTS_NOT_RAW_STREAM",
+        "source": "https://app.notion.com/p/421ef561cf92819ca3abe4f345459b53",
+        "go": "go1.23.2 linux/amd64",
+        "threshold_bytes": 8388608,
+        "deltas": {
+          "historical": [
+            16777408,
+            16777408,
+            16777520,
+            16777408,
+            16777600
+          ],
+          "nilAppend": [
+            192,
+            288,
+            192,
+            288,
+            192
+          ],
+          "guarded": [
+            192,
+            192,
+            192,
+            192,
+            192
+          ],
+          "native": [
+            16777504,
+            16777408,
+            16777504,
+            16777408,
+            16777408
+          ]
+        },
+        "prediction_mismatches": 5,
+        "original_stdout_sha256": null,
+        "original_stderr_sha256": null,
+        "limits": "Original raw stdout/stderr not recovered; no hash fabricated."
+      },
+      "independent_audit_report": {
+        "source": "https://drive.google.com/file/d/1kMyQJNGnIQfpIYnIy7iUoeVrAuxj9URS/view",
+        "go": "go1.24.7",
+        "prediction_mismatches": 0,
+        "raw_streams": null,
+        "status": "Claude reported, not locally rerun with 1.24.7"
+      },
+      "upstream_version_source": {
+        "go1.23.2": {
+          "blob": "b3cd4e2c054001149e49b7c4969ab558e55cfc44",
+          "implementation": "return append(s[:0:0], s...)"
+        },
+        "go1.24.7": {
+          "blob": "32029cd8ed297cb86c6d6508a786c1c658b18944",
+          "implementation": "if s == nil { return nil }; return append(S{}, s...)"
+        },
+        "patch": "https://github.com/golang/go/commit/2bffb8b3fb2d9137ccfa87fc35137371b86a2e96",
+        "source": "src/slices/slices.go pinned version blobs reread through GitHub connector"
+      },
+      "interpretation": "Prediction failure retained. Version-selection error explains version-conditioned difference; measured heap deltas are runtime observations, not a universal guarantee."
+    },
+    {
+      "schema": "evonomos.audit08.replay.v1",
+      "kind": "POST_OUTCOME_REPLAY_NOT_ORIGINAL_RUN",
+      "source_ref": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+      "source_path": "tools/empirical_evolvability/composition_oracle.mjs",
+      "git_blob": "db3c2108116dba6b321b7b522a6b4f8d161f72fc",
+      "sha256": "715997f1f46b1c9a63d226af5e2061a428e535a8ab34957433ca7c750a57d780",
+      "origin": {
+        "repo": "WhoSia/EvoNOMOS",
+        "ref": "524aacc71c266c4c28c3b356af55d846a7e86c82"
+      },
+      "input_manifest": {},
+      "command": [
+        "node",
+        "tools/empirical_evolvability/composition_oracle.mjs"
+      ],
+      "cwd": "source root with verified inputs",
+      "environment_ref": "environment.json",
+      "started_utc": "2026-12-07T09:01:14.248789+00:00",
+      "ended_utc": "2026-12-07T09:01:14.315718+00:00",
+      "elapsed_seconds": 0.079,
+      "exit_code": 0,
+      "status": "completed",
+      "stdout_bytes": 617,
+      "stdout_sha256": "81b827e62bac1a519632254c5ef67f3314aa1a641b54312c390039ee0fa1b56e",
+      "stdout": "{\n  \"scope\": \"finite models only\",\n  \"staticStockCases\": 21,\n  \"oldFalsePositives\": [\n    11,\n    12,\n    13,\n    14,\n    15,\n    16,\n    17,\n    18,\n    19,\n    20\n  ],\n  \"singleProbeCanIsolate\": false,\n  \"temporalPairs\": 441,\n  \"temporalFalseWitnesses\": 100,\n  \"example\": [\n    11,\n    9\n  ],\n  \"unknownReserveIndistinguishable\": [\n    {\n      \"stock\": 10,\n      \"reserve\": 2\n    },\n    {\n      \"stock\": 11,\n      \"reserve\": 3\n    }\n  ],\n  \"relations\": 16,\n  \"rectangularIncludingEmpty\": 10,\n  \"parity\": {\n    \"pairwise\": [\n      4,\n      4,\n      4\n    ],\n    \"global\": 4\n  },\n  \"localBound\": 0,\n  \"jointMin\": 3\n}\n",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "",
+      "stdout_format": "json",
+      "claim_ids": [
+        "C1",
+        "C3",
+        "C4"
+      ],
+      "falsifier": "Finite stock, temporal, rectangularity or parity enumeration disagrees with declared oracle; no general composition theorem claim.",
+      "claim_mapping_status": "retrospective triage after original outcome; not a preseal",
+      "original_preseal": {
+        "status": "no independently verified before-original-outcome seal in audited GitHub delta; no retroactive preseal"
+      },
+      "original_raw_status": "not located in current runtime; replay only"
+    },
+    {
+      "schema": "evonomos.audit08.replay.v1",
+      "kind": "POST_OUTCOME_REPLAY_NOT_ORIGINAL_RUN",
+      "source_ref": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+      "source_path": "tools/empirical_evolvability/dispatch_builtin_overlap.py",
+      "git_blob": "a9f27dee216accfe1e56261ac35b911d3c599eb9",
+      "sha256": "70e7bdadff8490e884392973096784d82dc80ae8fba6138ed5bf2c187b839a14",
+      "origin": {
+        "repo": "WhoSia/EvoNOMOS",
+        "ref": "524aacc71c266c4c28c3b356af55d846a7e86c82"
+      },
+      "input_manifest": {},
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "tools/empirical_evolvability/dispatch_builtin_overlap.py"
+      ],
+      "cwd": "source root with verified inputs",
+      "environment_ref": "environment.json",
+      "started_utc": "2026-12-07T09:01:14.266816+00:00",
+      "ended_utc": "2026-12-07T09:01:15.626111+00:00",
+      "elapsed_seconds": 1.36,
+      "exit_code": 0,
+      "status": "completed",
+      "stdout_bytes": 1068,
+      "stdout_sha256": "da261d139a5f8d9d4de2368c81a25107ab47ec7130912021265426370823f6dc",
+      "stdout": "{\n  \"python\": \"3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]\",\n  \"input_types\": [\n    \"list\",\n    \"dict\",\n    \"tuple\",\n    \"set\",\n    \"range\",\n    \"str\",\n    \"int\",\n    \"tuple_iterator\"\n  ],\n  \"trials\": [\n    {\n      \"order\": [\n        \"Sized\",\n        \"Iterable\"\n      ],\n      \"before\": [\n        \"ambiguous\",\n        \"ambiguous\",\n        \"ambiguous\",\n        \"ambiguous\",\n        \"ambiguous\",\n        \"ambiguous\",\n        \"base\",\n        \"shared\"\n      ],\n      \"after\": [\n        \"shared\",\n        \"shared\",\n        \"shared\",\n        \"shared\",\n        \"shared\",\n        \"shared\",\n        \"base\",\n        \"shared\"\n      ]\n    },\n    {\n      \"order\": [\n        \"Iterable\",\n        \"Sized\"\n      ],\n      \"before\": [\n        \"ambiguous\",\n        \"ambiguous\",\n        \"ambiguous\",\n        \"ambiguous\",\n        \"ambiguous\",\n        \"ambiguous\",\n        \"base\",\n        \"shared\"\n      ],\n      \"after\": [\n        \"shared\",\n        \"shared\",\n        \"shared\",\n        \"shared\",\n        \"shared\",\n        \"shared\",\n        \"base\",\n        \"shared\"\n      ]\n    }\n  ]\n}\n",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "",
+      "stdout_format": "json",
+      "claim_ids": [
+        "C1",
+        "C3"
+      ],
+      "falsifier": "Under the specified Python dispatch registry and builtin types the expected ambiguity/shared-handler classifications differ.",
+      "claim_mapping_status": "retrospective triage after original outcome; not a preseal",
+      "original_preseal": {
+        "status": "no independently verified before-original-outcome seal in audited GitHub delta; no retroactive preseal"
+      },
+      "original_raw_status": "not located in current runtime; replay only"
+    },
+    {
+      "schema": "evonomos.audit08.replay.v1",
+      "kind": "POST_OUTCOME_REPLAY_NOT_ORIGINAL_RUN",
+      "source_ref": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+      "source_path": "tools/empirical_evolvability/dispatch_composition.py",
+      "git_blob": "5038d834f39427f42f22fea393bf2d54d0c6f106",
+      "sha256": "cb487cec766e31bc84e103cfde818120dbce997898681269e205841a78b790eb",
+      "origin": {
+        "repo": "WhoSia/EvoNOMOS",
+        "ref": "524aacc71c266c4c28c3b356af55d846a7e86c82"
+      },
+      "input_manifest": {},
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "tools/empirical_evolvability/dispatch_composition.py"
+      ],
+      "cwd": "source root with verified inputs",
+      "environment_ref": "environment.json",
+      "started_utc": "2026-12-07T09:01:14.329117+00:00",
+      "ended_utc": "2026-12-07T09:01:15.767619+00:00",
+      "elapsed_seconds": 1.439,
+      "exit_code": 0,
+      "status": "completed",
+      "stdout_bytes": 1572,
+      "stdout_sha256": "00b24813a1fa35dfcfe46f93df99021f07a774af1816bd697ac2c487a1f1dbed",
+      "stdout": "{\n  \"python\": \"3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]\",\n  \"trials\": [\n    {\n      \"overlap\": false,\n      \"order\": [],\n      \"outputs\": [\n        \"base\",\n        \"base\",\n        \"base\"\n      ]\n    },\n    {\n      \"overlap\": false,\n      \"order\": [\n        \"A\"\n      ],\n      \"outputs\": [\n        \"A\",\n        \"base\",\n        \"A\"\n      ]\n    },\n    {\n      \"overlap\": false,\n      \"order\": [\n        \"B\"\n      ],\n      \"outputs\": [\n        \"base\",\n        \"B\",\n        \"base\"\n      ]\n    },\n    {\n      \"overlap\": false,\n      \"order\": [\n        \"A\",\n        \"B\"\n      ],\n      \"outputs\": [\n        \"A\",\n        \"B\",\n        \"A\"\n      ]\n    },\n    {\n      \"overlap\": false,\n      \"order\": [\n        \"B\",\n        \"A\"\n      ],\n      \"outputs\": [\n        \"A\",\n        \"B\",\n        \"A\"\n      ]\n    },\n    {\n      \"overlap\": true,\n      \"order\": [],\n      \"outputs\": [\n        \"base\",\n        \"base\",\n        \"base\"\n      ]\n    },\n    {\n      \"overlap\": true,\n      \"order\": [\n        \"A\"\n      ],\n      \"outputs\": [\n        \"A\",\n        \"base\",\n        \"A\"\n      ]\n    },\n    {\n      \"overlap\": true,\n      \"order\": [\n        \"B\"\n      ],\n      \"outputs\": [\n        \"base\",\n        \"B\",\n        \"B\"\n      ]\n    },\n    {\n      \"overlap\": true,\n      \"order\": [\n        \"A\",\n        \"B\"\n      ],\n      \"outputs\": [\n        \"A\",\n        \"B\",\n        \"ambiguous\"\n      ]\n    },\n    {\n      \"overlap\": true,\n      \"order\": [\n        \"B\",\n        \"A\"\n      ],\n      \"outputs\": [\n        \"A\",\n        \"B\",\n        \"ambiguous\"\n      ]\n    }\n  ],\n  \"joint_repair_orders\": 2\n}\n",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "",
+      "stdout_format": "json",
+      "claim_ids": [
+        "C1",
+        "C3"
+      ],
+      "falsifier": "Scoped overlap/registration-order trial outputs or shared repair differ from fixture oracle.",
+      "claim_mapping_status": "retrospective triage after original outcome; not a preseal",
+      "original_preseal": {
+        "status": "no independently verified before-original-outcome seal in audited GitHub delta; no retroactive preseal"
+      },
+      "original_raw_status": "not located in current runtime; replay only"
+    },
+    {
+      "schema": "evonomos.audit08.replay.v1",
+      "kind": "POST_OUTCOME_REPLAY_NOT_ORIGINAL_RUN",
+      "source_ref": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+      "source_path": "tools/empirical_evolvability/dispatch_environment.py",
+      "git_blob": "70960b19f245d5f777061847fc8908ab2849967b",
+      "sha256": "5beda0fd7b40c160fefffdf99befcef0511dd8f61fda3f77e60351e5cbe2ff5f",
+      "origin": {
+        "repo": "WhoSia/EvoNOMOS",
+        "ref": "524aacc71c266c4c28c3b356af55d846a7e86c82"
+      },
+      "input_manifest": {},
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "tools/empirical_evolvability/dispatch_environment.py"
+      ],
+      "cwd": "source root with verified inputs",
+      "environment_ref": "environment.json",
+      "started_utc": "2026-12-07T09:01:14.549493+00:00",
+      "ended_utc": "2026-12-07T09:01:15.685769+00:00",
+      "elapsed_seconds": 1.137,
+      "exit_code": 0,
+      "status": "completed",
+      "stdout_bytes": 1054,
+      "stdout_sha256": "c84a0a94293fdaf3395b7c622919862319a4fad5ab12bc981c29db3499ba0348",
+      "stdout": "{\n  \"python\": \"3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]\",\n  \"registry_unchanged\": true,\n  \"nominal_mro_unchanged\": true,\n  \"observations\": [\n    {\n      \"stage\": \"warm base cache\",\n      \"output\": \"base\",\n      \"membership\": [\n        false,\n        false\n      ],\n      \"token\": 105\n    },\n    {\n      \"stage\": \"repeat\",\n      \"output\": \"base\",\n      \"membership\": [\n        false,\n        false\n      ],\n      \"token\": 105\n    },\n    {\n      \"stage\": \"external A membership\",\n      \"output\": \"A\",\n      \"membership\": [\n        true,\n        false\n      ],\n      \"token\": 106\n    },\n    {\n      \"stage\": \"warm A cache\",\n      \"output\": \"A\",\n      \"membership\": [\n        true,\n        false\n      ],\n      \"token\": 106\n    },\n    {\n      \"stage\": \"external B membership\",\n      \"output\": \"ambiguous\",\n      \"membership\": [\n        true,\n        true\n      ],\n      \"token\": 107\n    },\n    {\n      \"stage\": \"repeat ambiguity\",\n      \"output\": \"ambiguous\",\n      \"membership\": [\n        true,\n        true\n      ],\n      \"token\": 107\n    }\n  ]\n}\n",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "",
+      "stdout_format": "json",
+      "claim_ids": [
+        "C1",
+        "C3"
+      ],
+      "falsifier": "External membership change does not produce predicted dispatch effect under unchanged registry and MRO, or control changes.",
+      "claim_mapping_status": "retrospective triage after original outcome; not a preseal",
+      "original_preseal": {
+        "status": "no independently verified before-original-outcome seal in audited GitHub delta; no retroactive preseal"
+      },
+      "original_raw_status": "not located in current runtime; replay only"
+    },
+    {
+      "schema": "evonomos.audit08.replay.v1",
+      "kind": "POST_OUTCOME_REPLAY_NOT_ORIGINAL_RUN",
+      "source_ref": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+      "source_path": "tools/empirical_evolvability/expression_axes.mjs",
+      "git_blob": "a95bc1e75b996c0adaf7e13a361423299782c5f3",
+      "sha256": "7f6ee32ce863972bc7d63fc6d7c9acfea569957e1a47f756957f0b4eaf722caa",
+      "origin": {
+        "repo": "WhoSia/EvoNOMOS",
+        "ref": "524aacc71c266c4c28c3b356af55d846a7e86c82"
+      },
+      "input_manifest": {},
+      "command": [
+        "node",
+        "tools/empirical_evolvability/expression_axes.mjs"
+      ],
+      "cwd": "source root with verified inputs",
+      "environment_ref": "environment.json",
+      "started_utc": "2026-12-07T09:01:15.627432+00:00",
+      "ended_utc": "2026-12-07T09:01:36.816476+00:00",
+      "elapsed_seconds": 21.19,
+      "exit_code": 0,
+      "status": "completed",
+      "stdout_bytes": 2120,
+      "stdout_sha256": "44af9196c0bb57ea2aaaa4e72df299f823a00e8b2f4e9618a5ee48c80388704f",
+      "stdout": "{\n  \"java\": \"javac 21.0.12.1\",\n  \"frozenBaseline\": \"8ef30655a83f9ff7125ec06343f003cc6ea789e276b2f27ac00e1ab1319eb596\",\n  \"results\": [\n    {\n      \"arch\": \"O\",\n      \"test\": \"baseline\",\n      \"status\": \"success\",\n      \"actual\": \"5\"\n    },\n    {\n      \"arch\": \"O\",\n      \"test\": \"variant\",\n      \"status\": \"success\",\n      \"actual\": \"-5\"\n    },\n    {\n      \"arch\": \"O\",\n      \"test\": \"operation_exhaustive\",\n      \"status\": \"compile_rejected\",\n      \"actual\": null,\n      \"diagnostic\": \"the switch expression does not cover all possible input values\"\n    },\n    {\n      \"arch\": \"O\",\n      \"test\": \"operation_runtime_default\",\n      \"status\": \"success\",\n      \"actual\": \"(2+3)\"\n    },\n    {\n      \"arch\": \"O\",\n      \"test\": \"joint_runtime_default\",\n      \"status\": \"runtime_rejected\",\n      \"actual\": \"\"\n    },\n    {\n      \"arch\": \"F\",\n      \"test\": \"baseline\",\n      \"status\": \"success\",\n      \"actual\": \"5\"\n    },\n    {\n      \"arch\": \"F\",\n      \"test\": \"variant\",\n      \"status\": \"compile_rejected\",\n      \"actual\": null,\n      \"diagnostic\": \"class is not allowed to extend sealed class: E (as it is not listed in its 'permits' clause)\"\n    },\n    {\n      \"arch\": \"F\",\n      \"test\": \"operation_exhaustive\",\n      \"status\": \"success\",\n      \"actual\": \"(2+3)\"\n    },\n    {\n      \"arch\": \"G\",\n      \"test\": \"baseline\",\n      \"status\": \"success\",\n      \"actual\": \"5\"\n    },\n    {\n      \"arch\": \"G\",\n      \"test\": \"variant\",\n      \"status\": \"success\",\n      \"actual\": \"-5\"\n    },\n    {\n      \"arch\": \"G\",\n      \"test\": \"operation\",\n      \"status\": \"success\",\n      \"actual\": \"(2+3)\"\n    },\n    {\n      \"arch\": \"G\",\n      \"test\": \"joint_missing_cell\",\n      \"status\": \"compile_rejected\",\n      \"actual\": null,\n      \"diagnostic\": \"method negTerm in class Client cannot be applied to given types;\"\n    },\n    {\n      \"arch\": \"G\",\n      \"test\": \"joint_bridge\",\n      \"status\": \"success\",\n      \"actual\": \"-(2+3)\"\n    },\n    {\n      \"arch\": \"G\",\n      \"test\": \"independent_missing_cell\",\n      \"status\": \"compile_rejected\"\n    },\n    {\n      \"arch\": \"G\",\n      \"test\": \"independent_bridge\",\n      \"status\": \"success\"\n    }\n  ]\n}\n",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "",
+      "stdout_format": "json",
+      "claim_ids": [
+        "C1",
+        "C3"
+      ],
+      "falsifier": "A Java 21 compile/runtime prediction differs or the frozen baseline classes change.",
+      "claim_mapping_status": "retrospective triage after original outcome; not a preseal",
+      "original_preseal": {
+        "status": "no independently verified before-original-outcome seal in audited GitHub delta; no retroactive preseal"
+      },
+      "original_raw_status": "not located in current runtime; replay only"
+    },
+    {
+      "schema": "evonomos.audit08.replay.v1",
+      "kind": "POST_OUTCOME_REPLAY_NOT_ORIGINAL_RUN",
+      "source_ref": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+      "source_path": "tools/empirical_evolvability/object_algebra_boundary.py",
+      "git_blob": "7caf410090d2721ba2b7c43fb8ea11cecddb7786",
+      "sha256": "271f82ada482b8eb1362aa53a7b29d8e5b730729c600c7cc07aaffa89757556e",
+      "origin": {
+        "repo": "WhoSia/EvoNOMOS",
+        "ref": "524aacc71c266c4c28c3b356af55d846a7e86c82"
+      },
+      "input_manifest": {},
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "tools/empirical_evolvability/object_algebra_boundary.py"
+      ],
+      "cwd": "source root with verified inputs",
+      "environment_ref": "environment.json",
+      "started_utc": "2026-12-07T09:01:15.686459+00:00",
+      "ended_utc": "2026-12-07T09:01:23.479775+00:00",
+      "elapsed_seconds": 7.794,
+      "exit_code": 0,
+      "status": "completed",
+      "stdout_bytes": 533,
+      "stdout_sha256": "cf9bbba9507e79585f7336ae1b1e5d4496891205c99675b460cf16134999af3c",
+      "stdout": "{\n  \"javac\": \"javac 21.0.12.1\",\n  \"frozen_class_files\": 7,\n  \"missing_cross\": \"Bad.java:1:32: compiler.err.cant.apply.symbol: kindname.method, term, MulAlg<A>, Print, kindname.class, MulTerms, (compiler.misc.infer.no.conforming.assignment.exists: A, (compiler.misc.inconvertible.types: Print, MulAlg<A>))\\n1 error\",\n  \"missing_method\": \"BadBridge.java:1:1: compiler.err.does.not.override.abstract: BadBridge, mul(java.lang.String,java.lang.String), MulAlg\\n1 error\",\n  \"runtime\": \"cross-cell and information-loss witnesses passed\"\n}\n",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "",
+      "stdout_format": "json",
+      "claim_ids": [
+        "C1",
+        "C3"
+      ],
+      "falsifier": "Frozen class files change or missing cross-cell/bridge compile and runtime cases differ.",
+      "claim_mapping_status": "retrospective triage after original outcome; not a preseal",
+      "original_preseal": {
+        "status": "no independently verified before-original-outcome seal in audited GitHub delta; no retroactive preseal"
+      },
+      "original_raw_status": "not located in current runtime; replay only"
+    },
+    {
+      "schema": "evonomos.audit08.replay.v1",
+      "kind": "POST_OUTCOME_REPLAY_NOT_ORIGINAL_RUN",
+      "source_ref": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+      "source_path": "tools/empirical_evolvability/pluggy_failed_registration.py",
+      "git_blob": "d4679cb45dc0a2e6b518e1183fea2272f30930c6",
+      "sha256": "d9bbd711c7cd43b20d625107ceebf94c9156cbb181a7eb195bca0f6a0f1862fb",
+      "origin": {
+        "repo": "WhoSia/EvoNOMOS",
+        "ref": "524aacc71c266c4c28c3b356af55d846a7e86c82"
+      },
+      "input_manifest": {},
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "tools/empirical_evolvability/pluggy_failed_registration.py"
+      ],
+      "cwd": "source root with verified inputs",
+      "environment_ref": "environment.json",
+      "started_utc": "2026-12-07T09:01:15.763422+00:00",
+      "ended_utc": "2026-12-07T09:01:17.290121+00:00",
+      "elapsed_seconds": 1.527,
+      "exit_code": 0,
+      "status": "completed",
+      "stdout_bytes": 310,
+      "stdout_sha256": "e18d2811dfc70540bc155f73943a9151f569aee95453253d7539c44c6c5d96b3",
+      "stdout": "{\n  \"before\": {\n    \"registered\": false,\n    \"names\": [],\n    \"a\": [],\n    \"z\": []\n  },\n  \"after_rejection\": {\n    \"registered\": true,\n    \"names\": [\n      \"bad\"\n    ],\n    \"a\": [\n      11\n    ],\n    \"z\": []\n  },\n  \"after_unregister\": {\n    \"registered\": false,\n    \"names\": [],\n    \"a\": [],\n    \"z\": []\n  }\n}\n",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "",
+      "stdout_format": "json",
+      "claim_ids": [
+        "C1",
+        "C3"
+      ],
+      "falsifier": "Pluggy 1.6.0 rejected registration leaves no partial effect as predicted by the negative witness, or unregister fails to restore fixture.",
+      "claim_mapping_status": "retrospective triage after original outcome; not a preseal",
+      "original_preseal": {
+        "status": "no independently verified before-original-outcome seal in audited GitHub delta; no retroactive preseal"
+      },
+      "original_raw_status": "not located in current runtime; replay only"
+    },
+    {
+      "schema": "evonomos.audit08.replay.v1",
+      "kind": "POST_OUTCOME_REPLAY_NOT_ORIGINAL_RUN",
+      "source_ref": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+      "source_path": "tools/empirical_evolvability/pluggy_order.py",
+      "git_blob": "bf73218bbe99f2c022ef8b226b71d8bf9c3d5c88",
+      "sha256": "66df3b0f5141ea86bf020f459752193fdcb47ed231d94854d42723f99c820383",
+      "origin": {
+        "repo": "WhoSia/EvoNOMOS",
+        "ref": "524aacc71c266c4c28c3b356af55d846a7e86c82"
+      },
+      "input_manifest": {},
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "tools/empirical_evolvability/pluggy_order.py"
+      ],
+      "cwd": "source root with verified inputs",
+      "environment_ref": "environment.json",
+      "started_utc": "2026-12-07T09:01:15.768314+00:00",
+      "ended_utc": "2026-12-07T09:01:17.250123+00:00",
+      "elapsed_seconds": 1.482,
+      "exit_code": 0,
+      "status": "completed",
+      "stdout_bytes": 78,
+      "stdout_sha256": "b9e5d4ade31d8ec74cb70e503e8d461100a89314907c645975ac6cab0ed0c675",
+      "stdout": "{\n  \"pairs\": 81,\n  \"first_equal\": 49,\n  \"list_equal\": 49,\n  \"bag_equal\": 81\n}\n",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "",
+      "stdout_format": "json",
+      "claim_ids": [
+        "C1",
+        "C3"
+      ],
+      "falsifier": "Pairwise first/list/bag equality differs from the oracle for specified plugin order and mode.",
+      "claim_mapping_status": "retrospective triage after original outcome; not a preseal",
+      "original_preseal": {
+        "status": "no independently verified before-original-outcome seal in audited GitHub delta; no retroactive preseal"
+      },
+      "original_raw_status": "not located in current runtime; replay only"
+    },
+    {
+      "schema": "evonomos.audit08.replay.v1",
+      "kind": "POST_OUTCOME_REPLAY_NOT_ORIGINAL_RUN",
+      "source_ref": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+      "source_path": "tools/empirical_evolvability/recovery_budget_strategy.mjs",
+      "git_blob": "a14ec476c9c1b1824f09ebee0a95fcc52f7d3a0b",
+      "sha256": "4d3c584d1125a926c40ef658c248342e5f735f1472901a431946b10fdfe42338",
+      "origin": {
+        "repo": "WhoSia/EvoNOMOS",
+        "ref": "524aacc71c266c4c28c3b356af55d846a7e86c82"
+      },
+      "input_manifest": {},
+      "command": [
+        "node",
+        "tools/empirical_evolvability/recovery_budget_strategy.mjs"
+      ],
+      "cwd": "source root with verified inputs",
+      "environment_ref": "environment.json",
+      "started_utc": "2026-12-07T09:01:17.250928+00:00",
+      "ended_utc": "2026-12-07T09:01:17.977838+00:00",
+      "elapsed_seconds": 0.727,
+      "exit_code": 0,
+      "status": "completed",
+      "stdout_bytes": 2100,
+      "stdout_sha256": "09cfc457f307a1aeeeaf8012381787365f4adcd5583a12dbecc46b71371b77e4",
+      "stdout": "{\n  \"cases\": 31950,\n  \"prefixes\": 135918,\n  \"oracle\": 42,\n  \"rows\": [\n    {\n      \"p\": 0.5,\n      \"q\": 0.5,\n      \"keep\": 30,\n      \"advice\": 30,\n      \"guard\": 30,\n      \"prob\": 1,\n      \"worstExcess\": 0\n    },\n    {\n      \"p\": 0.5,\n      \"q\": 0.9,\n      \"keep\": 30,\n      \"advice\": 45,\n      \"guard\": 30.36987305,\n      \"prob\": 1,\n      \"worstExcess\": 0\n    },\n    {\n      \"p\": 0.5,\n      \"q\": 0.99,\n      \"keep\": 30,\n      \"advice\": 45,\n      \"guard\": 30.36987305,\n      \"prob\": 1,\n      \"worstExcess\": 0\n    },\n    {\n      \"p\": 0.75,\n      \"q\": 0.5,\n      \"keep\": 30,\n      \"advice\": 30,\n      \"guard\": 30,\n      \"prob\": 1,\n      \"worstExcess\": 0\n    },\n    {\n      \"p\": 0.75,\n      \"q\": 0.9,\n      \"keep\": 30,\n      \"advice\": 30.375,\n      \"guard\": 30.4753722,\n      \"prob\": 1,\n      \"worstExcess\": 0\n    },\n    {\n      \"p\": 0.75,\n      \"q\": 0.99,\n      \"keep\": 30,\n      \"advice\": 30.375,\n      \"guard\": 30.4753722,\n      \"prob\": 1,\n      \"worstExcess\": 0\n    },\n    {\n      \"p\": 0.9,\n      \"q\": 0.5,\n      \"keep\": 30,\n      \"advice\": 30,\n      \"guard\": 30,\n      \"prob\": 1,\n      \"worstExcess\": 0\n    },\n    {\n      \"p\": 0.9,\n      \"q\": 0.9,\n      \"keep\": 30,\n      \"advice\": 21.24,\n      \"guard\": 29.58405361,\n      \"prob\": 1,\n      \"worstExcess\": 0\n    },\n    {\n      \"p\": 0.9,\n      \"q\": 0.99,\n      \"keep\": 30,\n      \"advice\": 21.24,\n      \"guard\": 29.58405361,\n      \"prob\": 1,\n      \"worstExcess\": 0\n    },\n    {\n      \"p\": 0.99,\n      \"q\": 0.5,\n      \"keep\": 30,\n      \"advice\": 30,\n      \"guard\": 30,\n      \"prob\": 1,\n      \"worstExcess\": 0\n    },\n    {\n      \"p\": 0.99,\n      \"q\": 0.9,\n      \"keep\": 30,\n      \"advice\": 15.6294,\n      \"guard\": 27.41126127,\n      \"prob\": 1,\n      \"worstExcess\": 0\n    },\n    {\n      \"p\": 0.99,\n      \"q\": 0.99,\n      \"keep\": 30,\n      \"advice\": 15.6294,\n      \"guard\": 27.41126127,\n      \"prob\": 1,\n      \"worstExcess\": 0\n    }\n  ],\n  \"consistencyCounterexample\": {\n    \"advice\": 6,\n    \"guard\": 24,\n    \"keep\": 24,\n    \"path\": [\n      0,\n      0,\n      0,\n      0,\n      0,\n      0,\n      0,\n      0,\n      0\n    ]\n  },\n  \"nonmetricRejected\": true\n}\n",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "",
+      "stdout_format": "json",
+      "claim_ids": [
+        "C2",
+        "C4"
+      ],
+      "falsifier": "A feasible fixed triangle-distance case violates recovery-budget invariant, prefix causality or Markov DP expectation.",
+      "claim_mapping_status": "retrospective triage after original outcome; not a preseal",
+      "original_preseal": {
+        "status": "no independently verified before-original-outcome seal in audited GitHub delta; no retroactive preseal"
+      },
+      "original_raw_status": "not located in current runtime; replay only"
+    },
+    {
+      "schema": "evonomos.audit08.replay.v1",
+      "kind": "POST_OUTCOME_REPLAY_NOT_ORIGINAL_RUN",
+      "source_ref": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+      "source_path": "tools/empirical_evolvability/relational_information.mjs",
+      "git_blob": "b9d3422f0da76af31055305329afd0d5b1e14f5d",
+      "sha256": "9f9ec26d12c0a2e1fec01817b83c8a156027e5e10a278210d040653b511328c9",
+      "origin": {
+        "repo": "WhoSia/EvoNOMOS",
+        "ref": "524aacc71c266c4c28c3b356af55d846a7e86c82"
+      },
+      "input_manifest": {},
+      "command": [
+        "node",
+        "tools/empirical_evolvability/relational_information.mjs"
+      ],
+      "cwd": "source root with verified inputs",
+      "environment_ref": "environment.json",
+      "started_utc": "2026-12-07T09:01:17.290854+00:00",
+      "ended_utc": "2026-12-07T09:01:17.453406+00:00",
+      "elapsed_seconds": 0.163,
+      "exit_code": 0,
+      "status": "completed",
+      "stdout_bytes": 580,
+      "stdout_sha256": "868f980816cf18724643b67645106aff795a0f16d7fa983302017521cabbfdd4",
+      "stdout": "{\n  \"cases\": 2401,\n  \"gaps\": 60,\n  \"hist\": {\n    \"1->1\": 721,\n    \"2->2\": 1488,\n    \"3->3\": 132,\n    \"1->2\": 60\n  },\n  \"majority\": [\n    {\n      \"m\": 3,\n      \"worlds\": 3,\n      \"pairwise\": 1,\n      \"messages\": 2\n    },\n    {\n      \"m\": 5,\n      \"worlds\": 10,\n      \"pairwise\": 1,\n      \"messages\": 3\n    },\n    {\n      \"m\": 7,\n      \"worlds\": 35,\n      \"pairwise\": 1,\n      \"messages\": 4\n    },\n    {\n      \"m\": 9,\n      \"worlds\": 126,\n      \"pairwise\": 1,\n      \"messages\": 5\n    },\n    {\n      \"m\": 11,\n      \"worlds\": 462,\n      \"pairwise\": 1,\n      \"messages\": 6\n    }\n  ]\n}\n",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "",
+      "stdout_format": "json",
+      "claim_ids": [
+        "C3",
+        "C4"
+      ],
+      "falsifier": "Finite relation/hitting-set census or majority construction disagrees with exact model.",
+      "claim_mapping_status": "retrospective triage after original outcome; not a preseal",
+      "original_preseal": {
+        "status": "no independently verified before-original-outcome seal in audited GitHub delta; no retroactive preseal"
+      },
+      "original_raw_status": "not located in current runtime; replay only"
+    },
+    {
+      "schema": "evonomos.audit08.replay.v1",
+      "kind": "POST_OUTCOME_REPLAY_NOT_ORIGINAL_RUN",
+      "source_ref": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+      "source_path": "tools/empirical_evolvability/replace_tail.go",
+      "git_blob": "8c241e24ec506ed6dca9430a0ff71d9d04772640",
+      "sha256": "0506c1e3dd1c780b50c445f0bc362b07b7a261d41ec0e4316a6443a86fef057e",
+      "origin": {
+        "repo": "WhoSia/EvoNOMOS",
+        "ref": "524aacc71c266c4c28c3b356af55d846a7e86c82"
+      },
+      "input_manifest": {},
+      "command": [
+        "go",
+        "run",
+        "tools/empirical_evolvability/replace_tail.go"
+      ],
+      "cwd": "source root with verified inputs",
+      "environment_ref": "environment.json",
+      "started_utc": "2026-12-07T09:01:17.454112+00:00",
+      "ended_utc": "2026-12-07T09:01:17.918955+00:00",
+      "elapsed_seconds": 0.466,
+      "exit_code": 0,
+      "status": "completed",
+      "stdout_bytes": 79,
+      "stdout_sha256": "ed85d98d41f8f58042bfda570cb974a1fedcf0e3d82b9187d51cbbf3ab6f4f94",
+      "stdout": "go1.23.2 cases=990 suffix=360 old_fail=990 intermediate_fail=360 native_fail=0\n",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "",
+      "stdout_format": "text",
+      "claim_ids": [
+        "C1",
+        "C3"
+      ],
+      "falsifier": "Any enumerated shrinking-replacement tail classification differs, or prefix/spare-capacity preservation fails.",
+      "claim_mapping_status": "retrospective triage after original outcome; not a preseal",
+      "original_preseal": {
+        "status": "no independently verified before-original-outcome seal in audited GitHub delta; no retroactive preseal"
+      },
+      "original_raw_status": "not located in current runtime; replay only"
+    },
+    {
+      "schema": "evonomos.audit08.replay.v1",
+      "kind": "POST_OUTCOME_REPLAY_NOT_ORIGINAL_RUN",
+      "source_ref": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+      "source_path": "tools/empirical_evolvability/side_information.py",
+      "git_blob": "98175e56c3d539450db2caf7dd619d2fae54eeda",
+      "sha256": "9cec2142eb6a2a91499142f281119728736169f2c55c96c4713d21fcfa191b01",
+      "origin": {
+        "repo": "WhoSia/EvoNOMOS",
+        "ref": "524aacc71c266c4c28c3b356af55d846a7e86c82"
+      },
+      "input_manifest": {},
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "tools/empirical_evolvability/side_information.py"
+      ],
+      "cwd": "source root with verified inputs",
+      "environment_ref": "environment.json",
+      "started_utc": "2026-12-07T09:01:17.921184+00:00",
+      "ended_utc": "2026-12-07T09:01:20.304692+00:00",
+      "elapsed_seconds": 2.384,
+      "exit_code": 0,
+      "status": "completed",
+      "stdout_bytes": 243,
+      "stdout_sha256": "2ed9f1efdea3855a91461e5387cceb13a1f28cfe7d01d0536858c094b166ed06",
+      "stdout": "{\n  \"graphs\": 1024,\n  \"partitions\": 52,\n  \"greatest\": 52,\n  \"no_greatest\": 972,\n  \"C5_single\": 3,\n  \"C5_optimal_partitions\": 5,\n  \"C5_block_two\": 5,\n  \"C5_online_transcripts\": 9,\n  \"C5_both_ends_block_two\": 4,\n  \"supported_block_pairs\": 100\n}\n",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "",
+      "stdout_format": "json",
+      "claim_ids": [
+        "C3",
+        "C4"
+      ],
+      "falsifier": "Five-vertex graph/partition enumeration, C5 independent witness or exact transcript lower bound disagrees.",
+      "claim_mapping_status": "retrospective triage after original outcome; not a preseal",
+      "original_preseal": {
+        "status": "no independently verified before-original-outcome seal in audited GitHub delta; no retroactive preseal"
+      },
+      "original_raw_status": "not located in current runtime; replay only"
+    },
+    {
+      "schema": "evonomos.audit08.replay.v1",
+      "kind": "POST_OUTCOME_REPLAY_NOT_ORIGINAL_RUN",
+      "source_ref": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+      "source_path": "tools/empirical_evolvability/sort_contract.go",
+      "git_blob": "8f51e4f5c04eee3a499995e09718adcb2dbbd1c8",
+      "sha256": "02557d84f4b5490018eda3fd3857421f0b6081f3729a86a4513991ecb90392bf",
+      "origin": {
+        "repo": "WhoSia/EvoNOMOS",
+        "ref": "524aacc71c266c4c28c3b356af55d846a7e86c82"
+      },
+      "input_manifest": {},
+      "command": [
+        "go",
+        "run",
+        "tools/empirical_evolvability/sort_contract.go"
+      ],
+      "cwd": "source root with verified inputs",
+      "environment_ref": "environment.json",
+      "started_utc": "2026-12-07T09:01:17.978897+00:00",
+      "ended_utc": "2026-12-07T09:01:19.581161+00:00",
+      "elapsed_seconds": 1.603,
+      "exit_code": 0,
+      "status": "completed",
+      "stdout_bytes": 7284,
+      "stdout_sha256": "71f95a79a5da232e2929aa16e2ddb23e4865609a2579a15f16e378933be4ca27",
+      "stdout": "{\n  \"Version\": \"go1.23.2\",\n  \"Seed\": 3407,\n  \"Rows\": [\n    {\n      \"N\": 8,\n      \"Keys\": 2,\n      \"Cases\": 128,\n      \"UnstableFailures\": 0,\n      \"ReverseFailures\": 128,\n      \"StableLess\": 1741,\n      \"StableSwap\": 918,\n      \"DecorLess\": 1741,\n      \"DecorSwap\": 918,\n      \"SortLess\": 1741,\n      \"SortSwap\": 918,\n      \"StableMoreSwaps\": 0,\n      \"DecorMoreSwaps\": 0,\n      \"StableMoreLess\": 0,\n      \"DecorMoreLess\": 0\n    },\n    {\n      \"N\": 8,\n      \"Keys\": 4,\n      \"Cases\": 128,\n      \"UnstableFailures\": 0,\n      \"ReverseFailures\": 128,\n      \"StableLess\": 2087,\n      \"StableSwap\": 1308,\n      \"DecorLess\": 2087,\n      \"DecorSwap\": 1308,\n      \"SortLess\": 2087,\n      \"SortSwap\": 1308,\n      \"StableMoreSwaps\": 0,\n      \"DecorMoreSwaps\": 0,\n      \"StableMoreLess\": 0,\n      \"DecorMoreLess\": 0\n    },\n    {\n      \"N\": 8,\n      \"Keys\": 16,\n      \"Cases\": 128,\n      \"UnstableFailures\": 0,\n      \"ReverseFailures\": 114,\n      \"StableLess\": 2359,\n      \"StableSwap\": 1657,\n      \"DecorLess\": 2359,\n      \"DecorSwap\": 1657,\n      \"SortLess\": 2359,\n      \"SortSwap\": 1657,\n      \"StableMoreSwaps\": 0,\n      \"DecorMoreSwaps\": 0,\n      \"StableMoreLess\": 0,\n      \"DecorMoreLess\": 0\n    },\n    {\n      \"N\": 16,\n      \"Keys\": 2,\n      \"Cases\": 128,\n      \"UnstableFailures\": 128,\n      \"ReverseFailures\": 128,\n      \"StableLess\": 5650,\n      \"StableSwap\": 3792,\n      \"DecorLess\": 7095,\n      \"DecorSwap\": 3802,\n      \"SortLess\": 5010,\n      \"SortSwap\": 915,\n      \"StableMoreSwaps\": 63,\n      \"DecorMoreSwaps\": 42,\n      \"StableMoreLess\": 2,\n      \"DecorMoreLess\": 126\n    },\n    {\n      \"N\": 16,\n      \"Keys\": 4,\n      \"Cases\": 128,\n      \"UnstableFailures\": 128,\n      \"ReverseFailures\": 128,\n      \"StableLess\": 7483,\n      \"StableSwap\": 5713,\n      \"DecorLess\": 7332,\n      \"DecorSwap\": 4019,\n      \"SortLess\": 6346,\n      \"SortSwap\": 2680,\n      \"StableMoreSwaps\": 114,\n      \"DecorMoreSwaps\": 8,\n      \"StableMoreLess\": 60,\n      \"DecorMoreLess\": 61\n    },\n    {\n      \"N\": 16,\n      \"Keys\": 16,\n      \"Cases\": 128,\n      \"UnstableFailures\": 122,\n      \"ReverseFailures\": 128,\n      \"StableLess\": 8831,\n      \"StableSwap\": 7149,\n      \"DecorLess\": 7243,\n      \"DecorSwap\": 4039,\n      \"SortLess\": 6969,\n      \"SortSwap\": 3703,\n      \"StableMoreSwaps\": 127,\n      \"DecorMoreSwaps\": 1,\n      \"StableMoreLess\": 109,\n      \"DecorMoreLess\": 17\n    },\n    {\n      \"N\": 64,\n      \"Keys\": 2,\n      \"Cases\": 128,\n      \"UnstableFailures\": 128,\n      \"ReverseFailures\": 128,\n      \"StableLess\": 32957,\n      \"StableSwap\": 28366,\n      \"DecorLess\": 47966,\n      \"DecorSwap\": 20431,\n      \"SortLess\": 24544,\n      \"SortSwap\": 3362,\n      \"StableMoreSwaps\": 124,\n      \"DecorMoreSwaps\": 4,\n      \"StableMoreLess\": 0,\n      \"DecorMoreLess\": 128\n    },\n    {\n      \"N\": 64,\n      \"Keys\": 4,\n      \"Cases\": 128,\n      \"UnstableFailures\": 128,\n      \"ReverseFailures\": 128,\n      \"StableLess\": 46219,\n      \"StableSwap\": 46172,\n      \"DecorLess\": 48598,\n      \"DecorSwap\": 20636,\n      \"SortLess\": 29954,\n      \"SortSwap\": 5175,\n      \"StableMoreSwaps\": 128,\n      \"DecorMoreSwaps\": 0,\n      \"StableMoreLess\": 41,\n      \"DecorMoreLess\": 86\n    },\n    {\n      \"N\": 64,\n      \"Keys\": 16,\n      \"Cases\": 128,\n      \"UnstableFailures\": 128,\n      \"ReverseFailures\": 128,\n      \"StableLess\": 57202,\n      \"StableSwap\": 59542,\n      \"DecorLess\": 48711,\n      \"DecorSwap\": 20830,\n      \"SortLess\": 43375,\n      \"SortSwap\": 14381,\n      \"StableMoreSwaps\": 128,\n      \"DecorMoreSwaps\": 0,\n      \"StableMoreLess\": 125,\n      \"DecorMoreLess\": 3\n    },\n    {\n      \"N\": 256,\n      \"Keys\": 2,\n      \"Cases\": 128,\n      \"UnstableFailures\": 128,\n      \"ReverseFailures\": 128,\n      \"StableLess\": 149583,\n      \"StableSwap\": 153685,\n      \"DecorLess\": 262851,\n      \"DecorSwap\": 92545,\n      \"SortLess\": 91212,\n      \"SortSwap\": 9325,\n      \"StableMoreSwaps\": 128,\n      \"DecorMoreSwaps\": 0,\n      \"StableMoreLess\": 0,\n      \"DecorMoreLess\": 128\n    },\n    {\n      \"N\": 256,\n      \"Keys\": 4,\n      \"Cases\": 128,\n      \"UnstableFailures\": 128,\n      \"ReverseFailures\": 128,\n      \"StableLess\": 213874,\n      \"StableSwap\": 264327,\n      \"DecorLess\": 266008,\n      \"DecorSwap\": 97865,\n      \"SortLess\": 118887,\n      \"SortSwap\": 17404,\n      \"StableMoreSwaps\": 128,\n      \"DecorMoreSwaps\": 0,\n      \"StableMoreLess\": 0,\n      \"DecorMoreLess\": 128\n    },\n    {\n      \"N\": 256,\n      \"Keys\": 16,\n      \"Cases\": 128,\n      \"UnstableFailures\": 128,\n      \"ReverseFailures\": 128,\n      \"StableLess\": 290197,\n      \"StableSwap\": 383389,\n      \"DecorLess\": 266694,\n      \"DecorSwap\": 98222,\n      \"SortLess\": 187389,\n      \"SortSwap\": 35782,\n      \"StableMoreSwaps\": 128,\n      \"DecorMoreSwaps\": 0,\n      \"StableMoreLess\": 127,\n      \"DecorMoreLess\": 1\n    }\n  ],\n  \"FirstWitness\": {\n    \"Input\": [\n      {\n        \"Key\": 1,\n        \"ID\": 0\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 1\n      },\n      {\n        \"Key\": 0,\n        \"ID\": 2\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 3\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 4\n      },\n      {\n        \"Key\": 0,\n        \"ID\": 5\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 6\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 7\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 8\n      },\n      {\n        \"Key\": 0,\n        \"ID\": 9\n      },\n      {\n        \"Key\": 0,\n        \"ID\": 10\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 11\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 12\n      },\n      {\n        \"Key\": 0,\n        \"ID\": 13\n      },\n      {\n        \"Key\": 0,\n        \"ID\": 14\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 15\n      }\n    ],\n    \"Weak\": [\n      {\n        \"Key\": 0,\n        \"ID\": 9\n      },\n      {\n        \"Key\": 0,\n        \"ID\": 14\n      },\n      {\n        \"Key\": 0,\n        \"ID\": 2\n      },\n      {\n        \"Key\": 0,\n        \"ID\": 13\n      },\n      {\n        \"Key\": 0,\n        \"ID\": 10\n      },\n      {\n        \"Key\": 0,\n        \"ID\": 5\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 8\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 7\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 0\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 6\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 4\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 11\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 12\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 3\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 1\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 15\n      }\n    ],\n    \"Stable\": [\n      {\n        \"Key\": 0,\n        \"ID\": 2\n      },\n      {\n        \"Key\": 0,\n        \"ID\": 5\n      },\n      {\n        \"Key\": 0,\n        \"ID\": 9\n      },\n      {\n        \"Key\": 0,\n        \"ID\": 10\n      },\n      {\n        \"Key\": 0,\n        \"ID\": 13\n      },\n      {\n        \"Key\": 0,\n        \"ID\": 14\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 0\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 1\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 3\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 4\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 6\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 7\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 8\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 11\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 12\n      },\n      {\n        \"Key\": 1,\n        \"ID\": 15\n      }\n    ]\n  }\n}\n",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "",
+      "stdout_format": "json",
+      "claim_ids": [
+        "C2",
+        "C3"
+      ],
+      "falsifier": "A protected stable order/decoration contract or fixed-seed comparison count disagrees under specified Go version; no labor claim.",
+      "claim_mapping_status": "retrospective triage after original outcome; not a preseal",
+      "original_preseal": {
+        "status": "no independently verified before-original-outcome seal in audited GitHub delta; no retroactive preseal"
+      },
+      "original_raw_status": "not located in current runtime; replay only"
+    },
+    {
+      "schema": "evonomos.audit08.replay.v1",
+      "kind": "POST_OUTCOME_REPLAY_NOT_ORIGINAL_RUN",
+      "source_ref": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+      "source_path": "tools/empirical_evolvability/sqlite_recovery_observation.py",
+      "git_blob": "6966ef2f9fe53fb5219e722bde5f22123aeab30f",
+      "sha256": "ebcc041b7c47a261ff1ecc7d42086d6016127a1f40c0bae13151cfc2f8adb9b4",
+      "origin": {
+        "repo": "WhoSia/EvoNOMOS",
+        "ref": "524aacc71c266c4c28c3b356af55d846a7e86c82"
+      },
+      "input_manifest": {},
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "tools/empirical_evolvability/sqlite_recovery_observation.py"
+      ],
+      "cwd": "source root with verified inputs",
+      "environment_ref": "environment.json",
+      "started_utc": "2026-12-07T09:01:19.582192+00:00",
+      "ended_utc": "2026-12-07T09:01:21.068036+00:00",
+      "elapsed_seconds": 1.486,
+      "exit_code": 0,
+      "status": "completed",
+      "stdout_bytes": 1772,
+      "stdout_sha256": "ae124167d024ec58f0cd6717fa9cf7c06aa7ad781cd7772da8833740ace79e57",
+      "stdout": "{\n  \"sqlite\": \"3.46.1\",\n  \"trials\": [\n    {\n      \"autoincrement\": false,\n      \"method\": \"baseline\",\n      \"rows_equal\": true,\n      \"sequence_before\": null,\n      \"sequence_after\": null,\n      \"next_id\": 2\n    },\n    {\n      \"autoincrement\": false,\n      \"method\": \"compensate\",\n      \"rows_equal\": true,\n      \"sequence_before\": null,\n      \"sequence_after\": null,\n      \"next_id\": 2\n    },\n    {\n      \"autoincrement\": false,\n      \"method\": \"rollback\",\n      \"rows_equal\": true,\n      \"sequence_before\": null,\n      \"sequence_after\": null,\n      \"next_id\": 2\n    },\n    {\n      \"autoincrement\": false,\n      \"method\": \"ignore\",\n      \"rows_equal\": true,\n      \"sequence_before\": null,\n      \"sequence_after\": null,\n      \"next_id\": 2\n    },\n    {\n      \"autoincrement\": false,\n      \"method\": \"abort\",\n      \"rows_equal\": true,\n      \"sequence_before\": null,\n      \"sequence_after\": null,\n      \"next_id\": 2\n    },\n    {\n      \"autoincrement\": true,\n      \"method\": \"baseline\",\n      \"rows_equal\": true,\n      \"sequence_before\": 1,\n      \"sequence_after\": 1,\n      \"next_id\": 2\n    },\n    {\n      \"autoincrement\": true,\n      \"method\": \"compensate\",\n      \"rows_equal\": true,\n      \"sequence_before\": 1,\n      \"sequence_after\": 2,\n      \"next_id\": 3\n    },\n    {\n      \"autoincrement\": true,\n      \"method\": \"rollback\",\n      \"rows_equal\": true,\n      \"sequence_before\": 1,\n      \"sequence_after\": 1,\n      \"next_id\": 2\n    },\n    {\n      \"autoincrement\": true,\n      \"method\": \"ignore\",\n      \"rows_equal\": true,\n      \"sequence_before\": 1,\n      \"sequence_after\": 2,\n      \"next_id\": 3\n    },\n    {\n      \"autoincrement\": true,\n      \"method\": \"abort\",\n      \"rows_equal\": true,\n      \"sequence_before\": 1,\n      \"sequence_after\": 1,\n      \"next_id\": 2\n    }\n  ]\n}\n",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "",
+      "stdout_format": "json",
+      "claim_ids": [
+        "C1",
+        "C3"
+      ],
+      "falsifier": "Same rows/expected next-id or sequence state differs in the specified rollback/compensation fixtures.",
+      "claim_mapping_status": "retrospective triage after original outcome; not a preseal",
+      "original_preseal": {
+        "status": "no independently verified before-original-outcome seal in audited GitHub delta; no retroactive preseal"
+      },
+      "original_raw_status": "not located in current runtime; replay only"
+    },
+    {
+      "schema": "evonomos.audit08.replay.v1",
+      "kind": "POST_OUTCOME_REPLAY_NOT_ORIGINAL_RUN",
+      "source_ref": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+      "source_path": "tools/empirical_evolvability/sqlite_schema_order.mjs",
+      "git_blob": "01e66ec0abb6f9d499ee6aecc70b972d16775c48",
+      "sha256": "9d71c8c8b32efadb0a01a8b4868e2db010672f62e2300ea75bfd93df2364044b",
+      "origin": {
+        "repo": "WhoSia/EvoNOMOS",
+        "ref": "524aacc71c266c4c28c3b356af55d846a7e86c82"
+      },
+      "input_manifest": {},
+      "command": [
+        "node",
+        "--experimental-sqlite",
+        "tools/empirical_evolvability/sqlite_schema_order.mjs"
+      ],
+      "cwd": "source root with verified inputs",
+      "environment_ref": "environment.json",
+      "started_utc": "2026-12-07T09:01:20.305241+00:00",
+      "ended_utc": "2026-12-07T09:01:20.965107+00:00",
+      "elapsed_seconds": 0.66,
+      "exit_code": 0,
+      "status": "completed",
+      "stdout_bytes": 1248,
+      "stdout_sha256": "71146cceb9a600ec24bcfcb993dc2a9cc8aac1a6962365157cdeb7baf25981c6",
+      "stdout": "{\n  \"rows\": [\n    {\n      \"legacy\": 0,\n      \"counts\": {\n        \"valid\": 14,\n        \"contract_failed\": 1,\n        \"rejected\": 705\n      },\n      \"predErrors\": 0\n    },\n    {\n      \"legacy\": 1,\n      \"counts\": {\n        \"valid\": 15,\n        \"contract_failed\": 0,\n        \"rejected\": 705\n      },\n      \"predErrors\": 0\n    }\n  ],\n  \"bad\": {\n    \"status\": \"contract_failed\",\n    \"tableOk\": true,\n    \"viewOk\": false,\n    \"view\": \"CREATE VIEW api AS SELECT id,value FROM \\\"old_t\\\"\",\n    \"error\": \"no such table: main.old_t\",\n    \"version\": {\n      \"v\": \"3.49.1\",\n      \"source\": \"2025-02-18 13:38:58 873d4e274b4988d260ba8354a9718324a1c26187a4ab4c1cc0227c03d0f10e70\"\n    }\n  },\n  \"good\": {\n    \"status\": \"valid\",\n    \"tableOk\": true,\n    \"viewOk\": true,\n    \"view\": \"CREATE VIEW api AS SELECT id,value FROM t\",\n    \"version\": {\n      \"v\": \"3.49.1\",\n      \"source\": \"2025-02-18 13:38:58 873d4e274b4988d260ba8354a9718324a1c26187a4ab4c1cc0227c03d0f10e70\"\n    }\n  },\n  \"legacy\": {\n    \"status\": \"valid\",\n    \"tableOk\": true,\n    \"viewOk\": true,\n    \"view\": \"CREATE VIEW api AS SELECT id,value FROM t\",\n    \"version\": {\n      \"v\": \"3.49.1\",\n      \"source\": \"2025-02-18 13:38:58 873d4e274b4988d260ba8354a9718324a1c26187a4ab4c1cc0227c03d0f10e70\"\n    }\n  }\n}\n",
+      "stderr_bytes": 168,
+      "stderr_sha256": "d216112b6e4c2898355b775f0df08bcb0f721d0050525b572c97671b9d450118",
+      "stderr": "(node:2736) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
+      "stdout_format": "json",
+      "claim_ids": [
+        "C1",
+        "C3",
+        "C4"
+      ],
+      "falsifier": "One of 1440 order/configuration outcomes differs from declared ordering rule, or rollback fails to restore observations.",
+      "claim_mapping_status": "retrospective triage after original outcome; not a preseal",
+      "original_preseal": {
+        "status": "no independently verified before-original-outcome seal in audited GitHub delta; no retroactive preseal"
+      },
+      "original_raw_status": "not located in current runtime; replay only"
+    },
+    {
+      "schema": "evonomos.audit08.replay.v1",
+      "kind": "POST_OUTCOME_REPLAY_NOT_ORIGINAL_RUN",
+      "source_ref": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+      "source_path": "tools/empirical_evolvability/sqlite_transition_court.py",
+      "git_blob": "cb05b0b6a835c723637c8ca92f13d34e40677016",
+      "sha256": "38a6a058ac3eb3a1a7b7b2dbee18fb7f4bb324f34ee0d3d1e13a0f90244715f4",
+      "origin": {
+        "repo": "WhoSia/EvoNOMOS",
+        "ref": "524aacc71c266c4c28c3b356af55d846a7e86c82"
+      },
+      "input_manifest": {},
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "tools/empirical_evolvability/sqlite_transition_court.py"
+      ],
+      "cwd": "source root with verified inputs",
+      "environment_ref": "environment.json",
+      "started_utc": "2026-12-07T09:01:46.913240+00:00",
+      "ended_utc": "2026-12-07T09:02:02.893950+00:00",
+      "elapsed_seconds": 15.981,
+      "exit_code": 0,
+      "status": "completed",
+      "stdout_bytes": 1637,
+      "stdout_sha256": "0f962984be48e724acf09f69fb5c903260fc464e51fdeeb5973d3a0d3be2cf30",
+      "stdout": "{\n  \"sqlite\": \"3.46.1\",\n  \"rows\": 12000,\n  \"batch\": 1000,\n  \"results\": [\n    {\n      \"policy\": \"defer\",\n      \"checks\": 112,\n      \"backfill_rows\": 0,\n      \"max_batch\": 0,\n      \"migration_transactions\": 0,\n      \"writer_busy_probes\": 0,\n      \"max_tx_ms\": 0,\n      \"index_used\": false,\n      \"star_width\": 2,\n      \"positional_insert\": true,\n      \"rollback_ok\": true\n    },\n    {\n      \"policy\": \"expression\",\n      \"checks\": 112,\n      \"backfill_rows\": 0,\n      \"max_batch\": 0,\n      \"migration_transactions\": 1,\n      \"writer_busy_probes\": 1,\n      \"max_tx_ms\": 4.573,\n      \"index_used\": true,\n      \"star_width\": 2,\n      \"positional_insert\": true,\n      \"rollback_ok\": true\n    },\n    {\n      \"policy\": \"virtual\",\n      \"checks\": 112,\n      \"backfill_rows\": 0,\n      \"max_batch\": 0,\n      \"migration_transactions\": 1,\n      \"writer_busy_probes\": 1,\n      \"max_tx_ms\": 4.818,\n      \"index_used\": true,\n      \"star_width\": 3,\n      \"positional_insert\": true,\n      \"rollback_ok\": true\n    },\n    {\n      \"policy\": \"eager\",\n      \"checks\": 112,\n      \"backfill_rows\": 12000,\n      \"max_batch\": 12000,\n      \"migration_transactions\": 1,\n      \"writer_busy_probes\": 1,\n      \"max_tx_ms\": 9.836,\n      \"index_used\": true,\n      \"star_width\": 3,\n      \"positional_insert\": false,\n      \"rollback_ok\": true\n    },\n    {\n      \"policy\": \"staged\",\n      \"checks\": 203,\n      \"backfill_rows\": 11987,\n      \"max_batch\": 1000,\n      \"migration_transactions\": 14,\n      \"writer_busy_probes\": 14,\n      \"max_tx_ms\": 3.616,\n      \"index_used\": true,\n      \"star_width\": 3,\n      \"positional_insert\": false,\n      \"rollback_ok\": true\n    }\n  ]\n}\n",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "",
+      "stdout_format": "json",
+      "claim_ids": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "falsifier": "Selected legacy contract/search oracle, expected index usage or rollback differs; backfill counts/shape comparisons differ under same engine and fixture.",
+      "claim_mapping_status": "retrospective triage after original outcome; not a preseal",
+      "original_preseal": {
+        "status": "no independently verified before-original-outcome seal in audited GitHub delta; no retroactive preseal"
+      },
+      "original_raw_status": "prior conversation result JSON file recovered; not necessarily complete process stdout/stderr",
+      "prior_result_file": {
+        "file": "sqlite_transition_result.json",
+        "sha256": "f01f2caf2e23f580edea82d356444512ab639ba232e2ee886a514f82a57fc31e",
+        "raw_utf8": "{\n  \"sqlite\": \"3.46.1\",\n  \"rows\": 12000,\n  \"batch\": 1000,\n  \"results\": [\n    {\n      \"policy\": \"defer\",\n      \"checks\": 112,\n      \"backfill_rows\": 0,\n      \"max_batch\": 0,\n      \"migration_transactions\": 0,\n      \"writer_busy_probes\": 0,\n      \"max_tx_ms\": 0,\n      \"index_used\": false,\n      \"star_width\": 2,\n      \"positional_insert\": true,\n      \"rollback_ok\": true\n    },\n    {\n      \"policy\": \"expression\",\n      \"checks\": 112,\n      \"backfill_rows\": 0,\n      \"max_batch\": 0,\n      \"migration_transactions\": 1,\n      \"writer_busy_probes\": 1,\n      \"max_tx_ms\": 5.725,\n      \"index_used\": true,\n      \"star_width\": 2,\n      \"positional_insert\": true,\n      \"rollback_ok\": true\n    },\n    {\n      \"policy\": \"virtual\",\n      \"checks\": 112,\n      \"backfill_rows\": 0,\n      \"max_batch\": 0,\n      \"migration_transactions\": 1,\n      \"writer_busy_probes\": 1,\n      \"max_tx_ms\": 4.722,\n      \"index_used\": true,\n      \"star_width\": 3,\n      \"positional_insert\": true,\n      \"rollback_ok\": true\n    },\n    {\n      \"policy\": \"eager\",\n      \"checks\": 112,\n      \"backfill_rows\": 12000,\n      \"max_batch\": 12000,\n      \"migration_transactions\": 1,\n      \"writer_busy_probes\": 1,\n      \"max_tx_ms\": 9.455,\n      \"index_used\": true,\n      \"star_width\": 3,\n      \"positional_insert\": false,\n      \"rollback_ok\": true\n    },\n    {\n      \"policy\": \"staged\",\n      \"checks\": 203,\n      \"backfill_rows\": 11987,\n      \"max_batch\": 1000,\n      \"migration_transactions\": 14,\n      \"writer_busy_probes\": 14,\n      \"max_tx_ms\": 4.838,\n      \"index_used\": true,\n      \"star_width\": 3,\n      \"positional_insert\": false,\n      \"rollback_ok\": true\n    }\n  ]\n}\n",
+        "matches_replay_except_max_tx_ms": true
+      },
+      "prior_replay_attempt": {
+        "status": "outer container call timed out before receipt; process outcome/streams not available",
+        "attempt": 1,
+        "preserved": "no fabricated exit or stdout"
+      }
+    },
+    {
+      "schema": "evonomos.audit08.replay.v1",
+      "kind": "POST_OUTCOME_REPLAY_NOT_ORIGINAL_RUN",
+      "source_ref": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+      "source_path": "tools/empirical_evolvability/webshop_policy_quotient.mjs",
+      "git_blob": "fc157f59ad1be1ed22f5f0bd49e252c62d7d206b",
+      "sha256": "f6417135f7be5f16200aa2c0dd2bb601f4da6481cd686ad8e8af5ada447ba81e",
+      "origin": {
+        "repo": "WhoSia/EvoNOMOS",
+        "ref": "524aacc71c266c4c28c3b356af55d846a7e86c82"
+      },
+      "input_manifest": {
+        "inputs/webshop/v1/src/CustomerSrv/src/main/java/webshop/customers/resources/CustomerResource.java": {
+          "git_blob": "e0ea673f44766f7be2d9e01a2f05fe9adea64781",
+          "sha256": "1d27df064a8647d9aa761ab3f36c34052ea618e5e7862ec2add8ed9e7fd5e254",
+          "origin": {
+            "repo": "xJREB/service-based-web-shop-v1",
+            "path": "src/CustomerSrv/src/main/java/webshop/customers/resources/CustomerResource.java",
+            "ref": "d7661ef5eb3058e0730fee3c49f5122a022303e5"
+          }
+        },
+        "inputs/webshop/v1/src/CustomerSrv/src/main/java/webshop/customers/api/CreditRatingCheckResponse.java": {
+          "git_blob": "956db60203e18ee6039494b6de76c7e4b64b62aa",
+          "sha256": "51a1fbe4c4aa174d40dbdac9b816da7a6f5ff07449ea9ab8912589b7913c3ea7",
+          "origin": {
+            "repo": "xJREB/service-based-web-shop-v1",
+            "path": "src/CustomerSrv/src/main/java/webshop/customers/api/CreditRatingCheckResponse.java",
+            "ref": "d7661ef5eb3058e0730fee3c49f5122a022303e5"
+          }
+        },
+        "inputs/webshop/v1/src/OrderSrv/src/main/java/webshop/orders/resources/OrderResource.java": {
+          "git_blob": "24a358943484417c1ab66c0d03d2f7891b11db12",
+          "sha256": "11d9c6f8c988b46d737fc64b680ef32e61b12da0151fc1d4ead0b1e65eefc82b",
+          "origin": {
+            "repo": "xJREB/service-based-web-shop-v1",
+            "path": "src/OrderSrv/src/main/java/webshop/orders/resources/OrderResource.java",
+            "ref": "d7661ef5eb3058e0730fee3c49f5122a022303e5"
+          }
+        },
+        "inputs/webshop/v1/src/ProductSrv/src/main/java/webshop/products/resources/ProductResource.java": {
+          "git_blob": "734b5ed0f560a6517a391a818adfc500388dfd87",
+          "sha256": "561ab1e40988fa7b0573bd9e793db0f6981135e1c6c02f9a435cf536df03be74",
+          "origin": {
+            "repo": "xJREB/service-based-web-shop-v1",
+            "path": "src/ProductSrv/src/main/java/webshop/products/resources/ProductResource.java",
+            "ref": "d7661ef5eb3058e0730fee3c49f5122a022303e5"
+          }
+        },
+        "inputs/webshop/v2/src/CustomerSrv/src/main/java/webshop/customers/api/CreditRatingCheckResponse.java": {
+          "git_blob": "07f44257eb58f622d24ee66e1cd1c4bef06460bc",
+          "sha256": "8532c2c69338dd1dab0f59b0df98fccb153a876906724c081d9ebab896dd4d08",
+          "origin": {
+            "repo": "xJREB/service-based-web-shop-v2",
+            "path": "src/CustomerSrv/src/main/java/webshop/customers/api/CreditRatingCheckResponse.java",
+            "ref": "410c81cec1ab42289823fb7bcacc5d459e2e665c"
+          }
+        },
+        "inputs/webshop/v2/src/CustomerSrv/src/main/java/webshop/customers/resources/CustomerResource.java": {
+          "git_blob": "1fbf0db73b0920cedd65aec2cb15cb5e9b6cae53",
+          "sha256": "d3dddb829297e8031476fb113b40a45261a61e521dc53115aa8ff8896d4ca780",
+          "origin": {
+            "repo": "xJREB/service-based-web-shop-v2",
+            "path": "src/CustomerSrv/src/main/java/webshop/customers/resources/CustomerResource.java",
+            "ref": "410c81cec1ab42289823fb7bcacc5d459e2e665c"
+          }
+        },
+        "inputs/webshop/v2/src/OrderProcessSrv/src/main/java/webshop/orderprocess/resources/OrderProcessResource.java": {
+          "git_blob": "632faf257461c3eda51ac581d62c88841f7e80c3",
+          "sha256": "14da2aea39fb77133b28ff18322b210130afbef5f8052f75e6de2f49961575f8",
+          "origin": {
+            "repo": "xJREB/service-based-web-shop-v2",
+            "path": "src/OrderProcessSrv/src/main/java/webshop/orderprocess/resources/OrderProcessResource.java",
+            "ref": "410c81cec1ab42289823fb7bcacc5d459e2e665c"
+          }
+        },
+        "inputs/webshop/v2/src/ProductSrv/src/main/java/webshop/products/resources/WarehouseResource.java": {
+          "git_blob": "793a47e5b108a4e6f19ad04a0eada16885d3fdb7",
+          "sha256": "216fb1fea11626b04b8263ea88b15b7eb3cc2dc3354a823984f4c7b9b214cd01",
+          "origin": {
+            "repo": "xJREB/service-based-web-shop-v2",
+            "path": "src/ProductSrv/src/main/java/webshop/products/resources/WarehouseResource.java",
+            "ref": "410c81cec1ab42289823fb7bcacc5d459e2e665c"
+          }
+        },
+        "inputs/webshop/v2/src/ProductSrv/src/main/java/webshop/products/resources/ProductResource.java": {
+          "git_blob": "51b1b92d867f14c4aeba2ef784b1b2407e440b62",
+          "sha256": "3a2b482947ff14fc50a1a5d8f6179fc21a10f7ef093fed82642544581a38b97e",
+          "origin": {
+            "repo": "xJREB/service-based-web-shop-v2",
+            "path": "src/ProductSrv/src/main/java/webshop/products/resources/ProductResource.java",
+            "ref": "410c81cec1ab42289823fb7bcacc5d459e2e665c"
+          }
+        },
+        "inputs/webshop/v2/src/ProductSrv/src/main/java/webshop/products/messaging/KafkaNotifier.java": {
+          "git_blob": "3ed495327883d44909461b4e33e54e59f7101853",
+          "sha256": "5a6735750fb51c8c837c17a2cb0bf99c073b630b9aa77c410eb0313f0613be47",
+          "origin": {
+            "repo": "xJREB/service-based-web-shop-v2",
+            "path": "src/ProductSrv/src/main/java/webshop/products/messaging/KafkaNotifier.java",
+            "ref": "410c81cec1ab42289823fb7bcacc5d459e2e665c"
+          }
+        },
+        "inputs/webshop/v2/src/NotificationSrv/src/main/java/webshop/notifications/messaging/KafkaListener.java": {
+          "git_blob": "024684e6e67eae4d6c4a987999885c4e38b9b6fe",
+          "sha256": "a6df81ebbcdbe13ac856da6e4b3211775b758d42a9e51af3f9974b71d493966f",
+          "origin": {
+            "repo": "xJREB/service-based-web-shop-v2",
+            "path": "src/NotificationSrv/src/main/java/webshop/notifications/messaging/KafkaListener.java",
+            "ref": "410c81cec1ab42289823fb7bcacc5d459e2e665c"
+          }
+        },
+        "inputs/webshop/v2/src/WarehouseSrv/src/main/java/webshop/warehouse/messaging/KafkaListener.java": {
+          "git_blob": "abfef029e4289bcc56466ce210a3d0eed88a747e",
+          "sha256": "e1fe15c151dd08e20214132fe75b5e71628b3d0591f97714717187c83379b2c2",
+          "origin": {
+            "repo": "xJREB/service-based-web-shop-v2",
+            "path": "src/WarehouseSrv/src/main/java/webshop/warehouse/messaging/KafkaListener.java",
+            "ref": "410c81cec1ab42289823fb7bcacc5d459e2e665c"
+          }
+        }
+      },
+      "command": [
+        "node",
+        "tools/empirical_evolvability/webshop_policy_quotient.mjs",
+        "inputs/webshop/v1",
+        "inputs/webshop/v2"
+      ],
+      "cwd": "source root with verified inputs",
+      "environment_ref": "environment.json",
+      "started_utc": "2026-12-07T09:01:21.074929+00:00",
+      "ended_utc": "2026-12-07T09:01:21.206341+00:00",
+      "elapsed_seconds": 0.132,
+      "exit_code": 0,
+      "status": "completed",
+      "stdout_bytes": 1087,
+      "stdout_sha256": "89eb6ab775dc940a86b77b97abfdeb29c0e4328a0abe4c9f1f74f98bd8e0f94d",
+      "stdout": "{\n  \"refs\": {\n    \"1\": \"d7661ef5eb3058e0730fee3c49f5122a022303e5\",\n    \"2\": \"410c81cec1ab42289823fb7bcacc5d459e2e665c\"\n  },\n  \"sourceManifestFiles\": 12,\n  \"localSourceVerification\": true,\n  \"partitions\": 203,\n  \"families\": 32,\n  \"partitionFamilyChecks\": 6496,\n  \"old\": [\n    3\n  ],\n  \"raw\": [\n    1,\n    2,\n    3,\n    4,\n    5\n  ],\n  \"witnesses\": [\n    {\n      \"threshold\": 1,\n      \"pair\": [\n        1,\n        2\n      ]\n    },\n    {\n      \"threshold\": 2,\n      \"pair\": [\n        1,\n        3\n      ]\n    },\n    {\n      \"threshold\": 4,\n      \"pair\": [\n        4,\n        5\n      ]\n    },\n    {\n      \"threshold\": 5,\n      \"pair\": [\n        4,\n        6\n      ]\n    }\n  ],\n  \"selected\": [\n    {\n      \"family\": [\n        3\n      ],\n      \"eligible\": 25,\n      \"min\": 2,\n      \"coarsestCount\": 1\n    },\n    {\n      \"family\": [\n        3,\n        4\n      ],\n      \"eligible\": 10,\n      \"min\": 3,\n      \"coarsestCount\": 1\n    },\n    {\n      \"family\": [\n        1,\n        2,\n        3,\n        4,\n        5\n      ],\n      \"eligible\": 1,\n      \"min\": 6,\n      \"coarsestCount\": 1\n    }\n  ]\n}\n",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "",
+      "stdout_format": "json",
+      "claim_ids": [
+        "C3",
+        "C4"
+      ],
+      "falsifier": "Pinned source anchors/blobs fail or threshold-family quotient enumeration/indistinguishable pair differs; not deployed service evidence.",
+      "claim_mapping_status": "retrospective triage after original outcome; not a preseal",
+      "original_preseal": {
+        "status": "no independently verified before-original-outcome seal in audited GitHub delta; no retroactive preseal"
+      },
+      "original_raw_status": "not located in current runtime; replay only"
+    }
+  ]
+}
