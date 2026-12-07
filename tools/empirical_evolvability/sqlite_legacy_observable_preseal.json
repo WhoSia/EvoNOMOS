@@ -1,0 +1,30 @@
+{
+  "schema": "evonomos.sqlite_legacy_observable.preseal.v1",
+  "date": "2026-12-08",
+  "claim_ids": [
+    "C1",
+    "C3",
+    "C4"
+  ],
+  "scope": "Source-guided native SQLite mechanism witness, constructed requirement and workload, not human effect or independent software population evidence. Prior official docs explicitly predict changes() behavior; not blind discovery.",
+  "sources": [
+    "https://www.sqlite.org/lang_createtrigger.html",
+    "https://www.sqlite.org/c3ref/changes.html",
+    "https://www.sqlite.org/gencol.html",
+    "https://www.sqlite.org/lang_createview.html"
+  ],
+  "question": "Can full knowledge of a compatibility view compensate for an unchanged client contract that includes SQLite changes()? Can sidecar representation preserve it while supporting independently settable keys?",
+  "contract": {
+    "new": "effective key defaults to lower(name); explicit override including empty or equal-to-default persists across rename until explicitly cleared; delete removes override; reinsertion starts default; rollback restores effective and base state.",
+    "legacy": "Existing physical-table SQL shape SELECT * (id,name), INSERT INTO users VALUES(?,?), UPDATE users SET name=?, DELETE FROM users WHERE id=?; after each single-row statement changes()=1 including insert/update/delete; after zero-match update changes()=0. No client modifications; explicit IDs only. No performance or all-SQL equivalence claim."
+  },
+  "arms": [
+    "physical table + sparse override sidecar (foreign_keys=ON, FK cascade)",
+    "stored nullable override in renamed physical table + two-column legacy view with INSTEAD OF insert/update/delete triggers",
+    "direct stored column (negative shape control)",
+    "expression-only index (negative independent-value control)"
+  ],
+  "method": "Test same deterministic state trace against independent Python dict oracle in two matched arms. Include old rename before and after explicit equal-to-default override, empty override, clear, delete/reinsert same ID, transaction rollback, zero-match update. Record legacy statement changes() and SELECT * column names, compare exact expected rows after each step; test negative controls separately. No hidden authority changes. Record native versions, source/stdout/stderr hashes, exit and all mismatches. Stop after one trace.",
+  "prediction": "Both matched arms preserve logical data trace, view preserves two-column projection but fails single-row changes() on legacy operations; sidecar passes tested legacy contract. Direct stored column fails positional insert and projection; expression alone cannot represent explicit persistent equal-to-default override after rename. No claim about arbitrary views, full client semantics, human cognitive costs or optimality.",
+  "falsifier": "Any oracle mismatch, sidecar legacy observable mismatch, view changes() unexpectedly equals one for tested operations, or negative control passes stated feature without adding independent state. Preserve observed failures; no claim promotion."
+}
