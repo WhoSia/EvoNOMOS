@@ -1,0 +1,67 @@
+{
+  "schema": "audit08-replay-v1",
+  "source_commit": "524aacc71c266c4c28c3b356af55d846a7e86c82",
+  "source_path": "tools/empirical_evolvability/clone_resource.go",
+  "source_blob": "cf602cc528451f977af7bc5efcc39a323290bc8d",
+  "source_sha256": "65372641af349c9914e4644821441e97a6084b881f5e8b78b6b787f580889d19",
+  "preseal_blob": "a61fbdfcde30dac6bbd4a4c89360df1da4b5b7e1",
+  "claim_id": "C3",
+  "falsifier": "Frozen strategy classification mismatch on any repetition or semantic fixture; do not adjust threshold. Runtime-specific result, not generic retention theorem.",
+  "historical_report": {
+    "provenance": "Notion journal 421ef561-cf92-819c-a3ab-e4f345459b53; previously recorded observations, NOT recovered raw stdout/stderr",
+    "go": "go1.23.2 linux/amd64",
+    "heap_deltas": {
+      "historical": [
+        16777408,
+        16777408,
+        16777520,
+        16777408,
+        16777600
+      ],
+      "nilAppend": [
+        192,
+        288,
+        192,
+        288,
+        192
+      ],
+      "guarded": [
+        192,
+        192,
+        192,
+        192,
+        192
+      ],
+      "native": [
+        16777504,
+        16777408,
+        16777504,
+        16777408,
+        16777408
+      ]
+    },
+    "mismatches": 5,
+    "raw_stdout_available": false,
+    "raw_stderr_available": false
+  },
+  "replay": {
+    "date": "2026-12-07",
+    "command": "GOTOOLCHAIN=local GOPROXY=off go run clone_resource.go",
+    "environment": "go1.23.2 linux/amd64",
+    "exit_code": 1,
+    "stdout": "go1.23.2\nhistorical nil=true nonnilEmpty=true contents=true independent=true heapDeltaBytes= 16782608 16777616 16777504 16777408 16782496\nnilAppend nil=true nonnilEmpty=false contents=true independent=true heapDeltaBytes= 192 192 192 288 384\nguarded nil=true nonnilEmpty=true contents=true independent=true heapDeltaBytes= 192 192 192 192 192\nnative nil=true nonnilEmpty=true contents=true independent=true heapDeltaBytes= 16777408 16777504 16777408 16777408 16777408\nprediction mismatches=5\n",
+    "stderr": "panic: frozen prediction mismatch\n\ngoroutine 1 [running]:\nmain.main()\n\t/mnt/data/evo_audit08/clone_resource.go:69 +0x48b\nexit status 2\n",
+    "stdout_sha256": "fd882ef3a7f4e306c194487bb5bc22b33c1ec006c032d96cce1c10bada9a3c52",
+    "stderr_sha256": "3b9f5668edbca3e4c48b9ebbd00ecc222274f6c0684d7d6323ac2499143aadc3",
+    "mismatches": 5,
+    "heap_threshold_bytes": 8388608,
+    "status": "REPRODUCED_PREDICTION_FAILURE"
+  },
+  "claude_audit08": {
+    "environment": "Go 1.24.7",
+    "reported_mismatches": 0,
+    "raw_stdout_available": false,
+    "provenance": "https://drive.google.com/file/d/1kMyQJNGnIQfpIYnIy7iUoeVrAuxj9URS/view"
+  },
+  "interpretation": "Native implementation changes across Go versions; no claim of identical byte output or universal heap guarantee. Historical failure not erased; retrospective replay, no new preseal."
+}
