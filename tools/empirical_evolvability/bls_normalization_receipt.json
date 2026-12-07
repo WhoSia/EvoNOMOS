@@ -1,0 +1,26 @@
+{
+  "schema": "evonomos.bls_normalization.receipt.v1",
+  "preseal_commit": "f424e2734d71b89e7990e16cf95b1f3e5ce4672b",
+  "claim_ids": [
+    "C2",
+    "C4"
+  ],
+  "falsifier": "Counterexample, optimum shift, potential identity, Lipschitz, discrete bound or normalized path checks fail.",
+  "scope": "Exploratory exact verification of classical model; no new law or maintenance data.",
+  "source_path": "tools/empirical_evolvability/bls_normalization.py",
+  "git_blob": "abb95e518405926c4bdc526e4d216889622a4595",
+  "source_sha256": "1df38b118dfa8c1e4b5d3e9559184d60e28e16d8d0cd6558d5d3ac820712e38e",
+  "command": [
+    "python",
+    "tools/empirical_evolvability/bls_normalization.py"
+  ],
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "started_utc": "2026-12-07T10:59:29.060518+00:00",
+  "ended_utc": "2026-12-07T10:59:29.999456+00:00",
+  "exit_code": 0,
+  "stdout": "{\n  \"single_task\": {\n    \"raw_low\": {\n      \"path\": [\n        0\n      ],\n      \"cost\": 4,\n      \"continuous_cost\": \"4\",\n      \"transitions\": 0\n    },\n    \"raw_high\": {\n      \"path\": [\n        1\n      ],\n      \"cost\": 13,\n      \"continuous_cost\": \"74/5\",\n      \"transitions\": 1\n    },\n    \"normalized_low\": {\n      \"path\": [\n        0\n      ],\n      \"cost\": 4,\n      \"continuous_cost\": \"4\",\n      \"transitions\": 0\n    },\n    \"normalized_high\": {\n      \"path\": [\n        0\n      ],\n      \"cost\": 10,\n      \"continuous_cost\": \"10\",\n      \"transitions\": 0\n    }\n  },\n  \"bounded_cases\": 682,\n  \"raw_path_changes_under_offset\": 516,\n  \"potential_checks_at_transitions\": 4055,\n  \"histories\": {\n    \"grouped\": {\n      \"offline\": 24,\n      \"raw\": {\n        \"path\": [\n          0,\n          1,\n          1,\n          1,\n          1,\n          1,\n          1,\n          0,\n          0,\n          0,\n          0,\n          0\n        ],\n        \"cost\": 30,\n        \"continuous_cost\": \"273/8\",\n        \"transitions\": 2\n      },\n      \"normalized\": {\n        \"path\": [\n          0,\n          0,\n          1,\n          1,\n          1,\n          1,\n          1,\n          1,\n          1,\n          1,\n          0,\n          0\n        ],\n        \"cost\": 42,\n        \"continuous_cost\": \"42\",\n        \"transitions\": 2\n      }\n    },\n    \"alternating\": {\n      \"offline\": 30,\n      \"raw\": {\n        \"path\": [\n          0,\n          0,\n          1,\n          1,\n          1,\n          1,\n          1,\n          0,\n          0,\n          0,\n          0,\n          0\n        ],\n        \"cost\": 39,\n        \"continuous_cost\": \"651/16\",\n        \"transitions\": 2\n      },\n      \"normalized\": {\n        \"path\": [\n          0,\n          0,\n          0,\n          1,\n          1,\n          1,\n          1,\n          1,\n          1,\n          1,\n          0,\n          0\n        ],\n        \"cost\": 45,\n        \"continuous_cost\": \"45\",\n        \"transitions\": 2\n      }\n    },\n    \"equal\": {\n      \"offline\": 84,\n      \"raw\": {\n        \"path\": [\n          0,\n          1,\n          1,\n          0,\n          0,\n          1,\n          0,\n          0,\n          1,\n          1,\n          0,\n          0\n        ],\n        \"cost\": 120,\n        \"continuous_cost\": \"126\",\n        \"transitions\": 7\n      },\n      \"normalized\": {\n        \"path\": [\n          0,\n          0,\n          0,\n          0,\n          0,\n          0,\n          0,\n          0,\n          0,\n          0,\n          0,\n          0\n        ],\n        \"cost\": 84,\n        \"continuous_cost\": \"84\",\n        \"transitions\": 0\n      }\n    }\n  },\n  \"scope\": \"Exact authored fixtures; not competitive-ratio proof or empirical maintenance evidence.\"\n}\n",
+  "stderr": "",
+  "stdout_sha256": "458bcf8e1cc2a8b79f648e8b0c8a4ee4cd3b7731a77199ccb7fb59cfab85c4ad",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
