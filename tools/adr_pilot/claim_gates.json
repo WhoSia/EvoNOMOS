@@ -329,5 +329,19 @@
     "falsifier": "Schema, IDs, treatment, outcome domain, original medians or arithmetic mismatch.",
     "evidence": "1001 records, 925 blank analysis-field rows, one unassigned time, 75 successor records, 51 predecessor IDs. Time available 72. Successor vs predecessor weighted mean time difference -43.59494949 vs -52.71316667 min, CodeHealth +.04639286 vs +.07157179. No sign reversal; descriptive only.",
     "limits": "Valid submissions only, selected original artifacts, timing partly self-report, original author may submit multiple artifacts, no independent author-cluster inference, no new design law. Native five-field projection verified fieldwise; full upstream raw SHA256 unavailable."
+  },
+  "contract_knowledge_intervention_20261208": {
+    "status": "DRAFT_HOLD",
+    "claim_ids": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "protocol": "contract_knowledge_intervention_draft.json",
+    "commit": "72c5c86d42ae0dd8fc97380241b7e491cd3675b8",
+    "prior_art": "Krein 2016, PatDoc 2002, Borg 2026; moderator or documentation effects not novel",
+    "falsifier": "No practically meaningful incremental gain against equal-budget ordinary explanation, or leakage/unequal permissions, or success-conditioned effect only.",
+    "evidence": "No new participants or outcome run. Published filtered model crossover approximate 3.608 on knowledge scale, not causal threshold. Original PatMain package inaccessible.",
+    "activation": "Independent matched sources/license, frozen briefings, task selection, sample size, independent assessor and ethical approval/consent required. No gate promotion."
   }
 }
