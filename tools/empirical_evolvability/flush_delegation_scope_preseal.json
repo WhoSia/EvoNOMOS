@@ -1,0 +1,53 @@
+{
+  "schema": "evonomos.flush_delegation_scope.preseal.v1",
+  "date": "2026-12-09",
+  "scope": "Retrospective source-guided C1/C3/C4 mechanism test and finite intervention selection, not prospective external demand cohort or original otelhttp replay",
+  "claims": [
+    "C1",
+    "C3",
+    "C4"
+  ],
+  "sources": [
+    {
+      "issue": "https://github.com/golang/go/issues/54136",
+      "requirement": "discover per-request capability through middleware; TimeoutHandler intentionally does not expose flush"
+    },
+    {
+      "issue": "https://github.com/open-telemetry/opentelemetry-go-contrib/issues/5438",
+      "requirement": "flush before first write must update intermediary header tracking and avoid repeated WriteHeader"
+    },
+    {
+      "repository": "go-chi/chi",
+      "ref": "v5.1.0",
+      "path": "middleware/wrap_writer.go",
+      "blob": "bf27088189308595146ac333aaf3fe448c90955b"
+    }
+  ],
+  "runtime": {
+    "go": "go1.23.2 linux/amd64",
+    "stdlib_responsecontroller_sha256": "e03b229fd18bae2d3e4d7d53b1affd6fbd5b87170accfd3ec86dc3e1f707bd24",
+    "stdlib_server_sha256": "290020534c487169f2791f60c57c1c8d69e2ea4e67355f3883cf73253b7ffff6"
+  },
+  "arms": [
+    "unmodified Chi wrapper (if exact source bytes acquired)",
+    "stateful tracking wrapper with Unwrap only",
+    "conditionally expose legacy Flush and error-capable FlushError via forwarding that updates tracking",
+    "unconditional legacy Flush forwarding negative control"
+  ],
+  "contexts": [
+    "underlying both methods, success",
+    "underlying both methods, sentinel error after implicit header commit",
+    "underlying no flush capability",
+    "underlying legacy Flush only",
+    "underlying FlushError only"
+  ],
+  "contract": "Modern controller must preserve underlying supported/error outcome; direct legacy type assertion must equal underlying legacy Flusher capability; successful or sentinel-error flush in defined fixture commits header 200, wrapper tracking must record 200 and following Write must not call underlying WriteHeader again. Unsupported attempt must return ErrNotSupported without early commit, subsequent Write normal. Include native TimeoutHandler as separate barrier control: controller returns ErrNotSupported; no bypass. No real network failure semantics or all wrapper composition claim.",
+  "predictions": [
+    "Unwrap-only stateful tracker forwards modern result but bypasses tracking on supported flush and loses legacy type assertion.",
+    "Chi's original explicit Flush masks underlying sentinel error for both-method fixture and leaves Status at 0 after flush then write; its conditional legacy method set is correct in tested fixtures; error-only underlying modern call reaches via Unwrap but tracker may issue redundant WriteHeader.",
+    "Conditional state-aware adapter passes all declared fixture contracts; unconditional legacy exposure violates unsupported and error-only capability preservation.",
+    "TimeoutHandler refuses modern flush, preserves buffered response on successful handler completion."
+  ],
+  "method": "Use exact source blob check for Chi, standard library controller native calls, deterministic instrumented ResponseWriter test doubles with explicitly defined commit/error behavior, capture before and after Write, status, header call count, underlying flush count, error classification and legacy type assertion; compare an independently written expected contract oracle. Record every failure and source hash, input definitions, command, runtime, timestamps and streams. All arms get same base information; no performance or human effort claim.",
+  "stop": "One mechanism expansion with finite contexts. No C5 promotion, no generic universal forwarding principle. If exact Chi source acquisition blocked, stop Chi arm and report remaining authored fixtures separately; no source reproduction claim."
+}
