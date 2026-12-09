@@ -414,5 +414,22 @@
     "evidence": "20 native fixture observations, all-contract pass counts Chi 1/5, unwrap-only 1/5, conditional 5/5, always-legacy 2/5; TimeoutHandler returns unsupported and buffers response. Legacy-only eligible Chi and conditional; modern-only eligible unwrap-only and conditional; combined and all eligible conditional only.",
     "falsifier": "Conditional adapter violates a declared fixture clause, original prediction mismatch, or TimeoutHandler permits flush; retain all failures.",
     "limits": "Historical demands and exact isolated source file; authored test doubles with header commit on sentinel error, not real network error or full Chi/OTel reproduction. Conditional adapter precommits 200 only under stipulated direct-base semantics; not a general patch. Finite contract-profile eligibility is classical filtering, no measured cost advantage or law promotion."
+  },
+  "flush_commit_observation_20261209": {
+    "status": "SCOPED_COUNTEREXAMPLE_AND_INFORMATION_BOUNDARY",
+    "claim_ids": [
+      "C1",
+      "C3",
+      "C4"
+    ],
+    "preseal": "7b08a1103d2ff1149e1e19c0e9c609eed6eebc49",
+    "implementation": "2c4216135cbe70201e65105a4cba1f4660661564",
+    "receipt": "89cc89e7278add8bc8356a84c89657ec0366a262",
+    "parent": "flush_delegation_scope_20261209",
+    "evidence": "Go1.23.2, exact prior source/test blobs reused. 12 direct arm/context cells plus 4 depth cells, 3 direct references. Precommit/post-success/post-attempt each 2/3, read-only status 3/3. Prior conditional construction passes depth0 and fails depth1..3. Same sentinel error from early and late context but correct immediate status 0 vs 200. All predeclared outcomes match; test exit0 includes intended contract failures.",
+    "falsifier": "Any mismatch with predeclared outcomes, absent passive error collision, status oracle fails.",
+    "limits": "Authored logical-state witnesses, not real network errors. Passive impossibility applies only to same prehistory and error observation without state access or mutation; explicit oracle changes information rights, not equal-information superiority. Direct reference intentionally attempts repeated WriteHeader, wrapper contract suppresses redundant calls. No new external demand or novel general theorem.",
+    "scope_refinement": "Prior conditional adapter's 5/5 is retained only for direct-base, commit-before-error fixture. Do not recommend as general patch. C1 requires explicit intermediate effects; C3 distinguish outcome from state observability; C4 finite selection must return unresolved or abstain on indistinguishable states.",
+    "next": "Seek independently documented partial-effect failure or multi-layer contract with matched source and actual competing interventions; stop repeating same authored flush cases."
   }
 }
