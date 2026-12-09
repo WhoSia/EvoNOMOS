@@ -1,0 +1,26 @@
+{
+  "schema": "evonomos.operation_identity_lifetime.preseal.v1",
+  "date": "2026-12-09",
+  "scope": "Source-guided classical mechanism comparison; real SQLite process termination in isolated temporary database, authored workloads, not external product replay or physical power-loss proof.",
+  "claims": [
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+  ],
+  "source_contracts": [
+    "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/",
+    "https://github.com/temporalio/documentation/blob/main/docs/design-patterns/request-response-via-updates.mdx"
+  ],
+  "question": "Which operation-identity storage scopes survive lost acknowledgement, process replacement and run rollover? Does separating identity recording from effect commit create either a lost-effect or duplicate-effect window?",
+  "arms": [
+    "effect first then receipt in separate transaction",
+    "receipt first then effect in separate transaction",
+    "atomic effect+receipt scoped to run",
+    "atomic effect+receipt scoped to logical operation across runs"
+  ],
+  "method": "Each case initializes separate SQLite file, journal_mode WAL synchronous FULL. Child process uses os._exit(73) at prescribed phase before either write, after first commit (for atomic arms after first uncommitted statement), or after both commits before response. Parent reopens DB, retries same key/delta in same run or new run, verifies final counter=1 and stored receipt, duplicate response semantic status. Also explicit new request same delta different ID and same key different delta conflict tests for atomic global arm. Use parameterized SQL, temp directory only; no concurrent workers, hardware failure, external effects or arbitrary workloads. Actual process termination, not just thrown exception. Record raw streams and hashes.",
+  "predictions": "Before work: all pass for both run contexts. Gap: effect-first doubles count, receipt-first suppresses missing effect in same run; new-run receipt-first behavior depends on receipt scope (both non-atomic arms global). Atomic arms rollback gap and retry correctly. After both: global and both split arms pass; run-scoped atomic passes same run, duplicates across rollover. Global atomic all six pass. Distinct IDs same delta both applied; same key changed delta rejected without mutation. Exactly 24 primary cells, two secondary checks. Retention boundary explicitly limited: no claim beyond retained global receipt lifetime. Cost measured only logical durable receipt rows and transactions, not wall time or developer effort.",
+  "falsifier": "Any wrong predicted final count, failure to recover global atomic arm, conflict mutates counter, child exit not 73 or source/receipt mismatch; preserve failures.",
+  "stop": "One cross-process study; compare with standard atomic dedup as strong classical baseline, no novelty promotion or C5 activation. No further synthetic grids."
+}
