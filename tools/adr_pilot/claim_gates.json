@@ -468,5 +468,24 @@
     "falsifier": "Predicted final count mismatch, global atomic failure, conflict mutates state, child exit other than 73, or source mismatch.",
     "limits": "Authored serial fixture, not Temporal/AWS product replay; no concurrent workers, physical power failure, arbitrary crash schedule, external side effects, full response replay, retention eviction or measured human/lifecycle costs. Global means retained logical namespace in this database only. Atomic deduplication is established classical practice, not novelty.",
     "next": "Derive repair-decision sufficiency across lifetime/authority; seek independently sourced cases where a feasible strategy changes under contract and compare against strong classical rivals, rather than repeating synthetic crash grid."
+  },
+  "generation_guard_retention_20261209": {
+    "status": "SCOPED_NATIVE_GENERATION_GUARD_AND_CONTRACT_RELATIVE_RETENTION",
+    "claim_ids": [
+      "C1",
+      "C3",
+      "C4"
+    ],
+    "related_hypothesis": "C2: contract-relative resource and admissibility tradeoff; not measured lifecycle cost reversal",
+    "external_issue": "https://github.com/etcd-io/etcd/issues/22082",
+    "source": "etcd mutex.go at 12caed621b38312cc1084113415bf135c59e6457, blob 6898bbcec4144383b6370a229f266c6385ac4d22, inspected statically; issue itself proposes revision guard",
+    "preseal": "ac41d4438cacfb07ad372a9f6ca14c55d29cde2a",
+    "implementation": "c626a3a509c616a7d8961d704225fd2b49bd2c27",
+    "receipt": "a2448e13bbe82f6497ad9b782b4fcb98996fed62",
+    "evidence": "24 primary cells, exact prediction agreement, SQLite 3.46.1 integrity checks all pass. Safety/joint binary reply: key-only 3/6 and 2/6; split 5/6 and 3/6; atomic guard 6/6 and 4/6; atomic receipt 6/6 and 6/6. Two serial retention runs each release generations 1..16, retain live generation17; guard has 0 receipt rows and 0 released replies to 16 historical retries, receipt has 16 rows and 16 released replies. Lost successful release vs independent expiry collide on current absent key and no receipt but demand distinct historical replies.",
+    "analytic_extension": "If N nonreused past generations independently ended by successful logical release or independent expiry, current key and live generation N+1 identical, and every old generation may be queried with exact historical binary reply, all 2^N histories must remain distinguishable: any collision differs on some queried generation. Thus at least N bits of additional distinguishing information across all accessible channels in worst case (not N database rows). For safety-only deletion, current generation and atomic equality guard suffice under nonreuse; no past release ledger is required for that predicate. Classical distinguishability/counting argument, no novelty claim. Alternative summaries, e.g. ordered acknowledged prefix, can reduce reachable history count under stronger protocol constraints.",
+    "falsifier": "Prediction count, current generation preservation, integrity, retention count or observed collision mismatch. Analytical bound falsified by a valid exact replay for all independent histories with fewer distinguishable states under same observation and authority assumptions.",
+    "limits": "Historical upstream issue, not blind prediction; SQLite transfer with authored deterministic serial interleaving through two connections, not full etcd runtime or real RPC loss; same (key,generation) denotes one logical release, no generation reuse. Binary history contract authored and stronger than upstream safety requirement, no full reply replay. Receipt rows counted, not bytes, latency, maintenance labor or lifecycle cost. No C5 or LAW-R2 promotion.",
+    "next": "Apply contract-relative sufficient information to independently reported migration/compaction demand; distinguish safety-only, history-response and future contract expansion; compare compact classical summaries where constraints permit."
   }
 }
