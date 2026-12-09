@@ -1,0 +1,20 @@
+{
+  "schema": "evonomos.clone_information_frontier.preseal.v1",
+  "date": "2026-12-10",
+  "scope": "Retrospective source-guided native Git mechanism comparison, authored repository, not actual third-party repository replay or prospective prediction",
+  "claims": [
+    "C1",
+    "C3",
+    "C4"
+  ],
+  "related": "C2 resource vector and contract-dependent feasibility, no maintenance labor estimate",
+  "sources": [
+    "https://git-scm.com/docs/partial-clone.html",
+    "https://github.blog/open-source/git/get-up-to-speed-with-partial-clone-and-shallow-clone/",
+    "https://github.com/eclipse-jgit/jgit/issues/182"
+  ],
+  "fixture": "Native git with file:// remote, uploadpack.allowFilter=true; deterministic root + 4 main commits + 4 topic commits diverging at root; each changes a seeded 65536-byte binary payload and small text marker. All clones fetch both branch refs, checkout main; no tags, no submodules. Compare full, --depth=1 --no-single-branch, --filter=blob:none --no-single-branch. Origin accessible for initial clone and then moved aside for offline probes, restored for repair. All have same main tip checkout.",
+  "contracts": "main working tree exact; offline merge-base equals original root; offline historical root blob bytes exact. Distinguish command failure from negative ancestry. Compare online recovery: shallow fetch --unshallow and partial fetch on demand via git show; require root and content restored. Full reference no recovery. Record bytes under .git/objects (regular files including pack indexes and metadata), object counts by git cat-file --batch-all-objects --batch-check, exact commands/status/streams (hash binary outputs), source hashes, native version. Costs are local stored bytes, not transfer bytes, latency or labor.",
+  "predictions": "All current checkouts pass; full all three offline, shallow current only, blobless current and ancestry but not root content. After restore all pass, shallow unshallow and blobless lazy fetch needed. No fixed byte ordering predicted: observe actual sizes; don't discard reversal absence. Equal information and rights: same initial origin, differing stored projection; offline same loss of origin. Strong full clone and standard repair rivals. No novelty in Git clone mechanics.",
+  "falsifier": "Unexpected contract pattern, remote remains reachable while offline, repair fails, initial working tree differs, or errors hidden. Preserve all failures and stop after single fixture; do not escalate C5."
+}
