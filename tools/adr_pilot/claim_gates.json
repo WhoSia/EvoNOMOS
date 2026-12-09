@@ -487,5 +487,25 @@
     "falsifier": "Prediction count, current generation preservation, integrity, retention count or observed collision mismatch. Analytical bound falsified by a valid exact replay for all independent histories with fewer distinguishable states under same observation and authority assumptions.",
     "limits": "Historical upstream issue, not blind prediction; SQLite transfer with authored deterministic serial interleaving through two connections, not full etcd runtime or real RPC loss; same (key,generation) denotes one logical release, no generation reuse. Binary history contract authored and stronger than upstream safety requirement, no full reply replay. Receipt rows counted, not bytes, latency, maintenance labor or lifecycle cost. No C5 or LAW-R2 promotion.",
     "next": "Apply contract-relative sufficient information to independently reported migration/compaction demand; distinguish safety-only, history-response and future contract expansion; compare compact classical summaries where constraints permit."
+  },
+  "clone_information_frontier_20261210": {
+    "status": "SCOPED_NATIVE_CLONE_INFORMATION_FRONTIER",
+    "claim_ids": [
+      "C1",
+      "C3",
+      "C4"
+    ],
+    "related_hypothesis": "C2 resource-dependent admissibility; one fixture dominance of blobless over shallow for three declared offline probes, not lifecycle cost reversal",
+    "sources": [
+      "https://git-scm.com/docs/partial-clone.html",
+      "https://blog.github.com/open-source/git/get-up-to-speed-with-partial-clone-and-shallow-clone/",
+      "https://github.com/eclipse-jgit/jgit/issues/182"
+    ],
+    "preseal": "b0b006bdd5c885ef1e89ec3f52dc98207620a96f",
+    "implementation": "b93356d446d9431c115100b2fd907c0403cedbab",
+    "receipt": "7de2ddd8da2e978defc9f9e39e6ea3ae9163144b",
+    "evidence": "Git 2.47.3, authored nine-commit divergent DAG, seeded 65536-byte payloads. Same initial remote and refs; main checkout equal. Offline current/base/root blob vectors full 111, shallow 100, blobless 110. Shallow merge-base exit1 is not proof of unrelated upstream histories. Missing historical blob exits128 shallow and blobless. Restored remote: shallow unshallow and blobless lazy fetch restore all probes. Initial object-store file byte sums full 594539, shallow 133044, blobless 70694; after recovery 594539, 593893, 137447 respectively. 64 command records, predictions all match.",
+    "limits": "Known Git mechanics; actual JGit issue not replayed. One authored data distribution, local file transport, moved origin not network outage; no wire bytes, latency, developer labor, external storage blocks or all future commands. Blobless retains only main-tip blobs, shallow both tips; not equivalent for topic content queries, so dominance restricted to declared probes. Origin availability changes recovery capability. No independent cohort, no C5 promotion.",
+    "next": "Study non-nested contract capability sets: add independently sourced offline tip-content requirement only if justified by real demand; compare to actual repository histories and equal-information standard policies; avoid repeating toy grids."
   }
 }
