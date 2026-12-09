@@ -359,5 +359,40 @@
     "falsifier": "Oracle mismatch, sidecar changes() mismatch, view preserving tested single-row changes(), negative controls passing.",
     "evidence": "SQLite 3.46.1, 17 logical steps per matched arm, 10 legacy change-count probes each; sidecar 0 mismatches, view 9 mismatches. Both preserve tested base and effective values. Direct column breaks shape; expression-only lacks independent override.",
     "limits": "Constructed trace, explicit IDs, ASCII, FK enabled. No human data, independent demand, performance or full SQL compatibility claim. Official documented trigger behavior, not novel."
+  },
+  "external_change_count_20261209": {
+    "status": "EXTERNAL_DEMAND_RETROSPECTIVE_CLASSICAL_TIE",
+    "claim_ids": [
+      "C1",
+      "C3",
+      "C4"
+    ],
+    "issue": "https://github.com/tursodatabase/turso/issues/7329",
+    "upstream_pr": "https://github.com/tursodatabase/turso/pull/7335",
+    "preseal": "cf79b808a21a6c703254e415e6a6de77b562cad0",
+    "implementation": "d30d81e70647d7a7d5128a01cc3a4b5f8f7114cf",
+    "receipt": "38e8ec291ff9d3c2bcd6e02c3822a13543de973b",
+    "evidence": "Native SQLite 3.46.1; 21 insert observations across 3 arms, all predicted tuples match; AFTER trigger 0 contract failures, explicit bookkeeping 7, no CDC 7; all rollback state checks pass. Upstream PR diff inspected after seal: separate n_change/n_total_change and CDC skip statement count flag, tests assert (1,3) and (2,5); not run upstream.",
+    "limits": "Actual independently reported demand, retrospectively selected, simplified SQLite transfer only. Not native Turso replay, independent holdout, all-trace equivalence, human labor, or novelty."
+  },
+  "direction_audit_20261209": {
+    "status": "REFOCUS_P44_NO_PROMOTION",
+    "scope": "P44 founding goal, current claims, recent commit chain and Audit08 evidence boundaries; not exhaustive review of entire history or external auditor verdict.",
+    "priority": "Discover conditional intervention selection with real maintenance demand, not generic verification machinery or broad knowledge theory.",
+    "admission": {
+      "required": [
+        "actual external demand and pinned source before patch",
+        "matched initial contract or explicit normalization tax",
+        "same information, rights, observation and evaluation budget",
+        "at least two genuinely competing interventions including strong classical rival",
+        "independent outcome/adjudication plan, preseal, and raw receipt",
+        "declared reversal or incremental predictive advantage criterion and rejection rule"
+      ],
+      "classical_tie": "Retain as scoped mechanism evidence, not count as novelty; stop duplicate mechanism expansion.",
+      "historical": "A retrospective issue replay may qualify mechanisms but not C5. Do not call public closed-issue transfer a prospective holdout.",
+      "cost": "Use distinct correctness, effort and lifecycle costs; missing labor stays unidentified; do not equate edits with time.",
+      "human": "2x4 briefing draft remains HOLD; no recruitment or new cognitive theory until it is needed for an identified structural decision.",
+      "next": "Outcome-blind census then freeze one eligible matched pair or explicit zero-eligible result; independent evaluator before reveal. Existing C1/C3/C4 scoped, C2 hypothesis, C5 blocked, S3 HOLD, LAW-R2 HOLD."
+    }
   }
 }
