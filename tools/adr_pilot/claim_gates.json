@@ -394,5 +394,25 @@
       "human": "2x4 briefing draft remains HOLD; no recruitment or new cognitive theory until it is needed for an identified structural decision.",
       "next": "Outcome-blind census then freeze one eligible matched pair or explicit zero-eligible result; independent evaluator before reveal. Existing C1/C3/C4 scoped, C2 hypothesis, C5 blocked, S3 HOLD, LAW-R2 HOLD."
     }
+  },
+  "flush_delegation_scope_20261209": {
+    "status": "SCOPED_EXTENSION_NATIVE_SOURCE_FIXTURE",
+    "claim_ids": [
+      "C1",
+      "C3",
+      "C4"
+    ],
+    "related_hypothesis": "C2 conditional intervention feasibility; not a measured cost reversal",
+    "external_demands": [
+      "https://github.com/golang/go/issues/54136",
+      "https://github.com/open-telemetry/opentelemetry-go-contrib/issues/5438"
+    ],
+    "source": "Chi v5.1.0 middleware/wrap_writer.go, exact blob bf27088189308595146ac333aaf3fe448c90955b; Go 1.23.2 net/http",
+    "preseal": "75682ba4fa0419b953a0501458c2eb7c5c0208a5",
+    "implementation": "d06343e92a6b05b32dbdbdc8bfb6e9cce63a32d1",
+    "receipt": "aafb60032d9f40a96af9e99aaab65d5159288251",
+    "evidence": "20 native fixture observations, all-contract pass counts Chi 1/5, unwrap-only 1/5, conditional 5/5, always-legacy 2/5; TimeoutHandler returns unsupported and buffers response. Legacy-only eligible Chi and conditional; modern-only eligible unwrap-only and conditional; combined and all eligible conditional only.",
+    "falsifier": "Conditional adapter violates a declared fixture clause, original prediction mismatch, or TimeoutHandler permits flush; retain all failures.",
+    "limits": "Historical demands and exact isolated source file; authored test doubles with header commit on sentinel error, not real network error or full Chi/OTel reproduction. Conditional adapter precommits 200 only under stipulated direct-base semantics; not a general patch. Finite contract-profile eligibility is classical filtering, no measured cost advantage or law promotion."
   }
 }
