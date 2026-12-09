@@ -448,5 +448,25 @@
     "falsifier": "Any prespecified count mismatch, observation collision absent, upstream blob mismatch, temporary leftovers, or phase-aware failure.",
     "limits": "Injected sync exceptions, real POSIX rename and successful fsync calls, no hardware failure, reboot durability or overlapping read-modify-write. Phase-aware observes rename success inside live process, not persisted operation identity; does not solve lost acknowledgement across process death. Collision assumes actor cannot observe other writer or distinguish traceback/error phase; classical phase-aware error reporting, no equal-information or novelty advantage. Source transport BOM decode failure corrected before implementation; exact upstream blob verified. No independent demand cohort or labor measurement.",
     "next": "Separate final-state idempotence from per-operation identity and lifetime of observation; test actual external operation-identity/deduplication demands rather than repeat this fixture."
+  },
+  "operation_identity_lifetime_20261209": {
+    "status": "SCOPED_NATIVE_PROCESS_EXIT_AND_IDENTITY_LIFETIME",
+    "claim_ids": [
+      "C1",
+      "C3",
+      "C4"
+    ],
+    "related_hypothesis": "C2: retention scope and commit coupling alter admissible designs; no measured cost reversal",
+    "preseal": "4daecb7a0fe6dd22cfc804b54c4da8f115ae02f6",
+    "implementation": "514e9e3388fae0dba3a6578f18c0f1405986ec2f",
+    "receipt": "154a8628ea1c9e125ec0d2836aa2833c0e0dd1cc",
+    "source_contracts": [
+      "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/",
+      "https://github.com/temporalio/documentation/blob/main/docs/design-patterns/request-response-via-updates.mdx"
+    ],
+    "evidence": "SQLite WAL FULL, 24 actual child process exits code 73; all predicted count/contract outcomes match. Effect first 4/6, receipt first 4/6, run-scoped atomic 5/6, global atomic 6/6. Gap yields duplicate effect (2) or missing effect (0) in split arms; after-commit run rollover yields duplicate (2) in run-scoped arm. Distinct ID same delta accepted separately; same ID changed delta rejected without mutation. All DB integrity checks pass.",
+    "falsifier": "Predicted final count mismatch, global atomic failure, conflict mutates state, child exit other than 73, or source mismatch.",
+    "limits": "Authored serial fixture, not Temporal/AWS product replay; no concurrent workers, physical power failure, arbitrary crash schedule, external side effects, full response replay, retention eviction or measured human/lifecycle costs. Global means retained logical namespace in this database only. Atomic deduplication is established classical practice, not novelty.",
+    "next": "Derive repair-decision sufficiency across lifetime/authority; seek independently sourced cases where a feasible strategy changes under contract and compare against strong classical rivals, rather than repeating synthetic crash grid."
   }
 }
