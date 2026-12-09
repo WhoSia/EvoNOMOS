@@ -1,0 +1,51 @@
+{
+  "schema": "evonomos.flush_commit_observation.receipt.v1",
+  "scope": "Authored early/late error and transparent chain fixtures; exact prior Chi source and test, native Go ResponseController; not real network or independent demand",
+  "claim_ids": [
+    "C1",
+    "C3",
+    "C4"
+  ],
+  "preseal_commit": "7b08a1103d2ff1149e1e19c0e9c609eed6eebc49",
+  "implementation_commit": "2c4216135cbe70201e65105a4cba1f4660661564",
+  "source_files": {
+    "flush_delegation_scope_test.go": {
+      "sha256": "6c83c464de8c8a2b9e8695d90ac412a42d56044c26559bc2d637f9abe338b97f",
+      "git_blob": "0df4d64ad0e6b37c2bbcdbeab0f0b5bd29317f43"
+    },
+    "wrap_writer.go": {
+      "sha256": "fd77d3174db8810caaf429855e0c6281abba83246ef5ea58bf6f4604cfd4433e",
+      "git_blob": "bf27088189308595146ac333aaf3fe448c90955b"
+    },
+    "flush_commit_observation_test.go": {
+      "sha256": "899db41e110d08a48128a68d7efb45c94a55d21b56e06dc2afcfca2983bf76ea",
+      "git_blob": "f7612c071379513624935c3d31915ea0f74da7d6"
+    }
+  },
+  "input": "embedded phases and chain depths; prior exact sources from v5.1.0 and d06343e92a6b05b32dbdbdc8bfb6e9cce63a32d1",
+  "falsifier": "predeclared pass/fail mismatch, passive error collision absent, or status oracle failure",
+  "command": [
+    "go",
+    "test",
+    "-count=1",
+    "-v",
+    "-run",
+    "^TestCommitObservation$",
+    "wrap_writer.go",
+    "flush_delegation_scope_test.go",
+    "flush_commit_observation_test.go"
+  ],
+  "go": "go version go1.23.2 linux/amd64",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "stdlib_hashes": {
+    "server.go": "290020534c487169f2791f60c57c1c8d69e2ea4e67355f3883cf73253b7ffff6",
+    "responsecontroller.go": "e03b229fd18bae2d3e4d7d53b1affd6fbd5b87170accfd3ec86dc3e1f707bd24"
+  },
+  "started_utc": "2026-12-09T12:28:57.427987+00:00",
+  "ended_utc": "2026-12-09T12:28:58.185496+00:00",
+  "exit_code": 0,
+  "stdout": "=== RUN   TestCommitObservation\n{\"depths\":[{\"Arm\":\"precommit_depth_0\",\"Phase\":\"success\",\"Error\":\"ok\",\"Status\":200,\"BaseStatus\":200,\"HeaderCalls\":1,\"FinalStatus\":200,\"FinalHeaderCalls\":1,\"BodyBytes\":1,\"Flushes\":1,\"Pass\":true},{\"Arm\":\"precommit_depth_1\",\"Phase\":\"success\",\"Error\":\"ok\",\"Status\":0,\"BaseStatus\":200,\"HeaderCalls\":1,\"FinalStatus\":200,\"FinalHeaderCalls\":2,\"BodyBytes\":1,\"Flushes\":1,\"Pass\":false},{\"Arm\":\"precommit_depth_2\",\"Phase\":\"success\",\"Error\":\"ok\",\"Status\":0,\"BaseStatus\":200,\"HeaderCalls\":1,\"FinalStatus\":200,\"FinalHeaderCalls\":2,\"BodyBytes\":1,\"Flushes\":1,\"Pass\":false},{\"Arm\":\"precommit_depth_3\",\"Phase\":\"success\",\"Error\":\"ok\",\"Status\":0,\"BaseStatus\":200,\"HeaderCalls\":1,\"FinalStatus\":200,\"FinalHeaderCalls\":2,\"BodyBytes\":1,\"Flushes\":1,\"Pass\":false}],\"passive_error_collision\":true,\"references\":{\"early_error\":{\"Arm\":\"direct\",\"Phase\":\"early_error\",\"Error\":\"sentinel\",\"Status\":0,\"BaseStatus\":0,\"HeaderCalls\":0,\"FinalStatus\":201,\"FinalHeaderCalls\":1,\"BodyBytes\":1,\"Flushes\":1,\"Pass\":true},\"late_error\":{\"Arm\":\"direct\",\"Phase\":\"late_error\",\"Error\":\"sentinel\",\"Status\":200,\"BaseStatus\":200,\"HeaderCalls\":1,\"FinalStatus\":200,\"FinalHeaderCalls\":2,\"BodyBytes\":1,\"Flushes\":1,\"Pass\":true},\"success\":{\"Arm\":\"direct\",\"Phase\":\"success\",\"Error\":\"ok\",\"Status\":200,\"BaseStatus\":200,\"HeaderCalls\":1,\"FinalStatus\":200,\"FinalHeaderCalls\":2,\"BodyBytes\":1,\"Flushes\":1,\"Pass\":true}},\"rows\":[{\"Arm\":\"precommit\",\"Phase\":\"early_error\",\"Error\":\"sentinel\",\"Status\":200,\"BaseStatus\":200,\"HeaderCalls\":1,\"FinalStatus\":200,\"FinalHeaderCalls\":1,\"BodyBytes\":1,\"Flushes\":1,\"Pass\":false},{\"Arm\":\"precommit\",\"Phase\":\"late_error\",\"Error\":\"sentinel\",\"Status\":200,\"BaseStatus\":200,\"HeaderCalls\":1,\"FinalStatus\":200,\"FinalHeaderCalls\":1,\"BodyBytes\":1,\"Flushes\":1,\"Pass\":true},{\"Arm\":\"precommit\",\"Phase\":\"success\",\"Error\":\"ok\",\"Status\":200,\"BaseStatus\":200,\"HeaderCalls\":1,\"FinalStatus\":200,\"FinalHeaderCalls\":1,\"BodyBytes\":1,\"Flushes\":1,\"Pass\":true},{\"Arm\":\"post_success\",\"Phase\":\"early_error\",\"Error\":\"sentinel\",\"Status\":0,\"BaseStatus\":0,\"HeaderCalls\":0,\"FinalStatus\":201,\"FinalHeaderCalls\":1,\"BodyBytes\":1,\"Flushes\":1,\"Pass\":true},{\"Arm\":\"post_success\",\"Phase\":\"late_error\",\"Error\":\"sentinel\",\"Status\":0,\"BaseStatus\":200,\"HeaderCalls\":1,\"FinalStatus\":200,\"FinalHeaderCalls\":2,\"BodyBytes\":1,\"Flushes\":1,\"Pass\":false},{\"Arm\":\"post_success\",\"Phase\":\"success\",\"Error\":\"ok\",\"Status\":200,\"BaseStatus\":200,\"HeaderCalls\":1,\"FinalStatus\":200,\"FinalHeaderCalls\":1,\"BodyBytes\":1,\"Flushes\":1,\"Pass\":true},{\"Arm\":\"post_attempt\",\"Phase\":\"early_error\",\"Error\":\"sentinel\",\"Status\":200,\"BaseStatus\":0,\"HeaderCalls\":0,\"FinalStatus\":200,\"FinalHeaderCalls\":1,\"BodyBytes\":1,\"Flushes\":1,\"Pass\":false},{\"Arm\":\"post_attempt\",\"Phase\":\"late_error\",\"Error\":\"sentinel\",\"Status\":200,\"BaseStatus\":200,\"HeaderCalls\":1,\"FinalStatus\":200,\"FinalHeaderCalls\":1,\"BodyBytes\":1,\"Flushes\":1,\"Pass\":true},{\"Arm\":\"post_attempt\",\"Phase\":\"success\",\"Error\":\"ok\",\"Status\":200,\"BaseStatus\":200,\"HeaderCalls\":1,\"FinalStatus\":200,\"FinalHeaderCalls\":1,\"BodyBytes\":1,\"Flushes\":1,\"Pass\":true},{\"Arm\":\"read_only_status\",\"Phase\":\"early_error\",\"Error\":\"sentinel\",\"Status\":0,\"BaseStatus\":0,\"HeaderCalls\":0,\"FinalStatus\":201,\"FinalHeaderCalls\":1,\"BodyBytes\":1,\"Flushes\":1,\"Pass\":true},{\"Arm\":\"read_only_status\",\"Phase\":\"late_error\",\"Error\":\"sentinel\",\"Status\":200,\"BaseStatus\":200,\"HeaderCalls\":1,\"FinalStatus\":200,\"FinalHeaderCalls\":1,\"BodyBytes\":1,\"Flushes\":1,\"Pass\":true},{\"Arm\":\"read_only_status\",\"Phase\":\"success\",\"Error\":\"ok\",\"Status\":200,\"BaseStatus\":200,\"HeaderCalls\":1,\"FinalStatus\":200,\"FinalHeaderCalls\":1,\"BodyBytes\":1,\"Flushes\":1,\"Pass\":true}]}\n--- PASS: TestCommitObservation (0.00s)\nPASS\nok  \tcommand-line-arguments\t0.006s\n",
+  "stderr": "",
+  "stdout_sha256": "3f857ee441e997bd0e1608ce9109b781c127422bfa3c526d4d97057d92a7d208",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
