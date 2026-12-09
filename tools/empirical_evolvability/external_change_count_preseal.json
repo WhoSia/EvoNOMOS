@@ -1,0 +1,33 @@
+{
+  "schema": "evonomos.external_change_count.preseal.v1",
+  "date": "2026-12-09",
+  "status": "SOURCE_GUIDED_RETROSPECTIVE_EXTERNAL_DEMAND_TRANSFER",
+  "claim_ids": [
+    "C1",
+    "C3",
+    "C4"
+  ],
+  "source": {
+    "issue": "https://github.com/tursodatabase/turso/issues/7329",
+    "opened": "2026-06-02",
+    "reported": "one user insert with CDC -> changes()=3, required 1; preserve CDC records and last_insert_rowid()",
+    "scope": "Issue body observed before seal; closed issue and linked PR number visible; patch not inspected. No blind historical prediction."
+  },
+  "question": "Does a standard SQLite trigger rival realize the independently reported count/CDC separation, while application-level extra DML on the same connection cannot preserve the last statement's direct changes() without changing the client sequence?",
+  "environment": "Local Python sqlite3; SQLite native engine, not Turso, no historical Turso replay.",
+  "arms": [
+    "ordinary AFTER INSERT trigger with two audit records per user insert",
+    "explicit application-level bookkeeping after user insert, one multirow INSERT of two audit records",
+    "no CDC negative control"
+  ],
+  "contract": "For each successful user insert, two audit rows retained (where enabled), last_insert_rowid equals user row id, changes()=1 immediately after operation, rollback removes both user and audit changes; no extra client query or changes() override.",
+  "trace": "7 user inserts (six explicit ids 1..6 and one implicit), audit ids start at 100; collect SQL changes(), last_insert_rowid(), user max/count, audit count, total_changes delta. Then insert within explicit transaction and roll back, compare state only (changes and last_insert_rowid not assumed rolled back).",
+  "predictions": [
+    "Trigger arm preserves direct count 1 and user rowid, 14 audit records and total_changes delta 3 per insert.",
+    "Explicit bookkeeping last statement changes()=2 and rowid from audit, fails protected count and rowid though records retained.",
+    "No CDC keeps count/rowid but lacks required audit records.",
+    "Both CDC arms rollback user and audit records."
+  ],
+  "falsifier": "Any mismatch against predicted tuple or rollback state; retain failures. A standard trigger success is a classical rival tie, not EvoNOMOS novelty. Audit count is intentionally simplified, not Turso's 16 actual CDC records.",
+  "stop": "One externally reported requirement transfer; inspect linked upstream PR only after seal for source comparison if accessible; no new toy suite or law promotion."
+}
