@@ -1,0 +1,34 @@
+{
+  "schema": "evonomos.flush_commit_observation.preseal.v1",
+  "date": "2026-12-09",
+  "scope": "Adversarial extension of prior authored fixture semantics, not actual HTTP network failure or new external demand; Go stdlib native controller; no novelty escalation.",
+  "claims": [
+    "C1",
+    "C3",
+    "C4"
+  ],
+  "parent": {
+    "commit": "d06343e92a6b05b32dbdbdc8bfb6e9cce63a32d1",
+    "blob": "0df4d64ad0e6b37c2bbcdbeab0f0b5bd29317f43",
+    "receipt": "aafb60032d9f40a96af9e99aaab65d5159288251"
+  },
+  "question": "Does precommitting status 200 preserve early-error semantics? Can passive tracking from the identical error result identify header commitment? Does explicit read-only status observation resolve this under stated semantics?",
+  "contexts": [
+    "early_error",
+    "late_error",
+    "success"
+  ],
+  "arms": [
+    "precommit (reuse prior tracker.forward with prior conditional arm)",
+    "post_success only (do not mutate before delegation, status=200 only on nil)",
+    "post_attempt (status=200 after every attempt)",
+    "read_only_status oracle (query explicitly provided committed-status observation; stronger information rights, not equal-information rival)"
+  ],
+  "trace": "For each arm/context, create same concrete base type with private phase. Flush through native controller; capture error, logical committed status, underlying header call count and wrapper status immediately; then attempt WriteHeader(201) and Write('x'), check final code/body count and header attempt count vs direct reference. Record baseline and all mismatches. Prior fixture late error and success preserved. Separate transparent Unwrap-only intermediary depths 0..3: reuse prior conditional construction and check tracking; no intentional barrier traversal. Native TimeoutHandler already verified, not repeated.",
+  "predictions": [
+    "Precommit fails early_error even though error preserved; post_success fails late_error; post_attempt fails early_error. No passive strategy using only identical return error and same prehistory can produce distinct exact status in the two error contexts.",
+    "Explicit status oracle matches all three cases under authored observer/permission assumptions. Prior conditional construction fails tracking through 1..3 transparent Unwrap layers because it only detects direct methods; zero-depth success passes."
+  ],
+  "falsifier": "Any incorrect predicted pass/fail, differing passive error/prehistory for early vs late, or oracle failure. Report all rows; no universal Go impossibility; state observer changes access model, not equal-information algorithmic advantage.",
+  "stop": "12 direct cells plus 4 depth cells and 3 direct references, one finite adversarial extension. No real-network or prospective claim; no C5 promotion. Preserve parent unchanged."
+}
