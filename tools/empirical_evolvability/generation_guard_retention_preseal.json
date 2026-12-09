@@ -1,0 +1,41 @@
+{
+  "schema": "evonomos.generation_guard_retention.preseal.v1",
+  "date": "2026-12-09",
+  "scope": "Retrospective source-guided mechanism transfer, native SQLite rather than etcd runtime; authored stronger historical response contract distinguished from external safety demand.",
+  "claims": [
+    "C1",
+    "C3",
+    "C4"
+  ],
+  "related": "C2 conditional information retention, no measured lifecycle reversal",
+  "source": {
+    "issue": "https://github.com/etcd-io/etcd/issues/22082",
+    "commit": "12caed621b38312cc1084113415bf135c59e6457",
+    "path": "client/v3/concurrency/mutex.go",
+    "blob": "6898bbcec4144383b6370a229f266c6385ac4d22",
+    "observed": "Unlock deletes by key alone; myRev exists and IsOwner compares CreateRevision. Issue itself proposes conditional transaction. No claim of blind discovery or novel CAS."
+  },
+  "question": "When is a current generation-qualified guard sufficient without a historical receipt, and when is historical response information necessary?",
+  "contract": {
+    "safety": "Live matching generation must be deleted; never delete later generation, regardless of stale retries. Generation never reused. One logical release per (key,generation).",
+    "stronger": "Return released if this logical release previously succeeded or succeeds now, otherwise stale. This is an authored historical binary result contract, NOT required by upstream issue, not full reply replay."
+  },
+  "arms": [
+    "key_only (unconditional DELETE, nil-like success even absent)",
+    "split_check (SELECT generation then separate key-only DELETE)",
+    "atomic_guard (DELETE WHERE key AND generation)",
+    "atomic_receipt (same guard plus successful release receipt in same transaction)"
+  ],
+  "contexts": [
+    "fresh",
+    "released_absent",
+    "released_reacquired",
+    "expired_absent",
+    "expired_reacquired",
+    "interleave"
+  ],
+  "method": "Native SQLite on temp file, two connections; initial generation 1. Lost response simulated by ignoring first successful release; independent expiry removes without receipt; reuse generation 2. Interleave competitor replaces generation 1 with 2 after split SELECT and before delete; for atomic arms competitor commits before atomic operation, no mid-statement hook. Assess final row and binary result independently. Retain all 24 cells. Additional 16 successful serial generations, live generation 17, then retry old 1..16: compare atomic guard vs atomic receipt, count retained successful-release rows and old reply accuracy; no actual performance claim. Same key/generation/current absence for released_absent vs expired_absent demonstrates collision without historical state.",
+  "predictions": "Safety pass key_only 3/6 (fresh, released_absent, expired_absent), split_check 5/6 (all except interleave), atomic_guard and atomic_receipt 6/6. Joint safety+binary response key_only 2/6 (fresh,released_absent), split_check 3/6 (fresh,expired_absent,expired_reacquired), atomic_guard 4/6 (all except two released histories), atomic_receipt 6/6. For 16 prior generations both atomic arms preserve current generation 17; guard retains 0 receipts and returns stale 16 times, receipt retains 16 and returns released 16 times. Both split histories absent indistinguishable at current-state-only scope. No elapsed time or bytes claim. All SQLite integrity checks pass.",
+  "falsifier": "Unexpected safety/result counts, failure to preserve generation17, receipt count mismatch, collision absent, invalid integrity. Record failures; no C5 promotion.",
+  "stop": "One source-guided transfer plus retention comparison. No actual etcd replay or independently randomized requirement; no universal lower bound on record rows, alternative compressed representations may suffice."
+}
