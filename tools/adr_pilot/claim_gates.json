@@ -431,5 +431,22 @@
     "limits": "Authored logical-state witnesses, not real network errors. Passive impossibility applies only to same prehistory and error observation without state access or mutation; explicit oracle changes information rights, not equal-information superiority. Direct reference intentionally attempts repeated WriteHeader, wrapper contract suppresses redundant calls. No new external demand or novel general theorem.",
     "scope_refinement": "Prior conditional adapter's 5/5 is retained only for direct-base, commit-before-error fixture. Do not recommend as general patch. C1 requires explicit intermediate effects; C3 distinguish outcome from state observability; C4 finite selection must return unresolved or abstain on indistinguishable states.",
     "next": "Seek independently documented partial-effect failure or multi-layer contract with matched source and actual competing interventions; stop repeating same authored flush cases."
+  },
+  "atomic_retry_phase_20261209": {
+    "status": "SCOPED_NATIVE_RETRY_CONTRACT_AND_SERIAL_INTERLEAVING",
+    "claim_ids": [
+      "C1",
+      "C3",
+      "C4"
+    ],
+    "related_hypothesis": "C2: recovery strategy eligibility changes with intervening writer and error phase, but no measured lifecycle cost reversal",
+    "preseal": "d0af861199f33e223cdf295c0b56825f2c66ec6f",
+    "implementation": "e3d38adc7821718c4323ddbaf960bce4cec0302e",
+    "receipt": "627321b860e458b168ce9a556ac6e8b8f3de751b",
+    "source": "atomicwrites 1.4.0 exact upstream blob 623826ee131b9ec0b0edd872e8a8e4f1e9f4bb56; external issue npm/write-file-atomic #243 concerns durability, not authored retry requirement",
+    "evidence": "16 native cells, all prespecified outcomes match; final-count pass counts naive 2/4, readback 2/4, fixed 2/4, phase-aware 4/4. No intervening writer readback/fixed each 2/2, one intervening serial writer both 0/2. All temporary file cleanup passes. Early+other and late+none collide on opaque error and current value 1 but require increment vs resync-only respectively.",
+    "falsifier": "Any prespecified count mismatch, observation collision absent, upstream blob mismatch, temporary leftovers, or phase-aware failure.",
+    "limits": "Injected sync exceptions, real POSIX rename and successful fsync calls, no hardware failure, reboot durability or overlapping read-modify-write. Phase-aware observes rename success inside live process, not persisted operation identity; does not solve lost acknowledgement across process death. Collision assumes actor cannot observe other writer or distinguish traceback/error phase; classical phase-aware error reporting, no equal-information or novelty advantage. Source transport BOM decode failure corrected before implementation; exact upstream blob verified. No independent demand cohort or labor measurement.",
+    "next": "Separate final-state idempotence from per-operation identity and lifetime of observation; test actual external operation-identity/deduplication demands rather than repeat this fixture."
   }
 }
