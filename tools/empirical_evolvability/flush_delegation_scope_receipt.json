@@ -1,0 +1,48 @@
+{
+  "schema": "evonomos.flush_delegation_scope.receipt.v1",
+  "scope": "Native Chi v5.1.0 exact single file and Go stdlib, authored fixture writers; retrospective source-guided mechanism, not OTel replay or independent prospective cohort",
+  "claim_ids": [
+    "C1",
+    "C3",
+    "C4"
+  ],
+  "preseal_commit": "75682ba4fa0419b953a0501458c2eb7c5c0208a5",
+  "implementation_commit": "d06343e92a6b05b32dbdbdc8bfb6e9cce63a32d1",
+  "input_sources": {
+    "chi": "https://github.com/go-chi/chi/blob/v5.1.0/middleware/wrap_writer.go",
+    "go_proposal": "https://github.com/golang/go/issues/54136",
+    "otel_issue": "https://github.com/open-telemetry/opentelemetry-go-contrib/issues/5438"
+  },
+  "source_files": {
+    "wrap_writer.go": {
+      "sha256": "fd77d3174db8810caaf429855e0c6281abba83246ef5ea58bf6f4604cfd4433e",
+      "git_blob": "bf27088189308595146ac333aaf3fe448c90955b"
+    },
+    "flush_delegation_scope_test.go": {
+      "sha256": "6c83c464de8c8a2b9e8695d90ac412a42d56044c26559bc2d637f9abe338b97f",
+      "git_blob": "0df4d64ad0e6b37c2bbcdbeab0f0b5bd29317f43"
+    }
+  },
+  "stdlib_hashes": {
+    "server.go": "290020534c487169f2791f60c57c1c8d69e2ea4e67355f3883cf73253b7ffff6",
+    "responsecontroller.go": "e03b229fd18bae2d3e4d7d53b1affd6fbd5b87170accfd3ec86dc3e1f707bd24"
+  },
+  "falsifier": "conditional fixture fails any clause; predeclared behavior mismatches; TimeoutHandler permits flush; preserve failures",
+  "command": [
+    "go",
+    "test",
+    "-count=1",
+    "-v",
+    "wrap_writer.go",
+    "flush_delegation_scope_test.go"
+  ],
+  "go": "go version go1.23.2 linux/amd64",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "started_utc": "2026-12-09T11:51:07.472632+00:00",
+  "ended_utc": "2026-12-09T11:51:18.260646+00:00",
+  "exit_code": 0,
+  "stdout": "=== RUN   TestFlushScope\n{\"eligible\":{\"all\":[\"conditional\"],\"legacy_only\":[\"chi\",\"conditional\"],\"modern_and_legacy\":[\"conditional\"],\"modern_only\":[\"unwrap_only\",\"conditional\"]},\"rows\":[{\"Arm\":\"chi\",\"Context\":\"both_ok\",\"Legacy\":true,\"Result\":\"ok\",\"StatusBeforeWrite\":0,\"StatusAfterWrite\":0,\"HeadersBeforeWrite\":1,\"HeadersAfterWrite\":1,\"UnderlyingFlushes\":1,\"BodyBytes\":5,\"Violations\":[\"tracking\"]},{\"Arm\":\"chi\",\"Context\":\"both_error\",\"Legacy\":true,\"Result\":\"ok\",\"StatusBeforeWrite\":0,\"StatusAfterWrite\":0,\"HeadersBeforeWrite\":1,\"HeadersAfterWrite\":1,\"UnderlyingFlushes\":1,\"BodyBytes\":5,\"Violations\":[\"modern_result\",\"tracking\"]},{\"Arm\":\"chi\",\"Context\":\"none\",\"Legacy\":false,\"Result\":\"unsupported\",\"StatusBeforeWrite\":0,\"StatusAfterWrite\":200,\"HeadersBeforeWrite\":0,\"HeadersAfterWrite\":1,\"UnderlyingFlushes\":0,\"BodyBytes\":5,\"Violations\":null},{\"Arm\":\"chi\",\"Context\":\"legacy_only\",\"Legacy\":true,\"Result\":\"ok\",\"StatusBeforeWrite\":0,\"StatusAfterWrite\":0,\"HeadersBeforeWrite\":1,\"HeadersAfterWrite\":1,\"UnderlyingFlushes\":1,\"BodyBytes\":5,\"Violations\":[\"tracking\"]},{\"Arm\":\"chi\",\"Context\":\"error_only\",\"Legacy\":false,\"Result\":\"ok\",\"StatusBeforeWrite\":0,\"StatusAfterWrite\":200,\"HeadersBeforeWrite\":1,\"HeadersAfterWrite\":2,\"UnderlyingFlushes\":1,\"BodyBytes\":5,\"Violations\":[\"tracking\",\"effect_trace\"]},{\"Arm\":\"unwrap_only\",\"Context\":\"both_ok\",\"Legacy\":false,\"Result\":\"ok\",\"StatusBeforeWrite\":0,\"StatusAfterWrite\":200,\"HeadersBeforeWrite\":1,\"HeadersAfterWrite\":2,\"UnderlyingFlushes\":1,\"BodyBytes\":5,\"Violations\":[\"legacy_capability\",\"tracking\",\"effect_trace\"]},{\"Arm\":\"unwrap_only\",\"Context\":\"both_error\",\"Legacy\":false,\"Result\":\"sentinel\",\"StatusBeforeWrite\":0,\"StatusAfterWrite\":200,\"HeadersBeforeWrite\":1,\"HeadersAfterWrite\":2,\"UnderlyingFlushes\":1,\"BodyBytes\":5,\"Violations\":[\"legacy_capability\",\"tracking\",\"effect_trace\"]},{\"Arm\":\"unwrap_only\",\"Context\":\"none\",\"Legacy\":false,\"Result\":\"unsupported\",\"StatusBeforeWrite\":0,\"StatusAfterWrite\":200,\"HeadersBeforeWrite\":0,\"HeadersAfterWrite\":1,\"UnderlyingFlushes\":0,\"BodyBytes\":5,\"Violations\":null},{\"Arm\":\"unwrap_only\",\"Context\":\"legacy_only\",\"Legacy\":false,\"Result\":\"ok\",\"StatusBeforeWrite\":0,\"StatusAfterWrite\":200,\"HeadersBeforeWrite\":1,\"HeadersAfterWrite\":2,\"UnderlyingFlushes\":1,\"BodyBytes\":5,\"Violations\":[\"legacy_capability\",\"tracking\",\"effect_trace\"]},{\"Arm\":\"unwrap_only\",\"Context\":\"error_only\",\"Legacy\":false,\"Result\":\"ok\",\"StatusBeforeWrite\":0,\"StatusAfterWrite\":200,\"HeadersBeforeWrite\":1,\"HeadersAfterWrite\":2,\"UnderlyingFlushes\":1,\"BodyBytes\":5,\"Violations\":[\"tracking\",\"effect_trace\"]},{\"Arm\":\"conditional\",\"Context\":\"both_ok\",\"Legacy\":true,\"Result\":\"ok\",\"StatusBeforeWrite\":200,\"StatusAfterWrite\":200,\"HeadersBeforeWrite\":1,\"HeadersAfterWrite\":1,\"UnderlyingFlushes\":1,\"BodyBytes\":5,\"Violations\":null},{\"Arm\":\"conditional\",\"Context\":\"both_error\",\"Legacy\":true,\"Result\":\"sentinel\",\"StatusBeforeWrite\":200,\"StatusAfterWrite\":200,\"HeadersBeforeWrite\":1,\"HeadersAfterWrite\":1,\"UnderlyingFlushes\":1,\"BodyBytes\":5,\"Violations\":null},{\"Arm\":\"conditional\",\"Context\":\"none\",\"Legacy\":false,\"Result\":\"unsupported\",\"StatusBeforeWrite\":0,\"StatusAfterWrite\":200,\"HeadersBeforeWrite\":0,\"HeadersAfterWrite\":1,\"UnderlyingFlushes\":0,\"BodyBytes\":5,\"Violations\":null},{\"Arm\":\"conditional\",\"Context\":\"legacy_only\",\"Legacy\":true,\"Result\":\"ok\",\"StatusBeforeWrite\":200,\"StatusAfterWrite\":200,\"HeadersBeforeWrite\":1,\"HeadersAfterWrite\":1,\"UnderlyingFlushes\":1,\"BodyBytes\":5,\"Violations\":null},{\"Arm\":\"conditional\",\"Context\":\"error_only\",\"Legacy\":false,\"Result\":\"ok\",\"StatusBeforeWrite\":200,\"StatusAfterWrite\":200,\"HeadersBeforeWrite\":1,\"HeadersAfterWrite\":1,\"UnderlyingFlushes\":1,\"BodyBytes\":5,\"Violations\":null},{\"Arm\":\"always_legacy\",\"Context\":\"both_ok\",\"Legacy\":true,\"Result\":\"ok\",\"StatusBeforeWrite\":200,\"StatusAfterWrite\":200,\"HeadersBeforeWrite\":1,\"HeadersAfterWrite\":1,\"UnderlyingFlushes\":1,\"BodyBytes\":5,\"Violations\":null},{\"Arm\":\"always_legacy\",\"Context\":\"both_error\",\"Legacy\":true,\"Result\":\"ok\",\"StatusBeforeWrite\":200,\"StatusAfterWrite\":200,\"HeadersBeforeWrite\":1,\"HeadersAfterWrite\":1,\"UnderlyingFlushes\":1,\"BodyBytes\":5,\"Violations\":[\"modern_result\"]},{\"Arm\":\"always_legacy\",\"Context\":\"none\",\"Legacy\":true,\"Result\":\"ok\",\"StatusBeforeWrite\":0,\"StatusAfterWrite\":200,\"HeadersBeforeWrite\":0,\"HeadersAfterWrite\":1,\"UnderlyingFlushes\":0,\"BodyBytes\":5,\"Violations\":[\"legacy_capability\",\"modern_result\"]},{\"Arm\":\"always_legacy\",\"Context\":\"legacy_only\",\"Legacy\":true,\"Result\":\"ok\",\"StatusBeforeWrite\":200,\"StatusAfterWrite\":200,\"HeadersBeforeWrite\":1,\"HeadersAfterWrite\":1,\"UnderlyingFlushes\":1,\"BodyBytes\":5,\"Violations\":null},{\"Arm\":\"always_legacy\",\"Context\":\"error_only\",\"Legacy\":true,\"Result\":\"ok\",\"StatusBeforeWrite\":200,\"StatusAfterWrite\":200,\"HeadersBeforeWrite\":1,\"HeadersAfterWrite\":1,\"UnderlyingFlushes\":1,\"BodyBytes\":5,\"Violations\":[\"legacy_capability\"]}],\"timeout\":{\"body\":\"buffered\",\"flushed\":false,\"result\":\"unsupported\",\"status\":201}}\n--- PASS: TestFlushScope (0.00s)\nPASS\nok  \tcommand-line-arguments\t0.003s\n",
+  "stderr": "",
+  "stdout_sha256": "0340fca327ed9501002b46d0880e2c87cebe5fa24ef1044c32450ac8cdd3dfb8",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
