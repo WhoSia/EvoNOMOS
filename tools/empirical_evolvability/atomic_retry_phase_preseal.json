@@ -1,0 +1,30 @@
+{
+  "schema": "evonomos.atomic_retry_phase.preseal.v1",
+  "date": "2026-12-09",
+  "scope": "Retrospective source-guided native filesystem mechanism, deterministic injected exceptions and serial interleaving; no actual storage crash or independent holdout.",
+  "claims": [
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+  ],
+  "source": {
+    "repository": "untitaker/python-atomicwrites",
+    "ref": "1.4.0",
+    "path": "atomicwrites/__init__.py",
+    "blob": "623826ee131b9ec0b0edd872e8a8e4f1e9f4bb56",
+    "external_demand": "https://github.com/npm/write-file-atomic/issues/243",
+    "note": "External issue concerns directory-sync durability, not the authored increment/retry contract; do not imply issue requested this retry behavior. Standard phase-aware error reporting already exists in other libraries."
+  },
+  "question": "When does ordinary file readback suffice to choose retry versus acknowledge-and-resync, and when does another writer make that decision unidentifiable from opaque error and current bytes?",
+  "fixture": "Temporary directory only, exact upstream AtomicWriter(overwrite=True), initial file integer 0, logical operation increment by one. Inject identical OSError(EIO, 'injected sync failure') once before publication (file fsync) or after publication (directory fsync). After the failed call, either no other writer or one serial independent increment, then recovery. No overlap within read-modify-write, no actual power failure. Observe opaque error type/errno/message, current file bytes, final count, temp leftovers, directory sync acknowledgement. Correct count = 1 + number of other increments. No arbitrary concurrency or crash durability claim.",
+  "arms": [
+    "naive retry increment",
+    "readback desired equality: if observed target==original desired then acknowledge+directory sync else increment current value",
+    "fixed payload replay original desired 1",
+    "phase-aware standard rival: subclass records successful rename before directory sync, on published failure re-sync only, otherwise retry increment"
+  ],
+  "predictions": "With no other writer, naive retry fails late, readback passes both, fixed payload passes both, phase-aware passes both. With one intervening increment, naive retry passes early and fails late; equality readback fails both (early sees 1 and skips, late sees 2 and adds); fixed payload fails both (final 1 instead of 2); phase-aware passes both. Collision: early+other vs late+none both have identical error and readback 1, but require different recovery action. Phase flag is additional internal observation, not equal-information advantage. All temp cleanup succeeds in fixture; successful fsync return is not power-loss evidence.",
+  "falsifier": "Any predicted final count mismatch, absent observation collision, wrong source blob, unclean temp files, or phase-aware failure. Preserve exceptions and actual rows.",
+  "stop": "16 arm cells, no expansion. Explicitly distinguish final count correctness from operation identity, actual crash durability and arbitrary concurrent increments. C5 remains BLOCKED."
+}
