@@ -507,5 +507,21 @@
     "evidence": "Git 2.47.3, authored nine-commit divergent DAG, seeded 65536-byte payloads. Same initial remote and refs; main checkout equal. Offline current/base/root blob vectors full 111, shallow 100, blobless 110. Shallow merge-base exit1 is not proof of unrelated upstream histories. Missing historical blob exits128 shallow and blobless. Restored remote: shallow unshallow and blobless lazy fetch restore all probes. Initial object-store file byte sums full 594539, shallow 133044, blobless 70694; after recovery 594539, 593893, 137447 respectively. 64 command records, predictions all match.",
     "limits": "Known Git mechanics; actual JGit issue not replayed. One authored data distribution, local file transport, moved origin not network outage; no wire bytes, latency, developer labor, external storage blocks or all future commands. Blobless retains only main-tip blobs, shallow both tips; not equivalent for topic content queries, so dominance restricted to declared probes. Origin availability changes recovery capability. No independent cohort, no C5 promotion.",
     "next": "Study non-nested contract capability sets: add independently sourced offline tip-content requirement only if justified by real demand; compare to actual repository histories and equal-information standard policies; avoid repeating toy grids."
+  },
+  "datetime_projection_contract_20261211": {
+    "status": "SCOPED_NATIVE_TIME_INFORMATION_NONNESTED",
+    "claim_ids": [
+      "C1",
+      "C3",
+      "C4"
+    ],
+    "related_hypothesis": "C2: nonnested contract capabilities and JSON payload sizes, not measured lifecycle reversal",
+    "source": "LangGraph #8826, jsonplus.py at 81bf17b23 blob abd03f1ca8448dcc80793c5f8cd41539f85fbd32; issue supplies ISO loss mechanism and suggested fix; PEP495 and RFC9557 prior art",
+    "preseal": "27df2ffaf67ce7b543a0326c9b144a587d85ae7c",
+    "implementation": "ba362815062d25bdc5b9722015a63fda2554a1bb",
+    "receipt": "2f4777c59c63855c3f0b02be007b426a064ef413",
+    "evidence": "Python 3.13.5 and system tzdb 2025b, six TZif SHA256 recorded. 65 roundtrips, 32/32 predeclared checks. Core ten joint passes 0/8/10/10/10 (offset-only, wall+zone default, UTC+zone, offset+zone, wall+zone+fold), JSON payload byte sums 270/407/467/467/427. Offset-only exact UTC 10/10 vs wall+zone 8/10; next local day 7/10 vs 10/10. Boundary noncanonical three joint 0/1/0/0/3. UTC/offset+zone decoder normalizes gap and redundant fold; wall+zone+fold retains Python object fields with fixed rules. Four payload collisions confirmed. No source module execution.",
+    "limits": "Actual issue and pinned static branch; authored finite semantic fixtures, not full LangGraph or ormsgpack replay, wire bytes or measured labor. Normalized decoder choice is explicit; offset+zone payload itself retains wall information and alternative decoders can reject inconsistent input or recover some fields. Noncanonical gap objects not real local instants. Timezone database fixed, no cross-version guarantee, no arbitrary tzinfo subclasses, no naive/fixed-offset compatibility tests. Classic timezone representation and prior standard; no novelty or C5 promotion.",
+    "next": "Use actual tzdb rule change as external demand to test fixed-instant vs fixed-civil intent and versioned rules, if two pinned real editions can be acquired. Prefer independent intervention demand over further authored fixture sweeps."
   }
 }
