@@ -523,5 +523,34 @@
     "evidence": "Python 3.13.5 and system tzdb 2025b, six TZif SHA256 recorded. 65 roundtrips, 32/32 predeclared checks. Core ten joint passes 0/8/10/10/10 (offset-only, wall+zone default, UTC+zone, offset+zone, wall+zone+fold), JSON payload byte sums 270/407/467/467/427. Offset-only exact UTC 10/10 vs wall+zone 8/10; next local day 7/10 vs 10/10. Boundary noncanonical three joint 0/1/0/0/3. UTC/offset+zone decoder normalizes gap and redundant fold; wall+zone+fold retains Python object fields with fixed rules. Four payload collisions confirmed. No source module execution.",
     "limits": "Actual issue and pinned static branch; authored finite semantic fixtures, not full LangGraph or ormsgpack replay, wire bytes or measured labor. Normalized decoder choice is explicit; offset+zone payload itself retains wall information and alternative decoders can reject inconsistent input or recover some fields. Noncanonical gap objects not real local instants. Timezone database fixed, no cross-version guarantee, no arbitrary tzinfo subclasses, no naive/fixed-offset compatibility tests. Classic timezone representation and prior standard; no novelty or C5 promotion.",
     "next": "Use actual tzdb rule change as external demand to test fixed-instant vs fixed-civil intent and versioned rules, if two pinned real editions can be acquired. Prefer independent intervention demand over further authored fixture sweeps."
+  },
+  "policy_boundary_micro_20261211": {
+    "status": "SCOPED_NATIVE_POLICY_COCHANGE_AND_CLASSICAL_RIVAL",
+    "claim_ids": [
+      "C1",
+      "C3",
+      "C4"
+    ],
+    "related_hypothesis": "C2: incremental declared-site reversal between independent and rigid shared structures; parameterized rival defeats the simple binary tradeoff; initial normalization changes ranking",
+    "source": "CPython #82805 trailing-dot suffix change, #140490 stem documentation follow-up; 3.14.0 source inspected statically; native installed Python 3.13.5 PurePosixPath with authored subclasses",
+    "preseal": "e988b1a0c752d4f6c411fd7f42f6a310986e5c50",
+    "implementation": "01ca7aefc3bb80ac46cff9b8e06269bca0765aa3",
+    "receipt": "07f2a4b856d8532314d2bdfda8fd02e095ccb35d",
+    "evidence": "368 inputs, 120 configurations, 44160 six-observer tuples, all three baseline arms match native 3.13, all predicted minima match. Common/suffix-only/stem-only minimum changed policy sites independent 4/1/1; rigid shared 3/2/2; parameterized shared 3/1/1. Including declared normalization 0/3/3: independent 4/1/1, rigid 6/5/5, parameterized 6/4/4. Rigid shared has only old-rule redirects; parameterized arm already contains both rules and per-consumer switch. Divergent requests authored, not CPython's requirement. Actual CPython demand common only; #140490 documents changed stem behavior.",
+    "limits": "Finite named-policy-site proxy, not source edit count, implementation time, or lifecycle labor. Equal domain and observations but different prebuilt flexibility, normalization proxy does not fully price complexity. No full CPython 3.14 execution, PureWindowsPath, filesystem, arbitrary edits or all client behavior. Classical parameterization explains apparent reversal; no C5 or LAW-R2 promotion.",
+    "next": "Return to core decomposition/cochange/authorization and staged transition costs, not repeated datetime/retention studies. Require external demand sequence and credible maintenance cost measurement for stronger C2."
+  },
+  "portfolio_recenter_20261211": {
+    "status": "DIRECTION_REBALANCED_NO_PROMOTION",
+    "reason": "Recent information-retention cases developed C1/C3/C4 but do not exhaust founding architecture/demand-sequence/maintainer problem.",
+    "tracks": [
+      "module and policy boundaries / independent versus common demand",
+      "semantic contracts and authorized edit paths",
+      "information sufficiency and recoverability as one cross-cutting axis",
+      "staged transition and normalization costs",
+      "independent human/task evaluation"
+    ],
+    "operational_rule": "Alternate synthesis with discriminating micro-tests. Advance scoped claims where a new boundary or counterexample matters; avoid accumulating same-mechanism demonstrations. Strong classical rivals and normalization must be accounted for. No arbitrary portfolio quota or retrospective promotion.",
+    "priority": "Next identify actual externally documented common-versus-divergent change sequences on matched native implementations; compare fixed shared, parameterized and local structure; use independent holdout when available. C2 HYPOTHESIS, C5 BLOCKED."
   }
 }
