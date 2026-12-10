@@ -552,5 +552,21 @@
     ],
     "operational_rule": "Alternate synthesis with discriminating micro-tests. Advance scoped claims where a new boundary or counterexample matters; avoid accumulating same-mechanism demonstrations. Strong classical rivals and normalization must be accounted for. No arbitrary portfolio quota or retrospective promotion.",
     "priority": "Next identify actual externally documented common-versus-divergent change sequences on matched native implementations; compare fixed shared, parameterized and local structure; use independent holdout when available. C2 HYPOTHESIS, C5 BLOCKED."
+  },
+  "policy_sequence_frontier_20261211": {
+    "status": "SCOPED_SECONDARY_SEQUENCE_COST_AND_OBSERVER_QUOTIENT",
+    "claim_ids": [
+      "C1",
+      "C3",
+      "C4"
+    ],
+    "related_hypothesis": "C2: order-dependent proxy cost reversal with initial normalization; no human or independent future-demand evidence",
+    "preseal": "fab786171d18b1673edcee199ac6a2c2af45e109",
+    "implementation": "973fa8a48bc59033a335f4588a6af1c84ec9d6a7",
+    "receipt": "8fa00151c0a995eaeded722089298986560f4ac0",
+    "input": "Native policy_boundary_micro_receipt.json blob 6eb00fa3e0e3f23ef76713bc1a4cbc6679b620bd, raw SHA256 67ca72189a3a8ec1faa948b3e9f31f5083eafd299cf4014327d4479e1a137015, all 120 rows",
+    "evidence": "5460 words lengths 1..6, 16380 arm-word cases, 1020 DP/brute agreements. Fixed architecture, complete replacement profiles, Hamming batch edits, once-only normalization 0/3/3. Greedy suboptimal counts independent/rigid/parameterized 0/734/234, max regret 0/4/1; reset-to-baseline estimate overcounts 1306/2326/866 and undercounts 3559/2389/4003. Parameterized contains rigid configuration set with same eligibility and distance, weakly dominates offline rigid, strict 3890/5460. Unique total winners 5194/0/24, 242 ties, not a real probability distribution. Same-profile different next-profile minimum-distance witnesses 0/23/8; e.g. two old-profile configs cost 3 vs 4 to common. Exploratory post-run examples: common,common,old,old totals 8/9/9 vs common,old,common,old totals 16/15/15 with identical counts. No new native source execution.",
+    "limits": "Derived model, not actual time or edit labor; repeated identical profile is not another new common change; no independent observed demand sequence, intermediate source edit safety, architecture switching, complete configuration-space proof or human comparison. Built-in parameter flexibility and normalization proxy underprice actual complexity. Classical shortest-path DP and observation quotient counterexample, not new theorem. C2 remains HYPOTHESIS, C5 BLOCKED, LAW-R2 HOLD.",
+    "next": "Stop repeating finite policy words. Test actual independently documented requirement sequence and matched source alternatives with measured transition/maintenance effort or explicit unidentifiability. Retain state distinctions only when they affect future permitted repair cost, and compare classical weighted bisimulation/state aggregation."
   }
 }
