@@ -568,5 +568,70 @@
     "evidence": "5460 words lengths 1..6, 16380 arm-word cases, 1020 DP/brute agreements. Fixed architecture, complete replacement profiles, Hamming batch edits, once-only normalization 0/3/3. Greedy suboptimal counts independent/rigid/parameterized 0/734/234, max regret 0/4/1; reset-to-baseline estimate overcounts 1306/2326/866 and undercounts 3559/2389/4003. Parameterized contains rigid configuration set with same eligibility and distance, weakly dominates offline rigid, strict 3890/5460. Unique total winners 5194/0/24, 242 ties, not a real probability distribution. Same-profile different next-profile minimum-distance witnesses 0/23/8; e.g. two old-profile configs cost 3 vs 4 to common. Exploratory post-run examples: common,common,old,old totals 8/9/9 vs common,old,common,old totals 16/15/15 with identical counts. No new native source execution.",
     "limits": "Derived model, not actual time or edit labor; repeated identical profile is not another new common change; no independent observed demand sequence, intermediate source edit safety, architecture switching, complete configuration-space proof or human comparison. Built-in parameter flexibility and normalization proxy underprice actual complexity. Classical shortest-path DP and observation quotient counterexample, not new theorem. C2 remains HYPOTHESIS, C5 BLOCKED, LAW-R2 HOLD.",
     "next": "Stop repeating finite policy words. Test actual independently documented requirement sequence and matched source alternatives with measured transition/maintenance effort or explicit unidentifiability. Retain state distinctions only when they affect future permitted repair cost, and compare classical weighted bisimulation/state aggregation."
+  },
+  "intent_boundary_micro_20261211": {
+    "status": "SCOPED_NATIVE_INTENT_AND_POLICY_BOUNDARY",
+    "claim_ids": [
+      "C1",
+      "C3",
+      "C4"
+    ],
+    "related_hypothesis": "C2: explicit intent interface versus shared global policy; no measured cost reversal",
+    "preseal": "dd8b5e30472498a0be99bf08e3546173fc4f8412",
+    "implementation": "6c6a17083068056b35f84ee93c17db9c56e6f42b",
+    "receipt": "db857a049821aed6419d8addec207520a6077600",
+    "sources": [
+      "https://github.com/python/cpython/issues/121347",
+      "https://github.com/python/cpython/issues/82805",
+      "https://github.com/python/cpython/issues/100157",
+      "https://github.com/python/cpython/issues/142005",
+      "https://github.com/python/cpython/pull/118952",
+      "https://github.com/python/cpython/pull/144450",
+      "https://github.com/python/cpython/pull/144564"
+    ],
+    "evidence": "Native Python 3.13.5 PurePosixPath, authored subset equivalent to inspected 3.14 lexical methods on 12 paths. 36 rows, separate protected/append passes baseline 12/3, whitespace heuristic 6/7, explicit append 12/12; no prespecified assertion failure. Identical path and .pdf require Mr.pdf versus Mr. Smith resume for review.pdf for two intents. Explicit arm changes caller information and requires 12 new-operation calls; no equal-interface superiority. Actual PR #118952 changes five files: generic _abc parser splitext interface and delegated suffix/stem/suffixes, separate optimized _local methods, validation, test changes including with_stem, docs and NEWS. Later #140490 reports missing stem version notice, #144450/#144564 docs-only equivalent patches. #100157 duplicate and #142005 closed duplicate, #121347 open alternative proposals; not independent enacted policy sequence.",
+    "limits": "Source-informed retrospective test, no whole CPython 3.14 execution, no filesystem, arbitrary suffixes, complete grammar or latency/labor. Authored protected counterfactuals; no accepted add_suffix API inferred. Same-input intent collision is classical. One original implementation commit already existed before analysis; preseal before authored trial, not blind historical prediction.",
+    "prior_art": "Zimmermann et al. (2005), DOI 10.1109/TSE.2005.72, held 17-page publication selected §§2,5,7.1–7.5,7.8. ROSE ranks historical cochanges with support/confidence; uses training transactions completed before query transaction. Top-3 hit metric conditional on recommendations; feedback separate. Future evaluation must separate prediction of actual edits, contract necessity and intervention cost; observed cochange is not a necessity label."
+  },
+  "priority_reassessment_20261211": {
+    "status": "ITERATIVE_PRIORITIZATION_EXECUTED_NO_PROMOTION",
+    "scores_are": "Judgment estimates, not measured probabilities; initial five candidates frozen in preseal, additional axes scored during review.",
+    "reviews": [
+      {
+        "basis": "previous policy sequence receipt and issue search",
+        "scores": {
+          "actual_issue_sequence": 0.94,
+          "explicit_operation_vs_global_policy": 0.91,
+          "weighted_state_aggregation": 0.65,
+          "human_trial_activation": 0.41,
+          "more_synthetic_words": 0.08
+        },
+        "selected": "actual CPython request triage and explicit operation comparison"
+      },
+      {
+        "basis": "36 native rows and intent collision",
+        "scores": {
+          "actual_issue_sequence": 0.96,
+          "explicit_operation_vs_global_policy": 0.45,
+          "caller_intent_authority": 0.89,
+          "classical_change_impact_rival": 0.93,
+          "more_synthetic_words": 0.05
+        },
+        "selected": "inspect actual upstream PR and held ROSE methods"
+      },
+      {
+        "basis": "PR #118952 and docs follow-up, ROSE temporally separated evaluation",
+        "scores": {
+          "independent_contract_necessity_vs_cochange": 0.97,
+          "actual_change_history_with_cost": 0.94,
+          "caller_intent_authority": 0.86,
+          "weighted_state_aggregation": 0.61,
+          "human_trial_activation": 0.39,
+          "repeat_pathlib_grid": 0.04
+        },
+        "selected_next": "Outcome-blind candidate census, temporal split, same artifact granularity and available information; contrast historical cochange with source-based contractual impact and hybrid. Separate observed edits from independently adjudicated necessity and from intervention cost; no C5 activation."
+      }
+    ],
+    "decision": "Keep scope refinements, stop same-example expansion. The four inspected CPython reports do not provide an independent accepted demand sequence. No actual benchmark against ROSE or new human study. C1/C3/C4 SCOPED, C2 HYPOTHESIS, C5 BLOCKED, LAW-R2 HOLD."
   }
 }
