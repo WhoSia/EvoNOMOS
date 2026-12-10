@@ -1,0 +1,23 @@
+{
+  "schema": "evonomos.policy_boundary_micro.preseal.v1",
+  "date": "2026-12-11",
+  "scope": "Retrospective CPython pathlib issue, native Python 3.13.5 base class with authored subclasses; not original 3.14 module replay or full compatibility. Return from information-only track to modularity/change independence.",
+  "claims": [
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+  ],
+  "sources": [
+    "https://github.com/python/cpython/issues/82805",
+    "https://github.com/python/cpython/issues/140490",
+    "https://docs.python.org/3.14/library/pathlib.html",
+    "https://github.com/python/cpython/blob/v3.14.0/Lib/pathlib/__init__.py"
+  ],
+  "question": "Does common policy extraction reduce change cost while imposing divergent contract costs, and does a parameterized classical rival remove that apparent tradeoff?",
+  "domain": "PurePosixPath inputs 'a','b','.' alphabet lengths 1..5 plus '/','dir/library.','dir/foo.tar.','dir/.profile','dir/.profile.txt'; no file IO. Probe suffix, stem, suffixes, with_suffix('.txt'), with_suffix(''), with_suffix('.'); ValueError classified. Old observer native installed Python. New reference uses posixpath.splitext plus independently computed suffix list and new suffix argument validation. Only these probes, not full 3.14.",
+  "arms": "Independent native predicates; rigid shared split decision with no per-call policy parameter; parameterized shared split with default policy and per-consumer explicit override. All start at old behavior, shared base normalization separately counts helper addition and two consumer replacements (3 declared sites), independent 0. Shared helper must implement both old and new policy only in parameterized arm; rigid helper has single policy, may split by consumer redirect to existing native old or new predicate in subclass (count extra policy definition if not present). Count changed named policy sites, not LOC/time. Keep suffixes and suffix argument validation as independent policy sites in all arms.",
+  "demands": "Common observed 3.14 suffix family change (suffix, stem, suffixes, validation). Divergent authored protection: new suffix only, retain all other old observations; separately new stem including downstream with_suffix behavior while suffix remains old; validation and suffixes old. Enumerate configurations with explicit policy states; independent 4 boolean sites, rigid common default + old consumer overrides (only old override permitted, so divergent requires default flip+override), parameterized default + explicit old/new overrides. Minimum sites from old baseline, tie break none, report full lifecycle including normalization. Compare exact observer to reference for all declared cases. Classical parameterized rival expected to match or beat rigid divergent and share common advantage; no general law.",
+  "predictions": "Baseline all match native old; common independent min4, rigid and parameterized min3; suffix-only and stem-only independent min1, rigid min2, parameterized min1. Including normalization independent 4 vs shared 6 common, independent1 vs rigid5 vs parameterized4 divergent. No claim shared necessarily worse or parameterization free: additional behavior built into baseline not charged beyond named sites. Predeclare oracle comparisons, all failure rows retained; any discrepancy report. No labor or C5 promotion.",
+  "stop": "One micro test and macro portfolio recenter; next independent real demand/maintainer cohort and actual architecture alternative, no timezone expansion unless needed."
+}
