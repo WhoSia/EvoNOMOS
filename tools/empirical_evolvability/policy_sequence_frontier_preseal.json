@@ -1,0 +1,23 @@
+{
+  "schema": "evonomos.policy_sequence_frontier.preseal.v1",
+  "date": "2026-12-11",
+  "scope": "Secondary exact analysis of existing native pathlib observer receipt, not new native source execution or real future-demand sequence. Authored exhaustive words.",
+  "source": {
+    "commit": "07f2a4b856d8532314d2bdfda8fd02e095ccb35d",
+    "blob": "6eb00fa3e0e3f23ef76713bc1a4cbc6679b620bd",
+    "stdout_sha256": "f416df275dc95a50fc06a7e3ecc3a453704b93255d4baca334add105fc051b27",
+    "n": 368,
+    "rows": 120
+  },
+  "model": "Each arm's prior candidate configs and baseline frozen. Old eligible iff baseline_matches==368, other demands iff matches[label].n==368. Sequence letters old/common/suffix_only/stem_only are complete replacement profiles (not cumulative independent requirements). Hamming cost between configurations, simultaneous batch edit at release boundary; no intermediate source safety proof. Normalization costs independent=0 rigid=3 parameterized=3 once. Fixed architecture per sequence; optional ex ante choice among arms, not midstream switching. No claim of human labor or comparable total architecture complexity.",
+  "method": "Enumerate all nonempty words length<=6 over four profiles (5460). Offline exact DP and independently exhaustive path enumeration for lengths<=4 (340 words), verify same optimum. Online nearest eligible state using lex order with None encoded -1; also compute min/max cost over all equally nearest tie choices, no future access for fixed deterministic greedy. Record max regret, exact witnesses, comparison counts, initial normalization included/excluded, all source receipt rows consumed. Compare additive reset-to-baseline proxy sum of single demand minima with actual sequential DP; report counterexamples in both directions if any. Test repeated identical profiles have no incremental cost after first. Compare rigid configs embedded in parameterized configs with same observables and same Hamming distance; if embedding verified, offline parameterized weakly dominates rigid under stipulated equal normalization; no superiority over general parameterization or MTS DP. Identify any pair of same-profile configurations with different minimal cost to a next profile as a counterexample to quotient by current observations alone (within finite candidate set).",
+  "predictions": [
+    "Independent has one eligible config per profile, so greedy equals DP.",
+    "All repetitions of one profile cost the same as one transition from baseline.",
+    "At least one additive reset proxy mismatch (common repeated).",
+    "Rigid subset in parameterized yields no higher offline parameterized cost, provided native receipt confirms inclusion and profile agreement.",
+    "Greedy gap and quotient collision existence are exploratory; report zero if absent."
+  ],
+  "falsifier": "Source hash/count mismatch, DP/brute mismatch, violated repetition or conditional embedding implication; retain actual output and fail closed. No C5 promotion.",
+  "stop": "One exact sequence study; avoid toy sequence sweeps beyond bound. Future real demand and stagewise permissions require independent new evidence."
+}
