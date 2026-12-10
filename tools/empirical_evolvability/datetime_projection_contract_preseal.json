@@ -1,0 +1,36 @@
+{
+  "schema": "evonomos.datetime_projection_contract.preseal.v1",
+  "date": "2026-12-11",
+  "scope": "Retrospective external issue, source branch inspected, native Python datetime/zoneinfo semantic transfer, not full LangGraph checkpoint replay (langgraph and ormsgpack unavailable).",
+  "claims": [
+    "C1",
+    "C3",
+    "C4"
+  ],
+  "related": "C2 nonnested preservation capabilities, encoded bytes only, not lifecycle costs",
+  "source": {
+    "issue": "https://github.com/langchain-ai/langgraph/issues/8826",
+    "reported": "2026-09-05",
+    "ref": "81bf17b23",
+    "path": "libs/checkpoint/langgraph/checkpoint/serde/jsonplus.py",
+    "blob": "abd03f1ca8448dcc80793c5f8cd41539f85fbd32",
+    "observed": "datetime isoformat/fromisoformat loses named zone and fold; issue supplies spring/fall examples and proposed fix",
+    "standards": [
+      "https://peps.python.org/pep-0495/",
+      "https://www.rfc-editor.org/rfc/rfc9557.html"
+    ]
+  },
+  "arms": [
+    "iso_offset",
+    "wall_zone_default",
+    "utc_zone",
+    "iso_offset_zone",
+    "wall_zone_fold"
+  ],
+  "contexts": "Source exact NY 2026-03-07 09:00 and 2026-11-01 01:30 fold=1, corresponding fold=0; NY vs Toronto same instant; Lord Howe 2025-04-06 01:45 both folds; Kathmandu 2025-01-15 noon; UTC and London 2025-01-15 noon. Boundary controls NY nonexistent 2026-03-08 02:30 both folds and ordinary NY 2026-03-07 09:00 fold=1. First ten are valid canonical, last three noncanonical per roundtrip; validate at runtime.",
+  "contract": "independent clauses exact UTC instant, original wall fields, named zone, fold, and next local day (add one day before converting to UTC). Canonical named-zone values only for core; noncanonical preserved separately if stronger exact object-state contract. Same fixed local TZif files; no version-change promise. Canonical JSON UTF8 payload bytes, not LangGraph wire bytes.",
+  "predictions": "Core: all offset and UTC/offset+zone variants preserve instant; wall+zone default loses later fold instant. Offset-only loses named zone and spring day arithmetic; wall+zone default preserves zone and spring day arithmetic. UTC+zone and offset+zone and wall+zone+fold satisfy all core clauses. Offset-only and wall+zone are nonnested: spring arithmetic vs fold instant. Boundary: UTC+zone and offset+zone preserve instant but cannot reconstruct nonexistent wall or redundant fold flag via instant-to-zone mapping; wall+zone+fold retains exact state and next-day arithmetic with same rules. Same ISO payload for NY/Toronto or UTC/London when wall/offset equal, wall+zone collision across fold. No ordering of size predicted; report actual bytes and exact checks.",
+  "method": "Python standard library only; run native, record zoneinfo TZPATH and each used TZif SHA256, system tzdb version, per-case source and decoded state/bytes and mismatch details. No source module execution claim. No arbitrary tzinfo subclasses, no fixed-offset/naive compatibility claim, no RFC full parser, no rule changes. Preserve failures and no promotion.",
+  "falsifier": "Core valid classification, named zone or exact UTC/next-day/field assertion mismatch with predictions, missing collision, boundary exact-state retention mismatch; no guarantee for invalid wall times as real instants. Report all discrepancies.",
+  "stop": "One independently sourced contract transfer with nonnested profiles plus adversarial boundary; no more toy expansion, no C5 promotion."
+}
