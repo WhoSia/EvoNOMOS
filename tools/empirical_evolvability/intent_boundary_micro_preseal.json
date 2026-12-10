@@ -1,0 +1,44 @@
+{
+  "schema": "evonomos.intent_boundary_micro.preseal.v1",
+  "date": "2026-12-11",
+  "scope": "Source-guided retrospective CPython requirement comparison, native Python 3.13.5 PurePosixPath plus authored source-equivalent 3.14 lexical methods; not full CPython 3.14 replay or accepted API proposal.",
+  "priority_before": {
+    "actual_issue_sequence": 0.94,
+    "explicit_operation_vs_global_policy": 0.91,
+    "weighted_state_aggregation": 0.65,
+    "human_trial_activation": 0.41,
+    "more_synthetic_words": 0.08
+  },
+  "sources": [
+    {
+      "issue": "https://github.com/python/cpython/issues/82805",
+      "status": "accepted trailing-dot policy, common semantic change"
+    },
+    {
+      "issue": "https://github.com/python/cpython/issues/100157",
+      "status": "duplicate demand, not independent sample"
+    },
+    {
+      "issue": "https://github.com/python/cpython/issues/121347",
+      "status": "open report; reporter proposes add_suffix, heuristic or documentation; no accepted behavior inferred"
+    },
+    {
+      "issue": "https://github.com/python/cpython/issues/142005",
+      "status": "closed duplicate; extension-only proposal not accepted behavior"
+    },
+    {
+      "source": "https://github.com/python/cpython/blob/v3.14.0/Lib/pathlib/__init__.py",
+      "blob": "12cf9f579cb32d3a1f0ac85924a028f8fadf2cdc"
+    }
+  ],
+  "question": "Does explicit client intent allow append without changing protected lexical replacement semantics? Does global whitespace policy collide with existing valid suffix semantics? Is the apparent advantage due to extra information/authority rather than a stronger algorithm?",
+  "domain": "PurePosixPath filenames only. Fixed 12 paths: 'Mr. Smith resume for review','report. draft','archive.tar.gz','library.','.profile','file','a.b c','a.b c.d','a. b.c','dir/Mr. Smith resume for review','dir/.png','dir/name with spaces.txt'. Test suffix, stem, suffixes, with_suffix('.pdf'), with_stem('renamed') using authored equivalent 3.14 baseline; old native 3.13 observed separately. Append contract for each path equals with_name(name+'.pdf'); lexical replace contract equals baseline with_suffix; protected observers include suffix/stem/suffixes/with_stem. Independent baseline oracle uses posixpath.splitext plus suffixes split and native with_name. No IO.",
+  "arms": [
+    "baseline lexical replace reused for append (negative control)",
+    "global heuristic: treat any last lexical suffix containing whitespace as no suffix, propagate to stem, suffixes filtered as declared, existing with_suffix and with_stem use adjusted fields",
+    "explicit append operation plus unchanged baseline (classical rival)"
+  ],
+  "predictions": "Baseline fails append wherever lexical suffix exists, preserves all protected observers. Global heuristic satisfies report-specific append on Mr. Smith paths but changes protected replacement and lexical observers on whitespace suffix; does not universally append. Explicit append preserves all protected observers and achieves append on all 12. Identical path and target suffix with different required append vs replace outcome exists, so a single deterministic operation without an intent signal cannot implement both exact contracts on that input. The explicit operation adds API information and requires caller changes/authorization; if caller is frozen to old with_suffix signature and call, it cannot repair its misunderstood intent without changing behavior for the other intent. No claim on all OS conventions or actual API adoption.",
+  "method": "Run all 36 arm/path observations with separate protected and append predicates; capture exact source-derived method comparison against independent oracle, native old values and actual outputs. Count calls requiring new operation, not labor. Verify issue examples and new/old trailing dot behavior; negative control extension-only dotfile remains no suffix. Record commands, exit, streams, hashes. Preserve mismatches.",
+  "stop": "One micro experiment, then re-rank priorities. No further pathlib grid expansion, no C5 promotion; user request multiple internal priority reviews without background work."
+}
