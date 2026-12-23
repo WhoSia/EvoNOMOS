@@ -1,0 +1,227 @@
+{
+  "query": "repo:python/cpython is:issue pathlib in:title created:2025-01-01..2025-12-31",
+  "sort": "created asc",
+  "collected": "2026-12-23",
+  "status": "retrospective exploration; title-only frame, search payload has mutable issue bodies and state, NOT blinded",
+  "split": "2025-07-01",
+  "known_contaminated": [
+    140490,
+    142005,
+    140952,
+    140672,
+    128520,
+    132322
+  ],
+  "issues": [
+    {
+      "id": 128520,
+      "url": "https://github.com/python/cpython/issues/128520",
+      "title": "Make pathlib ABCs usable by zipfile.Path",
+      "created_at": "2025-01-05T17:42:33Z"
+    },
+    {
+      "id": 129391,
+      "url": "https://github.com/python/cpython/issues/129391",
+      "title": "Regression in pathlib.resolve() in Python 3.13.1",
+      "created_at": "2025-01-28T09:15:31Z"
+    },
+    {
+      "id": 129835,
+      "url": "https://github.com/python/cpython/issues/129835",
+      "title": "pathlib ABCs: `ReadablePath.glob('')` doesn't add trailing slash",
+      "created_at": "2025-02-08T02:58:32Z"
+    },
+    {
+      "id": 129871,
+      "url": "https://github.com/python/cpython/issues/129871",
+      "title": "Pathlib.iterdir semantics change dramatically under Python 3.13",
+      "created_at": "2025-02-08T22:09:04Z"
+    },
+    {
+      "id": 130608,
+      "url": "https://github.com/python/cpython/issues/130608",
+      "title": "Remove `dirs_exist_ok` argument from `pathlib.Path.copy()`",
+      "created_at": "2025-02-26T21:18:37Z"
+    },
+    {
+      "id": 130614,
+      "url": "https://github.com/python/cpython/issues/130614",
+      "title": "Parametrize tests for `pathlib.Path.copy()`",
+      "created_at": "2025-02-26T21:56:05Z"
+    },
+    {
+      "id": 130798,
+      "url": "https://github.com/python/cpython/issues/130798",
+      "title": "Type hints for `pathlib.types`",
+      "created_at": "2025-03-03T18:11:13Z"
+    },
+    {
+      "id": 130889,
+      "url": "https://github.com/python/cpython/issues/130889",
+      "title": "Path concatenation in pathlib do not allow for leading slash",
+      "created_at": "2025-03-05T18:34:17Z"
+    },
+    {
+      "id": 131262,
+      "url": "https://github.com/python/cpython/issues/131262",
+      "title": "Use Windows `IFileOperation` to implement copying/moving/deleting in pathlib",
+      "created_at": "2025-03-14T21:55:53Z"
+    },
+    {
+      "id": 131314,
+      "url": "https://github.com/python/cpython/issues/131314",
+      "title": "`pathlib.(r)glob` cannot correctly search files with a ampersand(`&`) between `[` and `]`",
+      "created_at": "2025-03-16T02:32:48Z"
+    },
+    {
+      "id": 132322,
+      "url": "https://github.com/python/cpython/issues/132322",
+      "title": "shutil: Inconsistent return types when using pathlib",
+      "created_at": "2025-04-09T15:33:00Z"
+    },
+    {
+      "id": 132356,
+      "url": "https://github.com/python/cpython/issues/132356",
+      "title": "test_pathlib - test_group_no_follow_symlinks resolves group name from uid rather than gid",
+      "created_at": "2025-04-10T11:44:44Z"
+    },
+    {
+      "id": 132566,
+      "url": "https://github.com/python/cpython/issues/132566",
+      "title": "`pathlib.Path.move()` consumes too much disk space",
+      "created_at": "2025-04-15T19:11:07Z"
+    },
+    {
+      "id": 133286,
+      "url": "https://github.com/python/cpython/issues/133286",
+      "title": "Incomplete pathlib Pattern Language (\"seq\" undefined)",
+      "created_at": "2025-05-02T09:34:40Z"
+    },
+    {
+      "id": 133789,
+      "url": "https://github.com/python/cpython/issues/133789",
+      "title": "Pickled files with pathlib.Path cannot be loaded in py >= 3.13",
+      "created_at": "2025-05-09T21:04:12Z"
+    },
+    {
+      "id": 133875,
+      "url": "https://github.com/python/cpython/issues/133875",
+      "title": "Remove deprecated `is_reserved` from `pathlib`",
+      "created_at": "2025-05-11T08:35:56Z"
+    },
+    {
+      "id": 136059,
+      "url": "https://github.com/python/cpython/issues/136059",
+      "title": "pathlib: Path.iterdir() is surprisingly not streaming",
+      "created_at": "2025-06-28T08:07:24Z"
+    },
+    {
+      "id": 138047,
+      "url": "https://github.com/python/cpython/issues/138047",
+      "title": "Add kw argument `parents` to `pathlib.Path.touch`",
+      "created_at": "2025-08-22T09:10:47Z"
+    },
+    {
+      "id": 138407,
+      "url": "https://github.com/python/cpython/issues/138407",
+      "title": "Performance regression of pathlib.Path hashing",
+      "created_at": "2025-09-02T20:29:46Z"
+    },
+    {
+      "id": 138655,
+      "url": "https://github.com/python/cpython/issues/138655",
+      "title": "Use `cached_property` for pathlib.Path instead of cache data in `property`",
+      "created_at": "2025-09-08T13:36:49Z"
+    },
+    {
+      "id": 139001,
+      "url": "https://github.com/python/cpython/issues/139001",
+      "title": "Race condition in `pathlib` on `3.14t`",
+      "created_at": "2025-09-16T19:27:11Z"
+    },
+    {
+      "id": 139134,
+      "url": "https://github.com/python/cpython/issues/139134",
+      "title": "Fix pathlib.Path.copy() Windows privilege errors with copyfile2 fallback",
+      "created_at": "2025-09-18T16:23:45Z"
+    },
+    {
+      "id": 139174,
+      "url": "https://github.com/python/cpython/issues/139174",
+      "title": "Expose file size, mode, etc from `pathlib.Path.info`",
+      "created_at": "2025-09-20T02:37:34Z"
+    },
+    {
+      "id": 139282,
+      "url": "https://github.com/python/cpython/issues/139282",
+      "title": "Consolidate `pathlib.PurePath.match()` and `full_match()`",
+      "created_at": "2025-09-24T04:03:50Z"
+    },
+    {
+      "id": 139361,
+      "url": "https://github.com/python/cpython/issues/139361",
+      "title": "pathlib gets imported as a namespace",
+      "created_at": "2025-09-26T14:59:30Z"
+    },
+    {
+      "id": 140127,
+      "url": "https://github.com/python/cpython/issues/140127",
+      "title": "Add `pathlib.Path.metadata()` and soft-deprecate `info`",
+      "created_at": "2025-10-14T17:44:50Z"
+    },
+    {
+      "id": 140490,
+      "url": "https://github.com/python/cpython/issues/140490",
+      "title": "pathlib.PurePath.stem has a unlisted Python 3.14 change",
+      "created_at": "2025-10-23T01:26:48Z"
+    },
+    {
+      "id": 140672,
+      "url": "https://github.com/python/cpython/issues/140672",
+      "title": "sys.path does not understand pathlib Path objects",
+      "created_at": "2025-10-27T13:29:46Z"
+    },
+    {
+      "id": 140952,
+      "url": "https://github.com/python/cpython/issues/140952",
+      "title": "`wave.open` does not work with `pathlib.Path` files",
+      "created_at": "2025-11-03T15:47:56Z"
+    },
+    {
+      "id": 140971,
+      "url": "https://github.com/python/cpython/issues/140971",
+      "title": "unexpected behavior of pathlib with empty string",
+      "created_at": "2025-11-03T23:51:49Z"
+    },
+    {
+      "id": 142005,
+      "url": "https://github.com/python/cpython/issues/142005",
+      "title": "pathlib: Filenames consisting only of an extension (\".txt\", \".png\") are treated as having no suffix",
+      "created_at": "2025-11-27T07:58:35Z"
+    },
+    {
+      "id": 142290,
+      "url": "https://github.com/python/cpython/issues/142290",
+      "title": "Docstring for pathlib.Path.walk isn't very helpful",
+      "created_at": "2025-12-05T12:54:11Z"
+    },
+    {
+      "id": 142916,
+      "url": "https://github.com/python/cpython/issues/142916",
+      "title": "`pathlib.Path.mkdir()` raises `FileExistsError` for non-existent path due to TOCTOU race condition",
+      "created_at": "2025-12-18T03:19:19Z"
+    },
+    {
+      "id": 142972,
+      "url": "https://github.com/python/cpython/issues/142972",
+      "title": "`pathlib.path.rglob` no longer returns sorted files starting at `3.12`",
+      "created_at": "2025-12-19T08:55:22Z"
+    },
+    {
+      "id": 143052,
+      "url": "https://github.com/python/cpython/issues/143052",
+      "title": "Support `exist_ok` for `pathlib`'s `Path.copy_into()`",
+      "created_at": "2025-12-21T20:45:14Z"
+    }
+  ]
+}
