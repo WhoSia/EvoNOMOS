@@ -1,0 +1,14 @@
+Message-history rival on unseen projects. Committed before these four repositories are cloned or scored.
+Question: when the commit subject names none of the changed files, does retrieval over past commit subjects (M)
+beat history frequency (F) and subject-to-path words (L)?
+Claim context: C2 (hypothesis); no gate promotion whatever the result.
+Projects: django/django, scrapy/scrapy, sqlalchemy/sqlalchemy, matplotlib/matplotlib.
+Cutoff, window, candidates, eligibility, query cleaning, F, L, H and metric: exactly as ../run.py.
+M: the 50 past non-merge commits (before cutoff, touching 1..20 candidates) most similar to the query by
+IDF-weighted cosine of subject words; each file scores the sum of similarities of those commits that touched it.
+Primary stratum: cases whose query shares no word with any gold file stem. All cases are also reported.
+Falsifier / decision: M "adds beyond names and frequency" only if recall3(M) > max(recall3(F), recall3(L)) in the
+primary stratum in all four projects (one-sided sign p=1/16). Otherwise rejected. No tuning after the first run.
+Also reported, not decisive: paired M minus best-of(F,L) with 2000-resample bootstrap 95% interval, seed 1.
+Limits: subjects are written with the fix; changed files are not necessary files; renames are not followed.
+The script was smoke-tested only on sphinx, which had already been scored.
