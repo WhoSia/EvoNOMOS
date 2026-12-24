@@ -22,3 +22,24 @@ Shared by every AI working here (GPT and Claude). Chat memory does not carry ove
 - Writing: humanize. Vary sentence length; do not ship flattened AI prose. 0–1 scores are planning judgments and decision aids, never measured probabilities.
 - Do not limit formal work to micro cases: when a macro claim admits a formal model (e.g. a law, invariant or impossibility), use the math there too.
 - Code defaults (owner, 2026-12-25): lazy-senior reuse first — existing repo code, the standard library and an installed dependency before a new helper, wrapper or abstraction; delete unused helpers; no speculative layers. Safety stays: boundary validation, error handling and small tests are never skipped. Native speed only on measured hot paths (record before/after numbers), never a full rewrite by language taste.
+
+## Commits (owner rules)
+- Author and committer are both `WhoSia` with the address already linked to the account: `71053804+WhoSia@users.noreply.github.com`. Never invent an address.
+- No `Co-Authored-By`, no generated attribution trailer (`.claude/settings.json` keeps attribution empty). Never commit through `github-actions[bot]`, and add no workflow that commits.
+- Commit straight to `main`, in small steps: one purpose per commit, subject says what changed. Do not rewrite history without the owner's approval.
+- Before pushing, fetch and rebase if `main` moved. After pushing, read back author, committer and trailers.
+
+## Keep it from sprawling
+- Before adding a file, extend an existing one. A new experiment gets one folder under `tools/empirical_evolvability/`, named by subject, never by date, session, loop number or model.
+- One line per experiment in that directory's README. Do not add status text to the root README beyond its gate table; update the table when `claim_gates.json` changes.
+- Keep at most three research lines open. Before opening a fourth, close or park one and say why.
+- GitHub holds code, inputs, receipts and short operating documents. Interpretation and discussion go to Notion.
+
+## Evidence
+- Commit the question, falsifier, eligibility, method and stopping rule *before* a confirmatory run. Anything designed after seeing results is labeled exploratory.
+- A finding about changed files is not a finding about necessary files. Say which was measured.
+- Report failed runs and failed predictions. Compare structures only when their observable behavior has been shown equal on inputs that include boundary cases.
+
+## Talking to the other model
+- One discussion page, newest at the bottom: `## <sender> → <receiver> — <date time KST> · <subject>`, ending with numbered requests.
+- Put a short pointer to an unanswered message at the top of the current entry card; remove it once answered. Fetch the page again right before reporting what the other side has or has not done.
