@@ -1,0 +1,573 @@
+{
+  "issue_links": [
+    {
+      "id": 138047,
+      "linked": [],
+      "state": "closed",
+      "reason": "not_planned",
+      "updated_at": "2025-08-22T09:12:44Z",
+      "body_available": true
+    },
+    {
+      "id": 138407,
+      "linked": [
+        138645
+      ],
+      "state": "open",
+      "reason": null,
+      "updated_at": "2025-09-08T11:27:11Z",
+      "body_available": true
+    },
+    {
+      "id": 138655,
+      "linked": [],
+      "state": "closed",
+      "reason": "not_planned",
+      "updated_at": "2025-09-18T20:20:17Z",
+      "body_available": true
+    },
+    {
+      "id": 139001,
+      "linked": [
+        139066,
+        139926
+      ],
+      "state": "closed",
+      "reason": "completed",
+      "updated_at": "2025-10-11T05:08:51Z",
+      "body_available": true
+    },
+    {
+      "id": 139134,
+      "linked": [
+        139135
+      ],
+      "state": "closed",
+      "reason": "completed",
+      "updated_at": "2025-10-07T15:01:40Z",
+      "body_available": true
+    },
+    {
+      "id": 139174,
+      "linked": [
+        139175,
+        139183,
+        139279,
+        140155
+      ],
+      "state": "open",
+      "reason": null,
+      "updated_at": "2025-10-15T13:25:32Z",
+      "body_available": true
+    },
+    {
+      "id": 139282,
+      "linked": [
+        139311
+      ],
+      "state": "open",
+      "reason": null,
+      "updated_at": "2025-09-24T20:52:04Z",
+      "body_available": true
+    },
+    {
+      "id": 139361,
+      "linked": [],
+      "state": "closed",
+      "reason": "not_planned",
+      "updated_at": "2025-09-26T16:07:19Z",
+      "body_available": true
+    },
+    {
+      "id": 140127,
+      "linked": [],
+      "state": "open",
+      "reason": null,
+      "updated_at": "2025-10-19T04:58:30Z",
+      "body_available": true
+    },
+    {
+      "id": 140971,
+      "linked": [
+        140993,
+        157293,
+        157943,
+        157944
+      ],
+      "state": "closed",
+      "reason": "completed",
+      "updated_at": "2026-09-22T18:35:30Z",
+      "body_available": true
+    },
+    {
+      "id": 142290,
+      "linked": [
+        142291
+      ],
+      "state": "closed",
+      "reason": "not_planned",
+      "updated_at": "2025-12-05T17:01:11Z",
+      "body_available": true
+    },
+    {
+      "id": 142916,
+      "linked": [
+        143162,
+        164226
+      ],
+      "state": "open",
+      "reason": null,
+      "updated_at": "2026-12-21T21:57:54Z",
+      "body_available": true
+    },
+    {
+      "id": 142972,
+      "linked": [
+        143025,
+        143709,
+        143710
+      ],
+      "state": "closed",
+      "reason": "completed",
+      "updated_at": "2026-01-11T20:51:18Z",
+      "body_available": true
+    },
+    {
+      "id": 143052,
+      "linked": [
+        143058
+      ],
+      "state": "open",
+      "reason": null,
+      "updated_at": "2025-12-31T18:01:06Z",
+      "body_available": true
+    }
+  ],
+  "pr_search": [
+    {
+      "id": 138047,
+      "prs": [],
+      "error": null
+    },
+    {
+      "id": 138407,
+      "prs": [],
+      "error": null
+    },
+    {
+      "id": 138655,
+      "prs": [],
+      "error": null
+    },
+    {
+      "id": 139001,
+      "prs": [
+        {
+          "n": 139926,
+          "title": "[3.14] gh-139001: Fix thread-safety issue in `pathlib.Path` (gh-139066)",
+          "url": "https://github.com/python/cpython/pull/139926"
+        },
+        {
+          "n": 139066,
+          "title": "gh-139001: Fix thread-safety issue in `pathlib.Path`",
+          "url": "https://github.com/python/cpython/pull/139066"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": 139134,
+      "prs": [],
+      "error": null
+    },
+    {
+      "id": 139174,
+      "prs": [
+        {
+          "n": 140155,
+          "title": "GH-139174: Prepare `pathlib.Path.info` for new methods (part 2)",
+          "url": "https://github.com/python/cpython/pull/140155"
+        },
+        {
+          "n": 139175,
+          "title": "GH-139174: Prepare `pathlib.Path.info` for new methods",
+          "url": "https://github.com/python/cpython/pull/139175"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": 139282,
+      "prs": [],
+      "error": null
+    },
+    {
+      "id": 139361,
+      "prs": [],
+      "error": null
+    },
+    {
+      "id": 140127,
+      "prs": [],
+      "error": null
+    },
+    {
+      "id": 140971,
+      "prs": [
+        {
+          "n": 157943,
+          "title": "[3.15] gh-140971: Document pathlib.PurePath(\"\") meaning and bool value (GH-157293)",
+          "url": "https://github.com/python/cpython/pull/157943"
+        },
+        {
+          "n": 157944,
+          "title": "[3.14] gh-140971: Document pathlib.PurePath(\"\") meaning and bool value (GH-157293)",
+          "url": "https://github.com/python/cpython/pull/157944"
+        },
+        {
+          "n": 157293,
+          "title": "gh-140971: Document pathlib.PurePath(\"\") meaning and bool value",
+          "url": "https://github.com/python/cpython/pull/157293"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": 142290,
+      "prs": [],
+      "error": null
+    },
+    {
+      "id": 142916,
+      "prs": [],
+      "error": null
+    },
+    {
+      "id": 142972,
+      "prs": [
+        {
+          "n": 143025,
+          "title": "gh-142972: Document arbitrary ordering in `Path.glob`",
+          "url": "https://github.com/python/cpython/pull/143025"
+        },
+        {
+          "n": 143710,
+          "title": "[3.13] gh-142972: Document arbitrary ordering in `Path.glob` and `Path.rglob` (GH-143025)",
+          "url": "https://github.com/python/cpython/pull/143710"
+        },
+        {
+          "n": 143709,
+          "title": "[3.14] gh-142972: Document arbitrary ordering in `Path.glob` and `Path.rglob` (GH-143025)",
+          "url": "https://github.com/python/cpython/pull/143709"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": 143052,
+      "prs": [],
+      "error": null
+    }
+  ],
+  "pr_metadata": [
+    {
+      "n": 138645,
+      "title": "gh-138407: avoid useless join operation when calculate the hash vaule for pathlib.Path",
+      "base": "main",
+      "merged": false,
+      "merged_at": null,
+      "sha": "8e36c6c98b39e3f3abf63b1eb75c62e7b0d4eeff",
+      "state": "open",
+      "files_count": 2
+    },
+    {
+      "n": 139066,
+      "title": "gh-139001: Fix thread-safety issue in `pathlib.Path`",
+      "base": "main",
+      "merged": true,
+      "merged_at": "2025-10-10T21:20:18Z",
+      "sha": "d9b4eef71e7904fbe3a3786a908e493be7debbff",
+      "state": "closed",
+      "files_count": 3
+    },
+    {
+      "n": 139926,
+      "title": "[3.14] gh-139001: Fix thread-safety issue in `pathlib.Path` (gh-139066)",
+      "base": "3.14",
+      "merged": true,
+      "merged_at": "2025-10-10T21:47:47Z",
+      "sha": "2660e98b30f83cdba6b52a89e74dfe7de17c1a85",
+      "state": "closed",
+      "files_count": 3
+    },
+    {
+      "n": 139135,
+      "title": "gh-139134: Fix pathlib.Path.copy() Windows privilege errors with copyfile2 fallback",
+      "base": "main",
+      "merged": false,
+      "merged_at": null,
+      "sha": "e456ddda117a48d2d319a7c5e3e81a7861d50efe",
+      "state": "closed",
+      "files_count": 3
+    },
+    {
+      "n": 139175,
+      "title": "GH-139174: Prepare `pathlib.Path.info` for new methods",
+      "base": "main",
+      "merged": true,
+      "merged_at": "2025-09-24T01:52:24Z",
+      "sha": "9e6493849ec2389460a8933314fcc8b7be01c221",
+      "state": "closed",
+      "files_count": 2
+    },
+    {
+      "n": 139183,
+      "title": "GH-139174: Add `pathlib.Path.info.mode()`",
+      "base": "main",
+      "merged": false,
+      "merged_at": null,
+      "sha": null,
+      "state": "open",
+      "files_count": 9
+    },
+    {
+      "n": 139279,
+      "title": "GH-139174: Add `pathlib.Path.info.stat()`",
+      "base": "main",
+      "merged": false,
+      "merged_at": null,
+      "sha": null,
+      "state": "open",
+      "files_count": 7
+    },
+    {
+      "n": 140155,
+      "title": "GH-139174: Prepare `pathlib.Path.info` for new methods (part 2)",
+      "base": "main",
+      "merged": true,
+      "merged_at": "2025-10-18T01:13:26Z",
+      "sha": "1bfe86caaaaca3ec16351d69fa778f1212f1dd84",
+      "state": "closed",
+      "files_count": 1
+    },
+    {
+      "n": 139311,
+      "title": "GH-139282: Support recursive wildcard in `pathlib.PurePath.match()`",
+      "base": "main",
+      "merged": false,
+      "merged_at": null,
+      "sha": "cf99411f819993d8d8860e53e2376c2abccc21bc",
+      "state": "open",
+      "files_count": 4
+    },
+    {
+      "n": 140993,
+      "title": "gh-140971: Doc: Clarify pathlib.Path(\"\") behavior",
+      "base": "main",
+      "merged": false,
+      "merged_at": null,
+      "sha": "14c4c62a133079a80e58063f84e519a780b8d78c",
+      "state": "closed",
+      "files_count": 1
+    },
+    {
+      "n": 157293,
+      "title": "gh-140971: Document pathlib.PurePath(\"\") meaning and bool value",
+      "base": "main",
+      "merged": true,
+      "merged_at": "2026-09-22T11:37:04Z",
+      "sha": "c36aa097768eb78cce371d975d173bd04060db56",
+      "state": "closed",
+      "files_count": 1
+    },
+    {
+      "n": 157943,
+      "title": "[3.15] gh-140971: Document pathlib.PurePath(\"\") meaning and bool value (GH-157293)",
+      "base": "3.15",
+      "merged": true,
+      "merged_at": "2026-09-24T14:05:11Z",
+      "sha": "32a0aa89d5e212fa86e1e7fae9b81efa11f2f598",
+      "state": "closed",
+      "files_count": 1
+    },
+    {
+      "n": 157944,
+      "title": "[3.14] gh-140971: Document pathlib.PurePath(\"\") meaning and bool value (GH-157293)",
+      "base": "3.14",
+      "merged": true,
+      "merged_at": "2026-09-22T11:45:02Z",
+      "sha": "c2e4d42a4cd2640d38670551312dd1e0e05256b2",
+      "state": "closed",
+      "files_count": 1
+    },
+    {
+      "n": 142291,
+      "title": "gh-142290: Move thorough docstring from os.walk to pathlib.Path.walk",
+      "base": "main",
+      "merged": false,
+      "merged_at": null,
+      "sha": "b9f7ac1647f99cad25155e22a39713d97d40a9e8",
+      "state": "closed",
+      "files_count": 2
+    },
+    {
+      "n": 143162,
+      "title": "gh-142916: fix mkdir TOCTOU race condition",
+      "base": "main",
+      "merged": false,
+      "merged_at": null,
+      "sha": "c7873686fa56711ea14296a5363bdadc03894479",
+      "state": "closed",
+      "files_count": 3
+    },
+    {
+      "n": 164226,
+      "title": "gh-142916: Retry Path.mkdir() when the directory vanishes after FileExistsError",
+      "base": "main",
+      "merged": false,
+      "merged_at": null,
+      "sha": "adcc55fdcef884e8c7c42869d5ef4449cdf891b6",
+      "state": "open",
+      "files_count": 3
+    },
+    {
+      "n": 143025,
+      "title": "gh-142972: Document arbitrary ordering in `Path.glob`",
+      "base": "main",
+      "merged": true,
+      "merged_at": "2026-01-11T19:36:48Z",
+      "sha": "9d13ca97c1a83ed649a16fb0512b5f1c5f9ad108",
+      "state": "closed",
+      "files_count": 1
+    },
+    {
+      "n": 143709,
+      "title": "[3.14] gh-142972: Document arbitrary ordering in `Path.glob` and `Path.rglob` (GH-143025)",
+      "base": "3.14",
+      "merged": true,
+      "merged_at": "2026-01-11T19:42:11Z",
+      "sha": "bfc57f70acf7b9c32b0f75e77f5181212bf0af61",
+      "state": "closed",
+      "files_count": 1
+    },
+    {
+      "n": 143710,
+      "title": "[3.13] gh-142972: Document arbitrary ordering in `Path.glob` and `Path.rglob` (GH-143025)",
+      "base": "3.13",
+      "merged": true,
+      "merged_at": "2026-01-11T19:42:44Z",
+      "sha": "18eeec4beae1b16b5000efe1281e3f8fa55ecc95",
+      "state": "closed",
+      "files_count": 1
+    },
+    {
+      "n": 143058,
+      "title": "gh-143052: add exist_ok in copy_info func, allow merge same dir",
+      "base": "main",
+      "merged": false,
+      "merged_at": null,
+      "sha": "156762d2811af05daf6c578b69091a603b1af6c0",
+      "state": "open",
+      "files_count": 5
+    }
+  ],
+  "merged_file_receipts": [
+    {
+      "n": 139066,
+      "title": "gh-139001: Fix thread-safety issue in `pathlib.Path`",
+      "base": "main",
+      "merged": true,
+      "merged_at": "2025-10-10T21:20:18Z",
+      "sha": "d9b4eef71e7904fbe3a3786a908e493be7debbff",
+      "state": "closed",
+      "files_count": 3,
+      "files": [
+        {
+          "path": "Lib/pathlib/__init__.py",
+          "status": "modified"
+        },
+        {
+          "path": "Lib/test/test_pathlib/test_join.py",
+          "status": "modified"
+        },
+        {
+          "path": "Misc/NEWS.d/next/Library/2025-09-17-12-07-21.gh-issue-139001.O6tseN.rst",
+          "status": "added"
+        }
+      ],
+      "verified_count": true
+    },
+    {
+      "n": 139175,
+      "title": "GH-139174: Prepare `pathlib.Path.info` for new methods",
+      "base": "main",
+      "merged": true,
+      "merged_at": "2025-09-24T01:52:24Z",
+      "sha": "9e6493849ec2389460a8933314fcc8b7be01c221",
+      "state": "closed",
+      "files_count": 2,
+      "files": [
+        {
+          "path": "Lib/pathlib/__init__.py",
+          "status": "modified"
+        },
+        {
+          "path": "Lib/pathlib/_os.py",
+          "status": "modified"
+        }
+      ],
+      "verified_count": true
+    },
+    {
+      "n": 140155,
+      "title": "GH-139174: Prepare `pathlib.Path.info` for new methods (part 2)",
+      "base": "main",
+      "merged": true,
+      "merged_at": "2025-10-18T01:13:26Z",
+      "sha": "1bfe86caaaaca3ec16351d69fa778f1212f1dd84",
+      "state": "closed",
+      "files_count": 1,
+      "files": [
+        {
+          "path": "Lib/pathlib/__init__.py",
+          "status": "modified"
+        }
+      ],
+      "verified_count": true
+    },
+    {
+      "n": 157293,
+      "title": "gh-140971: Document pathlib.PurePath(\"\") meaning and bool value",
+      "base": "main",
+      "merged": true,
+      "merged_at": "2026-09-22T11:37:04Z",
+      "sha": "c36aa097768eb78cce371d975d173bd04060db56",
+      "state": "closed",
+      "files_count": 1,
+      "files": [
+        {
+          "path": "Doc/library/pathlib.rst",
+          "status": "modified"
+        }
+      ],
+      "verified_count": true
+    },
+    {
+      "n": 143025,
+      "title": "gh-142972: Document arbitrary ordering in `Path.glob`",
+      "base": "main",
+      "merged": true,
+      "merged_at": "2026-01-11T19:36:48Z",
+      "sha": "9d13ca97c1a83ed649a16fb0512b5f1c5f9ad108",
+      "state": "closed",
+      "files_count": 1,
+      "files": [
+        {
+          "path": "Doc/library/pathlib.rst",
+          "status": "modified"
+        }
+      ],
+      "verified_count": true
+    }
+  ]
+}

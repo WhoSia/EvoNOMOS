@@ -1,0 +1,11 @@
+{
+  "claim": "exploratory temporal observed-change localization, not ROSE replication or contract necessity",
+  "frozen_prediction_commit": "6f5e39e94ddab675691cf4e0db6203e88cda93de",
+  "execution": "node rank.mjs input.json; node evaluate.mjs predictions.json outcome_evidence.json",
+  "primary_metric": "macro recall at k=3; report hit, precision and tie-expected recall",
+  "censoring": "no verified linked main merged PR is missing label, not failure; include partial merged issue and doc-only outcomes with scope flags",
+  "retrieval": "PR title search plus issue linked-PR block, then exact PR metadata and file count; not complete linkage",
+  "source_case": "https://github.com/python/cpython/commit/d9b4eef71e7904fbe3a3786a908e493be7debbff",
+  "limits": "title snapshot mutable, historical training path selection favors pathlib, small 4 labeled vs 10 missing, no independence or causal estimate, no generalization; source lexical and definition-name baselines are not semantic contract analysis; tie sensitivity uses uniformly random ordering at cutoff",
+  "execution_exit": 0
+}

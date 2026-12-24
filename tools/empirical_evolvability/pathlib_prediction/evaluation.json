@@ -1,0 +1,991 @@
+{
+  "labels": [
+    {
+      "id": 138047,
+      "merged_prs": [],
+      "actual": [],
+      "censored": true
+    },
+    {
+      "id": 138407,
+      "merged_prs": [],
+      "actual": [],
+      "censored": true
+    },
+    {
+      "id": 138655,
+      "merged_prs": [],
+      "actual": [],
+      "censored": true
+    },
+    {
+      "id": 139001,
+      "merged_prs": [
+        139066
+      ],
+      "actual": [
+        "Lib/pathlib/__init__.py",
+        "Lib/test/test_pathlib/test_join.py"
+      ],
+      "censored": false
+    },
+    {
+      "id": 139134,
+      "merged_prs": [],
+      "actual": [],
+      "censored": true
+    },
+    {
+      "id": 139174,
+      "merged_prs": [
+        139175,
+        140155
+      ],
+      "actual": [
+        "Lib/pathlib/__init__.py",
+        "Lib/pathlib/_os.py"
+      ],
+      "censored": false
+    },
+    {
+      "id": 139282,
+      "merged_prs": [],
+      "actual": [],
+      "censored": true
+    },
+    {
+      "id": 139361,
+      "merged_prs": [],
+      "actual": [],
+      "censored": true
+    },
+    {
+      "id": 140127,
+      "merged_prs": [],
+      "actual": [],
+      "censored": true
+    },
+    {
+      "id": 140971,
+      "merged_prs": [
+        157293
+      ],
+      "actual": [
+        "Doc/library/pathlib.rst"
+      ],
+      "censored": false
+    },
+    {
+      "id": 142290,
+      "merged_prs": [],
+      "actual": [],
+      "censored": true
+    },
+    {
+      "id": 142916,
+      "merged_prs": [],
+      "actual": [],
+      "censored": true
+    },
+    {
+      "id": 142972,
+      "merged_prs": [
+        143025
+      ],
+      "actual": [
+        "Doc/library/pathlib.rst"
+      ],
+      "censored": false
+    },
+    {
+      "id": 143052,
+      "merged_prs": [],
+      "actual": [],
+      "censored": true
+    }
+  ],
+  "rows": [
+    {
+      "id": 139001,
+      "model": "frequency",
+      "k": 1,
+      "hits": 0,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 0,
+      "top": [
+        "Lib/pathlib/_os.py"
+      ]
+    },
+    {
+      "id": 139001,
+      "model": "frequency",
+      "k": 3,
+      "hits": 0,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 0,
+      "top": [
+        "Lib/pathlib/_os.py",
+        "Lib/pathlib/types.py",
+        "Lib/test/test_pathlib/test_pathlib.py"
+      ]
+    },
+    {
+      "id": 139001,
+      "model": "frequency",
+      "k": 5,
+      "hits": 1,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 1,
+      "top": [
+        "Lib/pathlib/_os.py",
+        "Lib/pathlib/types.py",
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Lib/pathlib/__init__.py",
+        "Doc/whatsnew/3.14.rst"
+      ]
+    },
+    {
+      "id": 139001,
+      "model": "history",
+      "k": 1,
+      "hits": 0,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 0.09090909090909091,
+      "top": [
+        "Doc/library/glob.rst"
+      ]
+    },
+    {
+      "id": 139001,
+      "model": "history",
+      "k": 3,
+      "hits": 0,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 0.2727272727272727,
+      "top": [
+        "Doc/library/glob.rst",
+        "Doc/library/pathlib.rst",
+        "Doc/library/urllib.request.rst"
+      ]
+    },
+    {
+      "id": 139001,
+      "model": "history",
+      "k": 5,
+      "hits": 0,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 0.45454545454545453,
+      "top": [
+        "Doc/library/glob.rst",
+        "Doc/library/pathlib.rst",
+        "Doc/library/urllib.request.rst",
+        "Doc/whatsnew/3.14.rst",
+        "Lib/glob.py"
+      ]
+    },
+    {
+      "id": 139001,
+      "model": "lexical",
+      "k": 1,
+      "hits": 0,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 0,
+      "top": [
+        "Lib/urllib/request.py"
+      ]
+    },
+    {
+      "id": 139001,
+      "model": "lexical",
+      "k": 3,
+      "hits": 0,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 0.26666666666666666,
+      "top": [
+        "Lib/urllib/request.py",
+        "Doc/library/glob.rst",
+        "Doc/library/pathlib.rst"
+      ]
+    },
+    {
+      "id": 139001,
+      "model": "lexical",
+      "k": 5,
+      "hits": 0,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 0.5333333333333333,
+      "top": [
+        "Lib/urllib/request.py",
+        "Doc/library/glob.rst",
+        "Doc/library/pathlib.rst",
+        "Doc/library/urllib.request.rst",
+        "Doc/whatsnew/3.14.rst"
+      ]
+    },
+    {
+      "id": 139001,
+      "model": "definitions",
+      "k": 1,
+      "hits": 0,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 0.09090909090909091,
+      "top": [
+        "Doc/library/glob.rst"
+      ]
+    },
+    {
+      "id": 139001,
+      "model": "definitions",
+      "k": 3,
+      "hits": 0,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 0.2727272727272727,
+      "top": [
+        "Doc/library/glob.rst",
+        "Doc/library/pathlib.rst",
+        "Doc/library/urllib.request.rst"
+      ]
+    },
+    {
+      "id": 139001,
+      "model": "definitions",
+      "k": 5,
+      "hits": 0,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 0.45454545454545453,
+      "top": [
+        "Doc/library/glob.rst",
+        "Doc/library/pathlib.rst",
+        "Doc/library/urllib.request.rst",
+        "Doc/whatsnew/3.14.rst",
+        "Lib/glob.py"
+      ]
+    },
+    {
+      "id": 139001,
+      "model": "hybrid",
+      "k": 1,
+      "hits": 0,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 0,
+      "top": [
+        "Doc/library/glob.rst"
+      ]
+    },
+    {
+      "id": 139001,
+      "model": "hybrid",
+      "k": 3,
+      "hits": 0,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 0,
+      "top": [
+        "Doc/library/glob.rst",
+        "Doc/library/pathlib.rst",
+        "Doc/library/urllib.request.rst"
+      ]
+    },
+    {
+      "id": 139001,
+      "model": "hybrid",
+      "k": 5,
+      "hits": 0,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 0,
+      "top": [
+        "Doc/library/glob.rst",
+        "Doc/library/pathlib.rst",
+        "Doc/library/urllib.request.rst",
+        "Doc/whatsnew/3.14.rst",
+        "Lib/glob.py"
+      ]
+    },
+    {
+      "id": 139174,
+      "model": "frequency",
+      "k": 1,
+      "hits": 1,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 0.3333333333333333,
+      "top": [
+        "Lib/pathlib/_os.py"
+      ]
+    },
+    {
+      "id": 139174,
+      "model": "frequency",
+      "k": 3,
+      "hits": 1,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 1,
+      "top": [
+        "Lib/pathlib/_os.py",
+        "Lib/pathlib/types.py",
+        "Lib/test/test_pathlib/test_pathlib.py"
+      ]
+    },
+    {
+      "id": 139174,
+      "model": "frequency",
+      "k": 5,
+      "hits": 2,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 2,
+      "top": [
+        "Lib/pathlib/_os.py",
+        "Lib/pathlib/types.py",
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Lib/pathlib/__init__.py",
+        "Doc/whatsnew/3.14.rst"
+      ]
+    },
+    {
+      "id": 139174,
+      "model": "history",
+      "k": 1,
+      "hits": 0,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 0,
+      "top": [
+        "Lib/test/test_pathlib/test_pathlib.py"
+      ]
+    },
+    {
+      "id": 139174,
+      "model": "history",
+      "k": 3,
+      "hits": 1,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 1.2,
+      "top": [
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Lib/pathlib/_os.py",
+        "Doc/library/urllib.request.rst"
+      ]
+    },
+    {
+      "id": 139174,
+      "model": "history",
+      "k": 5,
+      "hits": 2,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 1.6,
+      "top": [
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Lib/pathlib/_os.py",
+        "Doc/library/urllib.request.rst",
+        "Doc/whatsnew/3.14.rst",
+        "Lib/pathlib/__init__.py"
+      ]
+    },
+    {
+      "id": 139174,
+      "model": "lexical",
+      "k": 1,
+      "hits": 0,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 0,
+      "top": [
+        "Doc/whatsnew/3.14.rst"
+      ]
+    },
+    {
+      "id": 139174,
+      "model": "lexical",
+      "k": 3,
+      "hits": 0,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 0,
+      "top": [
+        "Doc/whatsnew/3.14.rst",
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Doc/library/pathlib.rst"
+      ]
+    },
+    {
+      "id": 139174,
+      "model": "lexical",
+      "k": 5,
+      "hits": 0,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 0,
+      "top": [
+        "Doc/whatsnew/3.14.rst",
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Doc/library/pathlib.rst",
+        "Lib/urllib/request.py",
+        "Doc/library/urllib.request.rst"
+      ]
+    },
+    {
+      "id": 139174,
+      "model": "definitions",
+      "k": 1,
+      "hits": 0,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 0,
+      "top": [
+        "Lib/test/test_pathlib/test_pathlib.py"
+      ]
+    },
+    {
+      "id": 139174,
+      "model": "definitions",
+      "k": 3,
+      "hits": 2,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 0.5,
+      "top": [
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Lib/pathlib/__init__.py",
+        "Lib/pathlib/_os.py"
+      ]
+    },
+    {
+      "id": 139174,
+      "model": "definitions",
+      "k": 5,
+      "hits": 2,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 1,
+      "top": [
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Lib/pathlib/__init__.py",
+        "Lib/pathlib/_os.py",
+        "Lib/pathlib/types.py",
+        "Lib/test/test_pathlib/support/local_path.py"
+      ]
+    },
+    {
+      "id": 139174,
+      "model": "hybrid",
+      "k": 1,
+      "hits": 0,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 0,
+      "top": [
+        "Lib/test/test_pathlib/test_pathlib.py"
+      ]
+    },
+    {
+      "id": 139174,
+      "model": "hybrid",
+      "k": 3,
+      "hits": 0,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 0,
+      "top": [
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Doc/whatsnew/3.14.rst",
+        "Doc/library/urllib.request.rst"
+      ]
+    },
+    {
+      "id": 139174,
+      "model": "hybrid",
+      "k": 5,
+      "hits": 1,
+      "actual": 2,
+      "scope": 2,
+      "expected_hits": 1,
+      "top": [
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Doc/whatsnew/3.14.rst",
+        "Doc/library/urllib.request.rst",
+        "Lib/pathlib/_os.py",
+        "Lib/urllib/request.py"
+      ]
+    },
+    {
+      "id": 140971,
+      "model": "frequency",
+      "k": 1,
+      "hits": 0,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 0,
+      "top": [
+        "Lib/pathlib/_os.py"
+      ]
+    },
+    {
+      "id": 140971,
+      "model": "frequency",
+      "k": 3,
+      "hits": 0,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 0,
+      "top": [
+        "Lib/pathlib/_os.py",
+        "Lib/pathlib/types.py",
+        "Lib/test/test_pathlib/test_pathlib.py"
+      ]
+    },
+    {
+      "id": 140971,
+      "model": "frequency",
+      "k": 5,
+      "hits": 0,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 0,
+      "top": [
+        "Lib/pathlib/_os.py",
+        "Lib/pathlib/types.py",
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Lib/pathlib/__init__.py",
+        "Doc/whatsnew/3.14.rst"
+      ]
+    },
+    {
+      "id": 140971,
+      "model": "history",
+      "k": 1,
+      "hits": 0,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 0,
+      "top": [
+        "Lib/pathlib/types.py"
+      ]
+    },
+    {
+      "id": 140971,
+      "model": "history",
+      "k": 3,
+      "hits": 0,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 0.05,
+      "top": [
+        "Lib/pathlib/types.py",
+        "Lib/test/test_pathlib/test_read.py",
+        "Doc/library/glob.rst"
+      ]
+    },
+    {
+      "id": 140971,
+      "model": "history",
+      "k": 5,
+      "hits": 1,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 0.15,
+      "top": [
+        "Lib/pathlib/types.py",
+        "Lib/test/test_pathlib/test_read.py",
+        "Doc/library/glob.rst",
+        "Doc/library/pathlib.rst",
+        "Doc/library/urllib.request.rst"
+      ]
+    },
+    {
+      "id": 140971,
+      "model": "lexical",
+      "k": 1,
+      "hits": 0,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 0,
+      "top": [
+        "Doc/library/urllib.request.rst"
+      ]
+    },
+    {
+      "id": 140971,
+      "model": "lexical",
+      "k": 3,
+      "hits": 0,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 0,
+      "top": [
+        "Doc/library/urllib.request.rst",
+        "Lib/urllib/request.py",
+        "Lib/test/test_urllib.py"
+      ]
+    },
+    {
+      "id": 140971,
+      "model": "lexical",
+      "k": 5,
+      "hits": 1,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 0.6666666666666666,
+      "top": [
+        "Doc/library/urllib.request.rst",
+        "Lib/urllib/request.py",
+        "Lib/test/test_urllib.py",
+        "Doc/library/pathlib.rst",
+        "Doc/whatsnew/3.14.rst"
+      ]
+    },
+    {
+      "id": 140971,
+      "model": "definitions",
+      "k": 1,
+      "hits": 0,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 0,
+      "top": [
+        "Lib/glob.py"
+      ]
+    },
+    {
+      "id": 140971,
+      "model": "definitions",
+      "k": 3,
+      "hits": 0,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 0,
+      "top": [
+        "Lib/glob.py",
+        "Lib/pathlib/__init__.py",
+        "Lib/test/test_glob.py"
+      ]
+    },
+    {
+      "id": 140971,
+      "model": "definitions",
+      "k": 5,
+      "hits": 0,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 0,
+      "top": [
+        "Lib/glob.py",
+        "Lib/pathlib/__init__.py",
+        "Lib/test/test_glob.py",
+        "Lib/test/test_pathlib/test_copy.py",
+        "Lib/test/test_pathlib/test_pathlib.py"
+      ]
+    },
+    {
+      "id": 140971,
+      "model": "hybrid",
+      "k": 1,
+      "hits": 0,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 0,
+      "top": [
+        "Doc/library/urllib.request.rst"
+      ]
+    },
+    {
+      "id": 140971,
+      "model": "hybrid",
+      "k": 3,
+      "hits": 1,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 1,
+      "top": [
+        "Doc/library/urllib.request.rst",
+        "Doc/library/pathlib.rst",
+        "Lib/pathlib/types.py"
+      ]
+    },
+    {
+      "id": 140971,
+      "model": "hybrid",
+      "k": 5,
+      "hits": 1,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 1,
+      "top": [
+        "Doc/library/urllib.request.rst",
+        "Doc/library/pathlib.rst",
+        "Lib/pathlib/types.py",
+        "Doc/library/glob.rst",
+        "Doc/whatsnew/3.14.rst"
+      ]
+    },
+    {
+      "id": 142972,
+      "model": "frequency",
+      "k": 1,
+      "hits": 0,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 0,
+      "top": [
+        "Lib/pathlib/_os.py"
+      ]
+    },
+    {
+      "id": 142972,
+      "model": "frequency",
+      "k": 3,
+      "hits": 0,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 0,
+      "top": [
+        "Lib/pathlib/_os.py",
+        "Lib/pathlib/types.py",
+        "Lib/test/test_pathlib/test_pathlib.py"
+      ]
+    },
+    {
+      "id": 142972,
+      "model": "frequency",
+      "k": 5,
+      "hits": 0,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 0,
+      "top": [
+        "Lib/pathlib/_os.py",
+        "Lib/pathlib/types.py",
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Lib/pathlib/__init__.py",
+        "Doc/whatsnew/3.14.rst"
+      ]
+    },
+    {
+      "id": 142972,
+      "model": "history",
+      "k": 1,
+      "hits": 0,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 0,
+      "top": [
+        "Lib/test/test_pathlib/test_pathlib.py"
+      ]
+    },
+    {
+      "id": 142972,
+      "model": "history",
+      "k": 3,
+      "hits": 1,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 0.09523809523809523,
+      "top": [
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Doc/library/glob.rst",
+        "Doc/library/pathlib.rst"
+      ]
+    },
+    {
+      "id": 142972,
+      "model": "history",
+      "k": 5,
+      "hits": 1,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 0.19047619047619047,
+      "top": [
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Doc/library/glob.rst",
+        "Doc/library/pathlib.rst",
+        "Doc/library/urllib.request.rst",
+        "Doc/whatsnew/3.14.rst"
+      ]
+    },
+    {
+      "id": 142972,
+      "model": "lexical",
+      "k": 1,
+      "hits": 1,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 1,
+      "top": [
+        "Doc/library/pathlib.rst"
+      ]
+    },
+    {
+      "id": 142972,
+      "model": "lexical",
+      "k": 3,
+      "hits": 1,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 1,
+      "top": [
+        "Doc/library/pathlib.rst",
+        "Doc/whatsnew/3.14.rst",
+        "Lib/test/test_pathlib/test_pathlib.py"
+      ]
+    },
+    {
+      "id": 142972,
+      "model": "lexical",
+      "k": 5,
+      "hits": 1,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 1,
+      "top": [
+        "Doc/library/pathlib.rst",
+        "Doc/whatsnew/3.14.rst",
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Doc/library/glob.rst",
+        "Doc/library/urllib.request.rst"
+      ]
+    },
+    {
+      "id": 142972,
+      "model": "definitions",
+      "k": 1,
+      "hits": 0,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 0,
+      "top": [
+        "Lib/test/test_pathlib/test_pathlib.py"
+      ]
+    },
+    {
+      "id": 142972,
+      "model": "definitions",
+      "k": 3,
+      "hits": 0,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 0,
+      "top": [
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Lib/test/test_glob.py",
+        "Lib/pathlib/__init__.py"
+      ]
+    },
+    {
+      "id": 142972,
+      "model": "definitions",
+      "k": 5,
+      "hits": 0,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 0,
+      "top": [
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Lib/test/test_glob.py",
+        "Lib/pathlib/__init__.py",
+        "Lib/pathlib/_os.py",
+        "Lib/test/test_urllib.py"
+      ]
+    },
+    {
+      "id": 142972,
+      "model": "hybrid",
+      "k": 1,
+      "hits": 1,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 0.5,
+      "top": [
+        "Doc/library/pathlib.rst"
+      ]
+    },
+    {
+      "id": 142972,
+      "model": "hybrid",
+      "k": 3,
+      "hits": 1,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 1,
+      "top": [
+        "Doc/library/pathlib.rst",
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Doc/library/glob.rst"
+      ]
+    },
+    {
+      "id": 142972,
+      "model": "hybrid",
+      "k": 5,
+      "hits": 1,
+      "actual": 1,
+      "scope": 1,
+      "expected_hits": 1,
+      "top": [
+        "Doc/library/pathlib.rst",
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Doc/library/glob.rst",
+        "Doc/whatsnew/3.14.rst",
+        "Doc/library/urllib.request.rst"
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "model": "frequency",
+      "n": 4,
+      "hit_at_3": 1,
+      "macro_recall": 0.125,
+      "macro_precision": 0.08333333333333333,
+      "tie_expected_recall": 0.125
+    },
+    {
+      "model": "history",
+      "n": 4,
+      "hit_at_3": 2,
+      "macro_recall": 0.375,
+      "macro_precision": 0.16666666666666666,
+      "tie_expected_recall": 0.2204004329004329
+    },
+    {
+      "model": "lexical",
+      "n": 4,
+      "hit_at_3": 1,
+      "macro_recall": 0.25,
+      "macro_precision": 0.08333333333333333,
+      "tie_expected_recall": 0.2833333333333333
+    },
+    {
+      "model": "definitions",
+      "n": 4,
+      "hit_at_3": 1,
+      "macro_recall": 0.25,
+      "macro_precision": 0.16666666666666666,
+      "tie_expected_recall": 0.09659090909090909
+    },
+    {
+      "model": "hybrid",
+      "n": 4,
+      "hit_at_3": 2,
+      "macro_recall": 0.5,
+      "macro_precision": 0.16666666666666666,
+      "tie_expected_recall": 0.5
+    }
+  ]
+}
