@@ -1,0 +1,1510 @@
+{
+  "scope": "retrospective title-only, pre-outcome predictions, not independently blinded. Current issue titles may have been edited.",
+  "snapshot": "23caccf74ce2c8dc5d9c5eb6350d21ef20c6ea0b",
+  "training_query": "30 latest commits touching Lib/pathlib before 2025-07-01",
+  "candidate_rule": "union of historical changed paths excluding Misc/NEWS, present at snapshot; removed paths not mapped; out-of-universe retained separately",
+  "queries": [
+    {
+      "id": 138047,
+      "title": "Add kw argument `parents` to `pathlib.Path.touch`",
+      "tokens": [
+        "argument",
+        "kw",
+        "parents",
+        "touch"
+      ]
+    },
+    {
+      "id": 138407,
+      "title": "Performance regression of pathlib.Path hashing",
+      "tokens": [
+        "hashing",
+        "performance",
+        "regression"
+      ]
+    },
+    {
+      "id": 138655,
+      "title": "Use `cached_property` for pathlib.Path instead of cache data in `property`",
+      "tokens": [
+        "cache",
+        "cached",
+        "data",
+        "instead",
+        "property"
+      ]
+    },
+    {
+      "id": 139001,
+      "title": "Race condition in `pathlib` on `3.14t`",
+      "tokens": [
+        "condition",
+        "race",
+        "t"
+      ]
+    },
+    {
+      "id": 139134,
+      "title": "Fix pathlib.Path.copy() Windows privilege errors with copyfile2 fallback",
+      "tokens": [
+        "copy",
+        "copyfile2",
+        "errors",
+        "fallback",
+        "privilege",
+        "windows"
+      ]
+    },
+    {
+      "id": 139174,
+      "title": "Expose file size, mode, etc from `pathlib.Path.info`",
+      "tokens": [
+        "etc",
+        "expose",
+        "file",
+        "info",
+        "mode",
+        "size"
+      ]
+    },
+    {
+      "id": 139282,
+      "title": "Consolidate `pathlib.PurePath.match()` and `full_match()`",
+      "tokens": [
+        "consolidate",
+        "full",
+        "match",
+        "pure"
+      ]
+    },
+    {
+      "id": 139361,
+      "title": "pathlib gets imported as a namespace",
+      "tokens": [
+        "gets",
+        "imported",
+        "namespace"
+      ]
+    },
+    {
+      "id": 140127,
+      "title": "Add `pathlib.Path.metadata()` and soft-deprecate `info`",
+      "tokens": [
+        "deprecate",
+        "info",
+        "metadata",
+        "soft"
+      ]
+    },
+    {
+      "id": 140971,
+      "title": "unexpected behavior of pathlib with empty string",
+      "tokens": [
+        "behavior",
+        "empty",
+        "string",
+        "unexpected"
+      ]
+    },
+    {
+      "id": 142290,
+      "title": "Docstring for pathlib.Path.walk isn't very helpful",
+      "tokens": [
+        "docstring",
+        "helpful",
+        "isn",
+        "t",
+        "very",
+        "walk"
+      ]
+    },
+    {
+      "id": 142916,
+      "title": "`pathlib.Path.mkdir()` raises `FileExistsError` for non-existent path due to TOCTOU race condition",
+      "tokens": [
+        "condition",
+        "due",
+        "error",
+        "existent",
+        "exists",
+        "file",
+        "mkdir",
+        "non",
+        "race",
+        "raises",
+        "toctou"
+      ]
+    },
+    {
+      "id": 142972,
+      "title": "`pathlib.path.rglob` no longer returns sorted files starting at `3.12`",
+      "tokens": [
+        "files",
+        "longer",
+        "no",
+        "returns",
+        "rglob",
+        "sorted",
+        "starting"
+      ]
+    },
+    {
+      "id": 143052,
+      "title": "Support `exist_ok` for `pathlib`'s `Path.copy_into()`",
+      "tokens": [
+        "copy",
+        "exist",
+        "into",
+        "ok",
+        "s",
+        "support"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "sha": "5dbd27db7d79af88fb3f9b47f8b80438a147d349",
+      "title": "GH-128520: pathlib ABCs: add `JoinablePath.__vfspath__()` (#133437)",
+      "date": "2025-05-12T18:00:36Z",
+      "files": [
+        "Lib/glob.py",
+        "Lib/pathlib/__init__.py",
+        "Lib/pathlib/_os.py",
+        "Lib/pathlib/types.py",
+        "Lib/test/test_pathlib/support/lexical_path.py",
+        "Lib/test/test_pathlib/support/local_path.py",
+        "Lib/test/test_pathlib/support/zip_path.py",
+        "Lib/test/test_pathlib/test_join_windows.py"
+      ],
+      "tokens": [
+        "abcs",
+        "joinable",
+        "vfspath"
+      ]
+    },
+    {
+      "sha": "fbffd70328bb2a73d8154b4dd944e6d707fde9b3",
+      "title": "GH-128520: pathlib ABCs: raise text encoding warnings at correct stack level (#133051)",
+      "date": "2025-04-28T18:04:20Z",
+      "files": [
+        "Lib/pathlib/_os.py",
+        "Lib/pathlib/types.py",
+        "Lib/test/test_pathlib/test_read.py",
+        "Lib/test/test_pathlib/test_write.py"
+      ],
+      "tokens": [
+        "abcs",
+        "correct",
+        "encoding",
+        "level",
+        "raise",
+        "stack",
+        "text",
+        "warnings"
+      ]
+    },
+    {
+      "sha": "ccad61e35d240972d14f993507566706fbf419f1",
+      "title": "GH-125866: Support complete \"file:\" URLs in urllib (#132378)",
+      "date": "2025-04-14T00:49:02Z",
+      "files": [
+        "Doc/library/urllib.request.rst",
+        "Doc/whatsnew/3.14.rst",
+        "Lib/pathlib/__init__.py",
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Lib/test/test_urllib.py",
+        "Lib/test/test_urllib2.py",
+        "Lib/test/test_urllib2net.py",
+        "Lib/urllib/request.py",
+        "Misc/NEWS.d/next/Library/2025-04-10-21-43-04.gh-issue-125866.EZ9X8D.rst"
+      ],
+      "tokens": [
+        "complete",
+        "file",
+        "support",
+        "urllib",
+        "urls"
+      ]
+    },
+    {
+      "sha": "66cdb2bd8ab93a4691bead7f5d1e54e5ca6895b4",
+      "title": "GH-123599: `url2pathname()`: handle authority section in file URL (#126844)",
+      "date": "2025-04-10T19:58:04Z",
+      "files": [
+        "Doc/library/pathlib.rst",
+        "Doc/library/urllib.request.rst",
+        "Doc/whatsnew/3.14.rst",
+        "Lib/pathlib/__init__.py",
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Lib/test/test_urllib.py",
+        "Lib/urllib/request.py",
+        "Misc/NEWS.d/next/Library/2024-11-14-21-17-48.gh-issue-126838.Yr5vKF.rst"
+      ],
+      "tokens": [
+        "authority",
+        "file",
+        "handle",
+        "section",
+        "url",
+        "url2pathname"
+      ]
+    },
+    {
+      "sha": "d372472896ca9d5666b40072a9ed7040300e11a0",
+      "title": "GH-128520: pathlib ABCs: tighten up argument types (#131621)",
+      "date": "2025-03-24T15:39:08Z",
+      "files": [
+        "Lib/pathlib/__init__.py",
+        "Lib/pathlib/types.py"
+      ],
+      "tokens": [
+        "abcs",
+        "argument",
+        "tighten",
+        "types",
+        "up"
+      ]
+    },
+    {
+      "sha": "d716ea34cb8a105e8e39a1ddfd610c3c0f11a0e7",
+      "title": "GH-128520: pathlib ABCs: validate `magic_open()` arguments (#131617)",
+      "date": "2025-03-24T15:13:18Z",
+      "files": [
+        "Lib/pathlib/_os.py",
+        "Lib/test/test_pathlib/test_read.py",
+        "Lib/test/test_pathlib/test_write.py"
+      ],
+      "tokens": [
+        "abcs",
+        "arguments",
+        "magic",
+        "open",
+        "validate"
+      ]
+    },
+    {
+      "sha": "fbfb0e1f6efae7055f7420c999ad6256e10d6b62",
+      "title": "GH-128520: pathlib ABCs: reject empty pattern in `ReadablePath.glob()` (#127343)",
+      "date": "2025-03-24T15:12:29Z",
+      "files": [
+        "Lib/pathlib/types.py",
+        "Lib/test/test_pathlib/test_read.py"
+      ],
+      "tokens": [
+        "abcs",
+        "empty",
+        "glob",
+        "pattern",
+        "readable",
+        "reject"
+      ]
+    },
+    {
+      "sha": "f141e8ec2a2e8d21fc08c1f56ef40104c7a7fad2",
+      "title": "GH-123599: Deprecate duplicate `pathname2url()` implementation (#127380)",
+      "date": "2025-03-20T00:54:36Z",
+      "files": [
+        "Doc/library/pathlib.rst",
+        "Doc/whatsnew/3.14.rst",
+        "Lib/pathlib/__init__.py",
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Misc/NEWS.d/next/Library/2024-11-29-00-53-28.gh-issue-123599.vyUh2S.rst"
+      ],
+      "tokens": [
+        "deprecate",
+        "duplicate",
+        "implementation",
+        "pathname2url"
+      ]
+    },
+    {
+      "sha": "63b5aed06ed6fcd7956c9b99eb0a3651116cf2e4",
+      "title": "GH-123599: Remove duplicate `url2pathname()` implementation (#127237)",
+      "date": "2025-03-19T21:08:32Z",
+      "files": [
+        "Lib/pathlib/__init__.py"
+      ],
+      "tokens": [
+        "duplicate",
+        "implementation",
+        "url2pathname"
+      ]
+    },
+    {
+      "sha": "563ab5cefe98d3a4a8f86eb46ca5aeaeaa5b120b",
+      "title": "GH-130614: pathlib ABCs: improve support for receiving path metadata (#131259)",
+      "date": "2025-03-16T06:11:20Z",
+      "files": [
+        "Lib/pathlib/__init__.py",
+        "Lib/pathlib/_os.py",
+        "Lib/pathlib/types.py"
+      ],
+      "tokens": [
+        "abcs",
+        "improve",
+        "metadata",
+        "receiving",
+        "support"
+      ]
+    },
+    {
+      "sha": "45c2ef48ca8be4d5fe6fe0373961e04da813475b",
+      "title": "GH-130614: pathlib ABCs: parametrize test suite for path copying (#131168)",
+      "date": "2025-03-13T21:56:59Z",
+      "files": [
+        "Lib/pathlib/_os.py",
+        "Lib/test/test_pathlib/test_copy.py",
+        "Lib/test/test_pathlib/test_pathlib_abc.py"
+      ],
+      "tokens": [
+        "abcs",
+        "copying",
+        "parametrize",
+        "suite",
+        "test"
+      ]
+    },
+    {
+      "sha": "93fc3d34f9285d337c1e19e84764b02629eaab68",
+      "title": "GH-127381: pathlib ABCs: remove `case_sensitive` argument (#131024)",
+      "date": "2025-03-10T17:50:48Z",
+      "files": [
+        "Lib/pathlib/types.py",
+        "Lib/test/test_pathlib/test_join.py",
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Lib/test/test_pathlib/test_pathlib_abc.py"
+      ],
+      "tokens": [
+        "abcs",
+        "argument",
+        "case",
+        "sensitive"
+      ]
+    },
+    {
+      "sha": "bbd6d17ef85e5de885cdfab0ae567184ba1550ff",
+      "title": "GH-130614: pathlib ABCs: support alternate separator in `full_match()` (#130991)",
+      "date": "2025-03-09T16:36:59Z",
+      "files": [
+        "Lib/glob.py",
+        "Lib/pathlib/types.py"
+      ],
+      "tokens": [
+        "abcs",
+        "alternate",
+        "full",
+        "match",
+        "separator",
+        "support"
+      ]
+    },
+    {
+      "sha": "ba64cc5db410a893e6ff5bfee9210207947b69c2",
+      "title": "GH-130614: pathlib ABCs: retain original separator in `with_name()` (#130990)",
+      "date": "2025-03-09T16:36:20Z",
+      "files": [
+        "Lib/pathlib/types.py"
+      ],
+      "tokens": [
+        "abcs",
+        "name",
+        "original",
+        "retain",
+        "separator"
+      ]
+    },
+    {
+      "sha": "4bf25a0dc85821446a48b995e4f6c3112ebaae10",
+      "title": "GH-128520: Merge `pathlib._local` into `pathlib` (#130748)",
+      "date": "2025-03-07T19:24:57Z",
+      "files": [
+        "Lib/pathlib/__init__.py",
+        "Lib/pathlib/_local.py"
+      ],
+      "tokens": [
+        "into",
+        "local",
+        "merge"
+      ]
+    },
+    {
+      "sha": "d0eb01c9de9a455df36f885506314d8d00645c9f",
+      "title": "GH-128520: Merge `pathlib._abc` into `pathlib.types` (#130747)",
+      "date": "2025-03-03T17:56:57Z",
+      "files": [
+        "Lib/pathlib/_abc.py",
+        "Lib/pathlib/types.py",
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Lib/test/test_pathlib/test_pathlib_abc.py"
+      ],
+      "tokens": [
+        "abc",
+        "into",
+        "merge",
+        "types"
+      ]
+    },
+    {
+      "sha": "c9932a9ec8a3077933a85101aae9c3ac155e6d04",
+      "title": "GH-127381: pathlib ABCs: remove `WritablePath.mkdir()` arguments (#130611)",
+      "date": "2025-03-01T21:25:38Z",
+      "files": [
+        "Lib/pathlib/_abc.py",
+        "Lib/test/test_pathlib/test_pathlib_abc.py"
+      ],
+      "tokens": [
+        "abcs",
+        "arguments",
+        "mkdir",
+        "writable"
+      ]
+    },
+    {
+      "sha": "a55dffd66dbddfd50c8f3de195218d041d26bd3c",
+      "title": "GH-127381: pathlib ABCs: remove `ReadablePath.exists()` and `is_*()` (#130520)",
+      "date": "2025-03-01T21:24:19Z",
+      "files": [
+        "Lib/pathlib/_abc.py",
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Lib/test/test_pathlib/test_pathlib_abc.py"
+      ],
+      "tokens": [
+        "abcs",
+        "exists",
+        "readable"
+      ]
+    },
+    {
+      "sha": "5326c27fc674713879747e61a8deca7a66e69754",
+      "title": "Revert \"GH-116380: Speed up `glob.[i]glob()` by making fewer system calls. (#116392)\" (#130743)",
+      "date": "2025-03-01T20:04:01Z",
+      "files": [
+        "Doc/library/glob.rst",
+        "Doc/whatsnew/3.14.rst",
+        "Lib/glob.py",
+        "Lib/pathlib/_abc.py",
+        "Lib/pathlib/_local.py",
+        "Lib/test/test_glob.py",
+        "Misc/NEWS.d/next/Library/2024-03-05-23-08-11.gh-issue-116380.56HU7I.rst"
+      ],
+      "tokens": [
+        "calls",
+        "fewer",
+        "glob",
+        "i",
+        "making",
+        "revert",
+        "speed",
+        "system",
+        "up"
+      ]
+    },
+    {
+      "sha": "da4899b94a9a9083fed4972b2473546e0d997727",
+      "title": "GH-116380: Speed up `glob.[i]glob()` by making fewer system calls. (#116392)",
+      "date": "2025-02-28T20:33:51Z",
+      "files": [
+        "Doc/library/glob.rst",
+        "Doc/whatsnew/3.14.rst",
+        "Lib/glob.py",
+        "Lib/pathlib/_abc.py",
+        "Lib/pathlib/_local.py",
+        "Lib/test/test_glob.py",
+        "Misc/NEWS.d/next/Library/2024-03-05-23-08-11.gh-issue-116380.56HU7I.rst"
+      ],
+      "tokens": [
+        "calls",
+        "fewer",
+        "glob",
+        "i",
+        "making",
+        "speed",
+        "system",
+        "up"
+      ]
+    },
+    {
+      "sha": "b5454509612870dd0e09aaba4b79865a5faad284",
+      "title": "GH-130608: Remove `dirs_exist_ok` argument from `pathlib.Path.copy()` (#130610)",
+      "date": "2025-02-28T19:29:20Z",
+      "files": [
+        "Doc/library/pathlib.rst",
+        "Lib/pathlib/_abc.py",
+        "Lib/pathlib/_local.py",
+        "Lib/pathlib/_os.py",
+        "Lib/test/test_pathlib/test_pathlib_abc.py",
+        "Misc/NEWS.d/next/Library/2025-02-26-21-21-08.gh-issue-130608.f7ix0Y.rst"
+      ],
+      "tokens": [
+        "argument",
+        "copy",
+        "dirs",
+        "exist",
+        "ok"
+      ]
+    },
+    {
+      "sha": "b251d409f9cf6a84e6d7a78d284467f57c97a63a",
+      "title": "GH-125413: Add private `pathlib.Path` method to write metadata (#130238)",
+      "date": "2025-02-26T21:07:27Z",
+      "files": [
+        "Lib/pathlib/_abc.py",
+        "Lib/pathlib/_local.py",
+        "Lib/pathlib/_os.py",
+        "Misc/NEWS.d/next/Library/2025-02-21-20-16-32.gh-issue-125413.YJ7Msf.rst"
+      ],
+      "tokens": [
+        "metadata",
+        "method",
+        "private",
+        "write"
+      ]
+    },
+    {
+      "sha": "78e09a488d41066dea5f8dcf22405a0d5dd8be23",
+      "title": "GH-125413: Fix stale metadata from `pathlib.Path.copy()` and `move()` (#130424)",
+      "date": "2025-02-24T19:10:50Z",
+      "files": [
+        "Lib/pathlib/_abc.py",
+        "Lib/pathlib/_local.py",
+        "Lib/test/test_pathlib/test_pathlib_abc.py",
+        "Misc/NEWS.d/next/Library/2025-02-21-21-50-21.gh-issue-125413.DEAD0L.rst"
+      ],
+      "tokens": [
+        "copy",
+        "metadata",
+        "move",
+        "stale"
+      ]
+    },
+    {
+      "sha": "48c84a400aa90014a16ceac92df4b0cf5ca6b3d4",
+      "title": "GH-125413: pathlib ABCs: use caching `path.info.exists()` when globbing (#130422)",
+      "date": "2025-02-24T19:07:54Z",
+      "files": [
+        "Lib/glob.py",
+        "Lib/pathlib/_abc.py",
+        "Lib/test/test_pathlib/test_pathlib_abc.py"
+      ],
+      "tokens": [
+        "abcs",
+        "caching",
+        "exists",
+        "globbing",
+        "info",
+        "when"
+      ]
+    },
+    {
+      "sha": "d88677ac20b9466387459d5adb2e87b7de64bc19",
+      "title": "GH-128520: More consistent type-checking behaviour in pathlib (#130199)",
+      "date": "2025-02-21T17:47:45Z",
+      "files": [
+        "Lib/pathlib/_abc.py",
+        "Lib/pathlib/_local.py",
+        "Misc/NEWS.d/next/Library/2025-02-16-18-13-40.gh-issue-128520.iZtOMz.rst"
+      ],
+      "tokens": [
+        "behaviour",
+        "checking",
+        "consistent",
+        "more",
+        "type"
+      ]
+    },
+    {
+      "sha": "6f07016bf01366da5939c4029c91b7f37ddddd55",
+      "title": "GH-127381: pathlib ABCs: remove `ReadablePath.rglob()` (#130207)",
+      "date": "2025-02-17T19:15:59Z",
+      "files": [
+        "Lib/pathlib/_abc.py",
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Lib/test/test_pathlib/test_pathlib_abc.py"
+      ],
+      "tokens": [
+        "abcs",
+        "readable",
+        "rglob"
+      ]
+    },
+    {
+      "sha": "7fcace99bbe1716c3e9713804e5bffaebdc8dd8f",
+      "title": "GH-125413: Add private metadata methods to `pathlib.Path.info` (#129897)",
+      "date": "2025-02-17T19:15:25Z",
+      "files": [
+        "Lib/pathlib/_abc.py",
+        "Lib/pathlib/_local.py",
+        "Lib/pathlib/_os.py",
+        "Lib/test/test_pathlib/test_pathlib.py"
+      ],
+      "tokens": [
+        "info",
+        "metadata",
+        "methods",
+        "private"
+      ]
+    },
+    {
+      "sha": "655fc8a0fce3396fc1af3f7bc8f5c94ca8ec377d",
+      "title": "pathlib ABCs: remove caching of path parser case sensitivity (#130194)",
+      "date": "2025-02-16T17:08:55Z",
+      "files": [
+        "Lib/pathlib/_abc.py"
+      ],
+      "tokens": [
+        "abcs",
+        "caching",
+        "case",
+        "parser",
+        "sensitivity"
+      ]
+    },
+    {
+      "sha": "a7d41a89474a07ce2b96943ea3f152e0dc757240",
+      "title": "GH-128520: Subclass `abc.ABC` in `pathlib._abc` (#128745)",
+      "date": "2025-02-16T00:37:26Z",
+      "files": [
+        "Lib/pathlib/_abc.py",
+        "Lib/pathlib/_local.py",
+        "Lib/test/test_pathlib/test_pathlib.py",
+        "Lib/test/test_pathlib/test_pathlib_abc.py"
+      ],
+      "tokens": [
+        "abc",
+        "subclass"
+      ]
+    },
+    {
+      "sha": "c88dacb391ab95229b500dabb812e02109058ed7",
+      "title": "GH-125413: Move `pathlib.Path.copy()` implementation alongside `Path.info` (#129856)",
+      "date": "2025-02-09T12:05:23Z",
+      "files": [
+        "Lib/pathlib/_abc.py",
+        "Lib/pathlib/_local.py",
+        "Lib/pathlib/_os.py"
+      ],
+      "tokens": [
+        "alongside",
+        "copy",
+        "implementation",
+        "info",
+        "move"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "Doc/library/glob.rst",
+      "sha": "59ad1b07f273380b83ebff0a74677ced1e0d28bb",
+      "error": null,
+      "matched_tokens": [
+        "argument",
+        "data",
+        "empty",
+        "file",
+        "files",
+        "full",
+        "match",
+        "no",
+        "pure",
+        "returns",
+        "s",
+        "sorted",
+        "starting",
+        "string",
+        "support",
+        "t",
+        "windows"
+      ],
+      "definition_tokens": []
+    },
+    {
+      "path": "Doc/library/pathlib.rst",
+      "sha": "47986a2d9602ee410b72ba742ad39fce1c78c4e1",
+      "error": null,
+      "matched_tokens": [
+        "argument",
+        "behavior",
+        "cache",
+        "cached",
+        "copy",
+        "data",
+        "empty",
+        "error",
+        "errors",
+        "etc",
+        "exist",
+        "exists",
+        "file",
+        "files",
+        "full",
+        "info",
+        "instead",
+        "into",
+        "isn",
+        "match",
+        "metadata",
+        "mkdir",
+        "mode",
+        "no",
+        "non",
+        "ok",
+        "parents",
+        "property",
+        "pure",
+        "raises",
+        "returns",
+        "rglob",
+        "s",
+        "size",
+        "sorted",
+        "starting",
+        "string",
+        "support",
+        "t",
+        "touch",
+        "very",
+        "walk",
+        "windows"
+      ],
+      "definition_tokens": []
+    },
+    {
+      "path": "Doc/library/urllib.request.rst",
+      "sha": "58bd111b5cc374f63920e35436b5adfe4aa800bf",
+      "error": null,
+      "matched_tokens": [
+        "argument",
+        "behavior",
+        "cache",
+        "cached",
+        "copy",
+        "data",
+        "empty",
+        "error",
+        "errors",
+        "etc",
+        "exist",
+        "exists",
+        "file",
+        "files",
+        "full",
+        "gets",
+        "imported",
+        "info",
+        "instead",
+        "into",
+        "isn",
+        "longer",
+        "no",
+        "non",
+        "parents",
+        "property",
+        "raises",
+        "returns",
+        "s",
+        "size",
+        "string",
+        "support",
+        "t",
+        "unexpected",
+        "windows"
+      ],
+      "definition_tokens": []
+    },
+    {
+      "path": "Doc/whatsnew/3.14.rst",
+      "sha": "8260f8ddc4e08c016fbe006093e774a1efebb29b",
+      "error": null,
+      "matched_tokens": [
+        "argument",
+        "behavior",
+        "cache",
+        "cached",
+        "copy",
+        "data",
+        "deprecate",
+        "due",
+        "empty",
+        "error",
+        "errors",
+        "etc",
+        "exists",
+        "expose",
+        "fallback",
+        "file",
+        "files",
+        "full",
+        "helpful",
+        "imported",
+        "info",
+        "instead",
+        "into",
+        "isn",
+        "longer",
+        "match",
+        "metadata",
+        "mode",
+        "namespace",
+        "no",
+        "non",
+        "ok",
+        "performance",
+        "property",
+        "pure",
+        "raises",
+        "returns",
+        "s",
+        "size",
+        "soft",
+        "starting",
+        "string",
+        "support",
+        "t",
+        "very",
+        "windows"
+      ],
+      "definition_tokens": []
+    },
+    {
+      "path": "Lib/glob.py",
+      "sha": "1e48fe431672007b59e086cbadb27d4457f78d3f",
+      "error": null,
+      "matched_tokens": [
+        "argument",
+        "cache",
+        "empty",
+        "error",
+        "exist",
+        "exists",
+        "file",
+        "files",
+        "instead",
+        "into",
+        "match",
+        "mode",
+        "no",
+        "non",
+        "returns",
+        "s",
+        "starting",
+        "string",
+        "t",
+        "walk"
+      ],
+      "definition_tokens": [
+        "exists",
+        "string"
+      ]
+    },
+    {
+      "path": "Lib/pathlib/__init__.py",
+      "sha": "2dc1f7f7126063ac09d104260174da2a6f67eb63",
+      "error": null,
+      "matched_tokens": [
+        "argument",
+        "cache",
+        "cached",
+        "copy",
+        "copyfile2",
+        "data",
+        "empty",
+        "error",
+        "errors",
+        "etc",
+        "exist",
+        "exists",
+        "fallback",
+        "file",
+        "files",
+        "full",
+        "hashing",
+        "info",
+        "instead",
+        "into",
+        "match",
+        "metadata",
+        "mkdir",
+        "mode",
+        "no",
+        "non",
+        "ok",
+        "parents",
+        "property",
+        "pure",
+        "returns",
+        "rglob",
+        "s",
+        "string",
+        "t",
+        "touch",
+        "walk",
+        "windows"
+      ],
+      "definition_tokens": [
+        "copy",
+        "exists",
+        "file",
+        "full",
+        "info",
+        "into",
+        "match",
+        "mkdir",
+        "parents",
+        "pure",
+        "rglob",
+        "string",
+        "touch",
+        "walk",
+        "windows"
+      ]
+    },
+    {
+      "path": "Lib/pathlib/_abc.py",
+      "sha": null,
+      "error": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "matched_tokens": [],
+      "definition_tokens": []
+    },
+    {
+      "path": "Lib/pathlib/_local.py",
+      "sha": null,
+      "error": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "matched_tokens": [],
+      "definition_tokens": []
+    },
+    {
+      "path": "Lib/pathlib/_os.py",
+      "sha": "62a4adb555ea89b1124489107a5584ac26ac6b4b",
+      "error": null,
+      "matched_tokens": [
+        "argument",
+        "copy",
+        "copyfile2",
+        "data",
+        "empty",
+        "error",
+        "errors",
+        "exists",
+        "file",
+        "files",
+        "info",
+        "metadata",
+        "mode",
+        "no",
+        "parents",
+        "performance",
+        "returns",
+        "s",
+        "size",
+        "sorted",
+        "string",
+        "t",
+        "windows"
+      ],
+      "definition_tokens": [
+        "copy",
+        "copyfile2",
+        "exists",
+        "file",
+        "files",
+        "info",
+        "windows"
+      ]
+    },
+    {
+      "path": "Lib/pathlib/types.py",
+      "sha": "42b80221608bcc642baf7d733e96c21d6fa70e9b",
+      "error": null,
+      "matched_tokens": [
+        "cached",
+        "copy",
+        "data",
+        "empty",
+        "error",
+        "errors",
+        "exists",
+        "file",
+        "files",
+        "full",
+        "info",
+        "into",
+        "match",
+        "metadata",
+        "mkdir",
+        "mode",
+        "no",
+        "non",
+        "parents",
+        "property",
+        "pure",
+        "s",
+        "string",
+        "support",
+        "t",
+        "walk"
+      ],
+      "definition_tokens": [
+        "copy",
+        "exists",
+        "file",
+        "full",
+        "info",
+        "into",
+        "match",
+        "mkdir",
+        "parents",
+        "walk"
+      ]
+    },
+    {
+      "path": "Lib/test/test_glob.py",
+      "sha": "d0ed5129253cdfb625ae092bb0e89f1b4c96dda4",
+      "error": null,
+      "matched_tokens": [
+        "argument",
+        "empty",
+        "exists",
+        "file",
+        "files",
+        "full",
+        "match",
+        "non",
+        "rglob",
+        "s",
+        "sorted",
+        "support",
+        "t",
+        "windows"
+      ],
+      "definition_tokens": [
+        "empty",
+        "files",
+        "non",
+        "rglob",
+        "windows"
+      ]
+    },
+    {
+      "path": "Lib/test/test_pathlib/support/lexical_path.py",
+      "sha": "fd7fbf283a66511a9acf70a5cca2a8a1e1d851b8",
+      "error": null,
+      "matched_tokens": [
+        "support",
+        "windows"
+      ],
+      "definition_tokens": [
+        "support",
+        "windows"
+      ]
+    },
+    {
+      "path": "Lib/test/test_pathlib/support/local_path.py",
+      "sha": "c1423c545bfd0016335be61dab7b2a971093b0fb",
+      "error": null,
+      "matched_tokens": [
+        "data",
+        "exists",
+        "file",
+        "info",
+        "mkdir",
+        "mode",
+        "non",
+        "support"
+      ],
+      "definition_tokens": [
+        "exists",
+        "file",
+        "info",
+        "mkdir",
+        "support"
+      ]
+    },
+    {
+      "path": "Lib/test/test_pathlib/support/zip_path.py",
+      "sha": "21e1d07423aff514e952d9836c4284d80bd4f019",
+      "error": null,
+      "matched_tokens": [
+        "data",
+        "error",
+        "exists",
+        "file",
+        "files",
+        "info",
+        "mkdir",
+        "mode",
+        "no",
+        "non",
+        "parents",
+        "property",
+        "s",
+        "starting",
+        "support"
+      ],
+      "definition_tokens": [
+        "exists",
+        "file",
+        "info",
+        "mkdir",
+        "support"
+      ]
+    },
+    {
+      "path": "Lib/test/test_pathlib/test_copy.py",
+      "sha": "5f4cf82a0314c463ea2f4f988dc6c04e02852bbc",
+      "error": null,
+      "matched_tokens": [
+        "copy",
+        "empty",
+        "error",
+        "exists",
+        "file",
+        "into",
+        "raises",
+        "support"
+      ],
+      "definition_tokens": [
+        "copy",
+        "empty",
+        "file",
+        "into"
+      ]
+    },
+    {
+      "path": "Lib/test/test_pathlib/test_join.py",
+      "sha": "f1a24204b4c30aab772683c5d00e6e99abd75cd3",
+      "error": null,
+      "matched_tokens": [
+        "empty",
+        "error",
+        "full",
+        "match",
+        "parents",
+        "pure",
+        "raises",
+        "returns",
+        "support",
+        "t"
+      ],
+      "definition_tokens": [
+        "full",
+        "match",
+        "parents",
+        "pure"
+      ]
+    },
+    {
+      "path": "Lib/test/test_pathlib/test_join_windows.py",
+      "sha": "f30c80605f7f9104f3e33462335379ed0e462d81",
+      "error": null,
+      "matched_tokens": [
+        "data",
+        "error",
+        "files",
+        "no",
+        "parents",
+        "pure",
+        "raises",
+        "s",
+        "support",
+        "t",
+        "windows"
+      ],
+      "definition_tokens": [
+        "parents",
+        "pure",
+        "windows"
+      ]
+    },
+    {
+      "path": "Lib/test/test_pathlib/test_pathlib.py",
+      "sha": "b2e2cdb3338beb464a7bddef22f517a40849d17d",
+      "error": null,
+      "matched_tokens": [
+        "argument",
+        "copy",
+        "data",
+        "empty",
+        "error",
+        "errors",
+        "exist",
+        "existent",
+        "exists",
+        "expose",
+        "file",
+        "files",
+        "full",
+        "gets",
+        "info",
+        "into",
+        "match",
+        "metadata",
+        "mkdir",
+        "mode",
+        "no",
+        "non",
+        "ok",
+        "parents",
+        "privilege",
+        "pure",
+        "raises",
+        "regression",
+        "returns",
+        "rglob",
+        "s",
+        "size",
+        "sorted",
+        "string",
+        "support",
+        "t",
+        "touch",
+        "walk",
+        "windows"
+      ],
+      "definition_tokens": [
+        "copy",
+        "empty",
+        "error",
+        "errors",
+        "exist",
+        "exists",
+        "file",
+        "files",
+        "full",
+        "info",
+        "into",
+        "match",
+        "metadata",
+        "mkdir",
+        "mode",
+        "no",
+        "non",
+        "ok",
+        "parents",
+        "pure",
+        "rglob",
+        "touch",
+        "walk",
+        "windows"
+      ]
+    },
+    {
+      "path": "Lib/test/test_pathlib/test_pathlib_abc.py",
+      "sha": null,
+      "error": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "matched_tokens": [],
+      "definition_tokens": []
+    },
+    {
+      "path": "Lib/test/test_pathlib/test_read.py",
+      "sha": "482203c290a3c4e136d11ae04ad52b1f15a2b277",
+      "error": null,
+      "matched_tokens": [
+        "error",
+        "errors",
+        "exists",
+        "file",
+        "info",
+        "non",
+        "raises",
+        "sorted",
+        "support",
+        "unexpected",
+        "walk"
+      ],
+      "definition_tokens": [
+        "exists",
+        "file",
+        "info",
+        "walk"
+      ]
+    },
+    {
+      "path": "Lib/test/test_pathlib/test_write.py",
+      "sha": "b958490d0a834f64c81eaa15c605b0bb3a6325f1",
+      "error": null,
+      "matched_tokens": [
+        "argument",
+        "error",
+        "errors",
+        "file",
+        "mkdir",
+        "no",
+        "raises",
+        "support"
+      ],
+      "definition_tokens": [
+        "mkdir"
+      ]
+    },
+    {
+      "path": "Lib/test/test_urllib.py",
+      "sha": "1d889ae7cf458f73a836b7e374145007b4e8ed78",
+      "error": null,
+      "matched_tokens": [
+        "argument",
+        "copy",
+        "data",
+        "empty",
+        "error",
+        "errors",
+        "exists",
+        "file",
+        "files",
+        "gets",
+        "info",
+        "instead",
+        "match",
+        "no",
+        "non",
+        "ok",
+        "raises",
+        "regression",
+        "returns",
+        "s",
+        "size",
+        "string",
+        "support",
+        "t",
+        "unexpected",
+        "windows"
+      ],
+      "definition_tokens": [
+        "copy",
+        "data",
+        "empty",
+        "error",
+        "errors",
+        "file",
+        "info",
+        "match",
+        "no",
+        "raises"
+      ]
+    },
+    {
+      "path": "Lib/test/test_urllib2.py",
+      "sha": "7d7f2fa00d35b62964b4648d1e63d6e2c7af0c38",
+      "error": null,
+      "matched_tokens": [
+        "behavior",
+        "cache",
+        "copy",
+        "data",
+        "docstring",
+        "due",
+        "empty",
+        "error",
+        "errors",
+        "exist",
+        "file",
+        "full",
+        "gets",
+        "imported",
+        "info",
+        "instead",
+        "into",
+        "isn",
+        "kw",
+        "mode",
+        "no",
+        "non",
+        "ok",
+        "raises",
+        "returns",
+        "s",
+        "sorted",
+        "string",
+        "support",
+        "t",
+        "very",
+        "windows"
+      ],
+      "definition_tokens": [
+        "data",
+        "empty",
+        "error",
+        "errors",
+        "file",
+        "full",
+        "info",
+        "no",
+        "non"
+      ]
+    },
+    {
+      "path": "Lib/test/test_urllib2net.py",
+      "sha": "e6a1847690849536be6bdba673029b05b567e513",
+      "error": null,
+      "matched_tokens": [
+        "cache",
+        "deprecate",
+        "error",
+        "etc",
+        "existent",
+        "file",
+        "instead",
+        "no",
+        "non",
+        "raises",
+        "s",
+        "support",
+        "t",
+        "very"
+      ],
+      "definition_tokens": [
+        "file",
+        "no"
+      ]
+    },
+    {
+      "path": "Lib/urllib/request.py",
+      "sha": "41dc5d7b35dedb494a72321de166ab38d1c19ff8",
+      "error": null,
+      "matched_tokens": [
+        "argument",
+        "behavior",
+        "cache",
+        "condition",
+        "copy",
+        "data",
+        "empty",
+        "error",
+        "errors",
+        "etc",
+        "exists",
+        "file",
+        "files",
+        "full",
+        "gets",
+        "imported",
+        "info",
+        "instead",
+        "into",
+        "isn",
+        "match",
+        "mode",
+        "no",
+        "non",
+        "property",
+        "raises",
+        "returns",
+        "s",
+        "size",
+        "starting",
+        "string",
+        "support",
+        "t",
+        "unexpected",
+        "windows"
+      ],
+      "definition_tokens": [
+        "cache",
+        "data",
+        "error",
+        "file",
+        "full"
+      ]
+    }
+  ]
+}
