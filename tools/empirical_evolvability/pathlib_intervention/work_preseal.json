@@ -1,0 +1,32 @@
+{
+  "claim": "C1/C3 scoped cost reversal; no promotion",
+  "parent": "80fa8be53ae3736abd07f0065258e675938b1e51",
+  "question": "Does preserving raw components trade off future extension work against stable raw-argument representation?",
+  "inputs": {
+    "variants": [
+      "original",
+      "removal",
+      "raw_lock",
+      "replacement",
+      "separate"
+    ],
+    "cls": "PurePosixPath",
+    "initial": "/a",
+    "suffix": "b",
+    "n": [
+      1,
+      4,
+      16,
+      64,
+      256
+    ],
+    "workloads": [
+      "cold: construct all then str(final)",
+      "warm: str initial then str each successive child"
+    ]
+  },
+  "metric": "Sum of lengths of same-parser parent raw sequences at constructor copy boundary (exact number of references passed to list.extend in extracted source for these inputs), and posixpath.join calls/argument counts captured by trace, not elapsed time or human effort.",
+  "predictions": "Cold extension: every variant copies n(n+1)/2 parent references, final join n+1 arguments. Warm extension: original/raw_lock/replacement copy n, join 2n arguments; removal/separate copy n(n+1)/2 and join n(n+3)/2 arguments. Initial single-argument separate-cache variant may invoke join once (its getter lacks one-segment fast path), so separate join count +1 argument. The final path and public str equal all variants. Separate/removal retain raw segments, replacement compresses them. Falsify on any unequal count or path. Do not mistake cold/warm workloads or infer general complexity for arbitrary subclass/parsers.",
+  "boundary": "Known outcomes from previous forced interleaving; no native free-threading, benchmark time, broader maintenance cost, or novel asymptotic theorem claim.",
+  "stop": "5 variants × 2 workloads × 5 chain lengths, retain all mismatches."
+}
