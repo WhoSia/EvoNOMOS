@@ -1,0 +1,52 @@
+{
+  "files": {
+    "pre.py": {
+      "sha256": "489f1adae0333f3e26f928ea53cd1ac6a8958b36e24a73e274d4ac378294c1c0",
+      "bytes": 55333,
+      "mtime_ns": 1798108496426134300
+    },
+    "post.py": {
+      "sha256": "8e00783a4218b5838e5546f13d427e90f0b31b946e292aaddebc8d16cf99bcc4",
+      "bytes": 55186,
+      "mtime_ns": 1798108496426358800
+    },
+    "intervention.py": {
+      "sha256": "77e5c55e565846e3c0872ee2720add9dd88a54248ec0f1ba4fc2e0147a920d60",
+      "bytes": 6735,
+      "mtime_ns": 1798108563070879000
+    },
+    "work.py": {
+      "sha256": "0f946453b02e850cd4a1a276e4039752dccf3452b8775508c7dd67619298c238",
+      "bytes": 2602,
+      "mtime_ns": 1798108666843728000
+    },
+    "work_result.json": {
+      "sha256": "35c6094c79ccc02f49460d3417b007fcece25f7c2c92e63df232013ff01c7ca2",
+      "bytes": 96551,
+      "mtime_ns": 1798108667509352000
+    },
+    "work_stderr.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mtime_ns": 1798108666843728000
+    }
+  },
+  "runtime": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "gil_disabled": 0,
+  "exit": 0,
+  "command": "/usr/bin/python3.13 work.py pre.py post.py",
+  "stdout": "work_stdout.json.gz.b64, base64-decode and gzip-decompress",
+  "stderr": "empty",
+  "mismatches": 0,
+  "rows": 50,
+  "preseal": "93495d6492223d6123002c241fa408802ec532e3",
+  "source_refs": {
+    "pre_ref": "d9b4eef71e7904fbe3a3786a908e493be7debbff^",
+    "post_ref": "d9b4eef71e7904fbe3a3786a908e493be7debbff",
+    "pre_blob": "6c07cd9ab010ad57bf5670e3900b35aca9ac3b46",
+    "post_blob": "51359cec8b0f9e28452641c9185a62d9478066e1"
+  },
+  "claim": "C1/C3 scoped cost reversal; no promotion",
+  "falsifiers": "Cold extension: every variant copies n(n+1)/2 parent references, final join n+1 arguments. Warm extension: original/raw_lock/replacement copy n, join 2n arguments; removal/separate copy n(n+1)/2 and join n(n+3)/2 arguments. Initial single-argument separate-cache variant may invoke join once (its getter lacks one-segment fast path), so separate join count +1 argument. The final path and public str equal all variants. Separate/removal retain raw segments, replacement compresses them. Falsify on any unequal count or path. Do not mistake cold/warm workloads or infer general complexity for arbitrary subclass/parsers.",
+  "mtime_note": "file mtimes, not instrumented start/end"
+}
