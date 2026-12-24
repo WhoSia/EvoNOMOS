@@ -1,0 +1,47 @@
+{
+ "status": "Sealed rule met (4 of 4); exploratory scope, no claim-gate promotion",
+ "claim": "C2 context only",
+ "seal_commit": "93a6b32c5f62a40ef2c2a4ba1c6e6b2e9bac5f09",
+ "command": "python3 run.py <repos-dir>, executed once through the Claude Science submit tool (runpy)",
+ "run_id": "run_rek0qhn40xgmm497tf0ehzbrg5",
+ "exit": "succeeded",
+ "duration_s": 9.7,
+ "python": "3.13.18",
+ "recorded": "2026-12-25T00:30:04+09:00",
+ "stdout_note": "stdout.txt is regenerated from result.json in the same line format; the original stream also ended with the output path.",
+ "inputs": {
+  "django": {
+   "head": "bb4be85f88aa6535bcebf2cf2f7ea5661d8b45b5",
+   "base": "8d9901c961bf9d5cfa6bddddbbcebfbf487a5125"
+  },
+  "scrapy": {
+   "head": "5a327c210739f002b1ab422f1d1a4b332df826a3",
+   "base": "ee239d24510c092cdc299cbefda35dff311ad9bc"
+  },
+  "sqlalchemy": {
+   "head": "ee6b3f96209770b7f491e0d87604255829d666c9",
+   "base": "a4e38d119913ca18462f2e9c6448c6e24d369df3"
+  },
+  "matplotlib": {
+   "head": "bcf18b1b9ed6f6dc1b52585e013e15b7f0f75f60",
+   "base": "ba332c0c2e5b4f3a19bf2ef8bb283833c91eedbb"
+  }
+ },
+ "post_run_check": {
+  "hash_overlap_history_eval": 0,
+  "eval_subjects_with_word_set_seen_in_history": {
+   "django": 0.036,
+   "scrapy": 0.047,
+   "sqlalchemy": 0.115,
+   "matplotlib": 0.029
+  },
+  "note": "computed after seeing results"
+ },
+ "falsifier": "M <= max(F,L) on unnamed cases in any of the four projects",
+ "files_sha256": {
+  "protocol.txt": "19948dae01477562e1d3c9da9e9105df5629bf4b624ef2ea682fb2136cfc96d1",
+  "run.py": "a7203cc7cacd92356adfcdc337164389478acd34e21bbe09db90041afd0a5a02",
+  "result.json": "07167c7cd47cbdfefbd312d6145689e639b1ec6dfa48297ea2f63ad96e39e5de",
+  "stdout.txt": "e12822ed8dca6dc90bf9f8e8494c24bf59443357d758a20187773ad7e7e3ef75"
+ }
+}
