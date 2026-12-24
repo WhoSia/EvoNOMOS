@@ -1,0 +1,43 @@
+{
+  "claim": "C1/C3 scoped diagnostic; no gate promotion",
+  "question": "Do equivalent cold/warm path representations preserve old public observations under the same concurrency demand? Does representation replacement retain compositional semantics?",
+  "source": {
+    "pre_ref": "d9b4eef71e7904fbe3a3786a908e493be7debbff^",
+    "post_ref": "d9b4eef71e7904fbe3a3786a908e493be7debbff",
+    "pre_blob": "6c07cd9ab010ad57bf5670e3900b35aca9ac3b46",
+    "post_blob": "51359cec8b0f9e28452641c9185a62d9478066e1"
+  },
+  "runtime": "/usr/bin/python3.13 3.13.5 GIL enabled; AST extraction of upstream PurePath and subclasses, no full upstream run or native free-threaded claim",
+  "variants": [
+    "original",
+    "upstream removal",
+    "raw-only global lock",
+    "replace raw list with joined singleton",
+    "separate joined-cache slot with immutable raw tuple"
+  ],
+  "predictions": [
+    "Original exposes transient empty list after clear; raw-only locking still leaves other readers unprotected.",
+    "Removal and separate cache preserve stable public observations in forced schedule.",
+    "Singleton replacement does not expose empty intermediate list but may alter reduce arguments; test composition rather than assume associativity.",
+    "Separate cache retains original raw arguments under warm access."
+  ],
+  "falsifiers": [
+    "Any public protected observation divergence for removal or separate-cache candidate under fixed tests",
+    "No actual divergence of original constructor/join or is_absolute during clear window",
+    "Any sequential cold/warm composition mismatch must be retained for any variant"
+  ],
+  "protocol": {
+    "public_observations": [
+      "str",
+      "parts",
+      "is_absolute",
+      "str(joinpath('leaf'))",
+      "pickle roundtrip semantics (reconstruct from reduce args; not actual serialization)"
+    ],
+    "diagnostic": "raw reduce argument tuple separately; not claimed a public stable byte contract",
+    "schedule": "pause writer via per-thread source line tracing immediately after clear for original and lock-only; pause at joined value return after publication for replacement/separate; for upstream pause before direct join return. Reader uses fresh shared object absolute inputs POSIX and Windows and separately isolated per observation; raw-lock-blocking parts not primary, no timeout interpreted as proof; primary cross path constructor and POSIX is_absolute. Writer resumes even on exceptions.",
+    "sequential": "Cartesian 3 segments and suffix from POSIX ['', '.', '..','a','/a','//a'] or Windows ['', '.', '..','a','C:a','C:/a','D:b','/a','//srv/share/a']; compare each warm/cold public result, compare across variants to upstream no-cache for same demand. Stop after fixed matrix and forced cases; no performance claim."
+  },
+  "scope": "Retrospective targeted test of known bug, not independent prediction. Source-native selected pure path methods on local 3.13 runtime. Other caches, reinitialization, subclass mutable parser and whole free-threaded CPython not covered. Classical concurrency/representation reasoning rival.",
+  "cost": "Report AST changed methods/slots and deterministic observations only, not human cost."
+}
