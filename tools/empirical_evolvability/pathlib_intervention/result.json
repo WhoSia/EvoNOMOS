@@ -1,0 +1,591 @@
+{
+  "forced": [
+    {
+      "actual": "leaf",
+      "args": [
+        "/a",
+        "b",
+        "c"
+      ],
+      "captured_reduce": null,
+      "cls": "PurePosixPath",
+      "expected": "/a/b/c/leaf",
+      "match": false,
+      "observation": "construct",
+      "raw_after": [
+        "/a/b/c"
+      ],
+      "variant": "original",
+      "writer_result": "/a/b/c"
+    },
+    {
+      "actual": ".",
+      "args": [
+        "/a",
+        "b",
+        "c"
+      ],
+      "captured_reduce": [],
+      "cls": "PurePosixPath",
+      "expected": "/a/b/c",
+      "match": false,
+      "observation": "reduce",
+      "raw_after": [
+        "/a/b/c"
+      ],
+      "variant": "original",
+      "writer_result": "/a/b/c"
+    },
+    {
+      "actual": false,
+      "args": [
+        "/a",
+        "b",
+        "c"
+      ],
+      "captured_reduce": null,
+      "cls": "PurePosixPath",
+      "expected": true,
+      "match": false,
+      "observation": "absolute",
+      "raw_after": [
+        "/a/b/c"
+      ],
+      "variant": "original",
+      "writer_result": "/a/b/c"
+    },
+    {
+      "actual": "leaf",
+      "args": [
+        "C:/a",
+        "b",
+        "c"
+      ],
+      "captured_reduce": null,
+      "cls": "PureWindowsPath",
+      "expected": "C:\\a\\b\\c\\leaf",
+      "match": false,
+      "observation": "construct",
+      "raw_after": [
+        "C:/a\\b\\c"
+      ],
+      "variant": "original",
+      "writer_result": "C:/a\\b\\c"
+    },
+    {
+      "actual": ".",
+      "args": [
+        "C:/a",
+        "b",
+        "c"
+      ],
+      "captured_reduce": [],
+      "cls": "PureWindowsPath",
+      "expected": "C:\\a\\b\\c",
+      "match": false,
+      "observation": "reduce",
+      "raw_after": [
+        "C:/a\\b\\c"
+      ],
+      "variant": "original",
+      "writer_result": "C:/a\\b\\c"
+    },
+    {
+      "actual": "/a/b/c/leaf",
+      "args": [
+        "/a",
+        "b",
+        "c"
+      ],
+      "captured_reduce": null,
+      "cls": "PurePosixPath",
+      "expected": "/a/b/c/leaf",
+      "match": true,
+      "observation": "construct",
+      "raw_after": [
+        "/a",
+        "b",
+        "c"
+      ],
+      "variant": "removal",
+      "writer_result": "/a/b/c"
+    },
+    {
+      "actual": "/a/b/c",
+      "args": [
+        "/a",
+        "b",
+        "c"
+      ],
+      "captured_reduce": [
+        "/a",
+        "b",
+        "c"
+      ],
+      "cls": "PurePosixPath",
+      "expected": "/a/b/c",
+      "match": true,
+      "observation": "reduce",
+      "raw_after": [
+        "/a",
+        "b",
+        "c"
+      ],
+      "variant": "removal",
+      "writer_result": "/a/b/c"
+    },
+    {
+      "actual": true,
+      "args": [
+        "/a",
+        "b",
+        "c"
+      ],
+      "captured_reduce": null,
+      "cls": "PurePosixPath",
+      "expected": true,
+      "match": true,
+      "observation": "absolute",
+      "raw_after": [
+        "/a",
+        "b",
+        "c"
+      ],
+      "variant": "removal",
+      "writer_result": "/a/b/c"
+    },
+    {
+      "actual": "C:\\a\\b\\c\\leaf",
+      "args": [
+        "C:/a",
+        "b",
+        "c"
+      ],
+      "captured_reduce": null,
+      "cls": "PureWindowsPath",
+      "expected": "C:\\a\\b\\c\\leaf",
+      "match": true,
+      "observation": "construct",
+      "raw_after": [
+        "C:/a",
+        "b",
+        "c"
+      ],
+      "variant": "removal",
+      "writer_result": "C:/a\\b\\c"
+    },
+    {
+      "actual": "C:\\a\\b\\c",
+      "args": [
+        "C:/a",
+        "b",
+        "c"
+      ],
+      "captured_reduce": [
+        "C:/a",
+        "b",
+        "c"
+      ],
+      "cls": "PureWindowsPath",
+      "expected": "C:\\a\\b\\c",
+      "match": true,
+      "observation": "reduce",
+      "raw_after": [
+        "C:/a",
+        "b",
+        "c"
+      ],
+      "variant": "removal",
+      "writer_result": "C:/a\\b\\c"
+    },
+    {
+      "actual": "leaf",
+      "args": [
+        "/a",
+        "b",
+        "c"
+      ],
+      "captured_reduce": null,
+      "cls": "PurePosixPath",
+      "expected": "/a/b/c/leaf",
+      "match": false,
+      "observation": "construct",
+      "raw_after": [
+        "/a/b/c"
+      ],
+      "variant": "raw_lock",
+      "writer_result": "/a/b/c"
+    },
+    {
+      "actual": ".",
+      "args": [
+        "/a",
+        "b",
+        "c"
+      ],
+      "captured_reduce": [],
+      "cls": "PurePosixPath",
+      "expected": "/a/b/c",
+      "match": false,
+      "observation": "reduce",
+      "raw_after": [
+        "/a/b/c"
+      ],
+      "variant": "raw_lock",
+      "writer_result": "/a/b/c"
+    },
+    {
+      "actual": false,
+      "args": [
+        "/a",
+        "b",
+        "c"
+      ],
+      "captured_reduce": null,
+      "cls": "PurePosixPath",
+      "expected": true,
+      "match": false,
+      "observation": "absolute",
+      "raw_after": [
+        "/a/b/c"
+      ],
+      "variant": "raw_lock",
+      "writer_result": "/a/b/c"
+    },
+    {
+      "actual": "leaf",
+      "args": [
+        "C:/a",
+        "b",
+        "c"
+      ],
+      "captured_reduce": null,
+      "cls": "PureWindowsPath",
+      "expected": "C:\\a\\b\\c\\leaf",
+      "match": false,
+      "observation": "construct",
+      "raw_after": [
+        "C:/a\\b\\c"
+      ],
+      "variant": "raw_lock",
+      "writer_result": "C:/a\\b\\c"
+    },
+    {
+      "actual": ".",
+      "args": [
+        "C:/a",
+        "b",
+        "c"
+      ],
+      "captured_reduce": [],
+      "cls": "PureWindowsPath",
+      "expected": "C:\\a\\b\\c",
+      "match": false,
+      "observation": "reduce",
+      "raw_after": [
+        "C:/a\\b\\c"
+      ],
+      "variant": "raw_lock",
+      "writer_result": "C:/a\\b\\c"
+    },
+    {
+      "actual": "/a/b/c/leaf",
+      "args": [
+        "/a",
+        "b",
+        "c"
+      ],
+      "captured_reduce": null,
+      "cls": "PurePosixPath",
+      "expected": "/a/b/c/leaf",
+      "match": true,
+      "observation": "construct",
+      "raw_after": [
+        "/a/b/c"
+      ],
+      "variant": "replacement",
+      "writer_result": "/a/b/c"
+    },
+    {
+      "actual": "/a/b/c",
+      "args": [
+        "/a",
+        "b",
+        "c"
+      ],
+      "captured_reduce": [
+        "/a/b/c"
+      ],
+      "cls": "PurePosixPath",
+      "expected": "/a/b/c",
+      "match": true,
+      "observation": "reduce",
+      "raw_after": [
+        "/a/b/c"
+      ],
+      "variant": "replacement",
+      "writer_result": "/a/b/c"
+    },
+    {
+      "actual": true,
+      "args": [
+        "/a",
+        "b",
+        "c"
+      ],
+      "captured_reduce": null,
+      "cls": "PurePosixPath",
+      "expected": true,
+      "match": true,
+      "observation": "absolute",
+      "raw_after": [
+        "/a/b/c"
+      ],
+      "variant": "replacement",
+      "writer_result": "/a/b/c"
+    },
+    {
+      "actual": "C:\\a\\b\\c\\leaf",
+      "args": [
+        "C:/a",
+        "b",
+        "c"
+      ],
+      "captured_reduce": null,
+      "cls": "PureWindowsPath",
+      "expected": "C:\\a\\b\\c\\leaf",
+      "match": true,
+      "observation": "construct",
+      "raw_after": [
+        "C:/a\\b\\c"
+      ],
+      "variant": "replacement",
+      "writer_result": "C:/a\\b\\c"
+    },
+    {
+      "actual": "C:\\a\\b\\c",
+      "args": [
+        "C:/a",
+        "b",
+        "c"
+      ],
+      "captured_reduce": [
+        "C:/a\\b\\c"
+      ],
+      "cls": "PureWindowsPath",
+      "expected": "C:\\a\\b\\c",
+      "match": true,
+      "observation": "reduce",
+      "raw_after": [
+        "C:/a\\b\\c"
+      ],
+      "variant": "replacement",
+      "writer_result": "C:/a\\b\\c"
+    },
+    {
+      "actual": "/a/b/c/leaf",
+      "args": [
+        "/a",
+        "b",
+        "c"
+      ],
+      "captured_reduce": null,
+      "cls": "PurePosixPath",
+      "expected": "/a/b/c/leaf",
+      "match": true,
+      "observation": "construct",
+      "raw_after": [
+        "/a",
+        "b",
+        "c"
+      ],
+      "variant": "separate",
+      "writer_result": "/a/b/c"
+    },
+    {
+      "actual": "/a/b/c",
+      "args": [
+        "/a",
+        "b",
+        "c"
+      ],
+      "captured_reduce": [
+        "/a",
+        "b",
+        "c"
+      ],
+      "cls": "PurePosixPath",
+      "expected": "/a/b/c",
+      "match": true,
+      "observation": "reduce",
+      "raw_after": [
+        "/a",
+        "b",
+        "c"
+      ],
+      "variant": "separate",
+      "writer_result": "/a/b/c"
+    },
+    {
+      "actual": true,
+      "args": [
+        "/a",
+        "b",
+        "c"
+      ],
+      "captured_reduce": null,
+      "cls": "PurePosixPath",
+      "expected": true,
+      "match": true,
+      "observation": "absolute",
+      "raw_after": [
+        "/a",
+        "b",
+        "c"
+      ],
+      "variant": "separate",
+      "writer_result": "/a/b/c"
+    },
+    {
+      "actual": "C:\\a\\b\\c\\leaf",
+      "args": [
+        "C:/a",
+        "b",
+        "c"
+      ],
+      "captured_reduce": null,
+      "cls": "PureWindowsPath",
+      "expected": "C:\\a\\b\\c\\leaf",
+      "match": true,
+      "observation": "construct",
+      "raw_after": [
+        "C:/a",
+        "b",
+        "c"
+      ],
+      "variant": "separate",
+      "writer_result": "C:/a\\b\\c"
+    },
+    {
+      "actual": "C:\\a\\b\\c",
+      "args": [
+        "C:/a",
+        "b",
+        "c"
+      ],
+      "captured_reduce": [
+        "C:/a",
+        "b",
+        "c"
+      ],
+      "cls": "PureWindowsPath",
+      "expected": "C:\\a\\b\\c",
+      "match": true,
+      "observation": "reduce",
+      "raw_after": [
+        "C:/a",
+        "b",
+        "c"
+      ],
+      "variant": "separate",
+      "writer_result": "C:/a\\b\\c"
+    }
+  ],
+  "matrix": {
+    "original": {
+      "PurePosixPath": {
+        "cases": 1296,
+        "cold_vs_upstream": 0,
+        "cold_vs_warm": 0,
+        "examples": [],
+        "raw_args_changed": 1296,
+        "warm_vs_upstream": 0
+      },
+      "PureWindowsPath": {
+        "cases": 6561,
+        "cold_vs_upstream": 0,
+        "cold_vs_warm": 0,
+        "examples": [],
+        "raw_args_changed": 6561,
+        "warm_vs_upstream": 0
+      }
+    },
+    "raw_lock": {
+      "PurePosixPath": {
+        "cases": 1296,
+        "cold_vs_upstream": 0,
+        "cold_vs_warm": 0,
+        "examples": [],
+        "raw_args_changed": 1296,
+        "warm_vs_upstream": 0
+      },
+      "PureWindowsPath": {
+        "cases": 6561,
+        "cold_vs_upstream": 0,
+        "cold_vs_warm": 0,
+        "examples": [],
+        "raw_args_changed": 6561,
+        "warm_vs_upstream": 0
+      }
+    },
+    "removal": {
+      "PurePosixPath": {
+        "cases": 1296,
+        "cold_vs_upstream": 0,
+        "cold_vs_warm": 0,
+        "examples": [],
+        "raw_args_changed": 0,
+        "warm_vs_upstream": 0
+      },
+      "PureWindowsPath": {
+        "cases": 6561,
+        "cold_vs_upstream": 0,
+        "cold_vs_warm": 0,
+        "examples": [],
+        "raw_args_changed": 0,
+        "warm_vs_upstream": 0
+      }
+    },
+    "replacement": {
+      "PurePosixPath": {
+        "cases": 1296,
+        "cold_vs_upstream": 0,
+        "cold_vs_warm": 0,
+        "examples": [],
+        "raw_args_changed": 1296,
+        "warm_vs_upstream": 0
+      },
+      "PureWindowsPath": {
+        "cases": 6561,
+        "cold_vs_upstream": 0,
+        "cold_vs_warm": 0,
+        "examples": [],
+        "raw_args_changed": 6561,
+        "warm_vs_upstream": 0
+      }
+    },
+    "separate": {
+      "PurePosixPath": {
+        "cases": 1296,
+        "cold_vs_upstream": 0,
+        "cold_vs_warm": 0,
+        "examples": [],
+        "raw_args_changed": 0,
+        "warm_vs_upstream": 0
+      },
+      "PureWindowsPath": {
+        "cases": 6561,
+        "cold_vs_upstream": 0,
+        "cold_vs_warm": 0,
+        "examples": [],
+        "raw_args_changed": 0,
+        "warm_vs_upstream": 0
+      }
+    }
+  },
+  "runtime": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "source_blobs": [
+    "6c07cd9ab010ad57bf5670e3900b35aca9ac3b46",
+    "51359cec8b0f9e28452641c9185a62d9478066e1"
+  ]
+}

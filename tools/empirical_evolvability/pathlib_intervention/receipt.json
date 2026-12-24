@@ -1,0 +1,47 @@
+{
+  "files": {
+    "pre.py": {
+      "sha256": "489f1adae0333f3e26f928ea53cd1ac6a8958b36e24a73e274d4ac378294c1c0",
+      "bytes": 55333
+    },
+    "post.py": {
+      "sha256": "8e00783a4218b5838e5546f13d427e90f0b31b946e292aaddebc8d16cf99bcc4",
+      "bytes": 55186
+    },
+    "intervention.py": {
+      "sha256": "77e5c55e565846e3c0872ee2720add9dd88a54248ec0f1ba4fc2e0147a920d60",
+      "bytes": 6735
+    },
+    "result.json": {
+      "sha256": "ed813796b3908fcdce0ca5fcde3dc12ab2cf7a29755f9480b9bd5d683aeea181",
+      "bytes": 11889
+    },
+    "stderr.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    }
+  },
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "executable": "/usr/bin/python3.13",
+  "gil_disabled": 0,
+  "command": "/usr/bin/python3.13 intervention.py pre.py post.py",
+  "exit": 0,
+  "timestamps": "/tmp/evonomos-pathlib-36/intervention.py 2026-12-24 19:36:03.070878849 +0900\n/tmp/evonomos-pathlib-36/result.json 2026-12-24 19:36:07.722780081 +0900\n/tmp/evonomos-pathlib-36/stderr.txt 2026-12-24 19:36:03.070878849 +0900\n2026-12-24T10:36:36Z\n",
+  "preseal": "cad5d7c5fd70eca07cbdefc3eef1c71d66c718f7",
+  "claim": "C1/C3 scoped diagnostic only",
+  "falsifiers": [
+    "Any public protected observation divergence for removal or separate-cache candidate under fixed tests",
+    "No actual divergence of original constructor/join or is_absolute during clear window",
+    "Any sequential cold/warm composition mismatch must be retained for any variant"
+  ],
+  "source_refs": {
+    "pre_ref": "d9b4eef71e7904fbe3a3786a908e493be7debbff^",
+    "post_ref": "d9b4eef71e7904fbe3a3786a908e493be7debbff",
+    "pre_blob": "6c07cd9ab010ad57bf5670e3900b35aca9ac3b46",
+    "post_blob": "51359cec8b0f9e28452641c9185a62d9478066e1"
+  },
+  "stdout": "result.json, exact bytes",
+  "stderr": "empty (0 bytes), SHA256 as above",
+  "protocol_deviation": "Forced schedule did not attempt direct parts or str of shared object, which could block for raw-only lock; matrix covers them sequentially. Forced constructor creates child before release, evaluates child after release. Direct source line trace not a naturally observed thread schedule. Pickle semantics reconstructed from reduce arguments rather than actual pickle. Timestamps are file mtimes, not instrumented start/end.",
+  "scope": "Extracted exact upstream PurePath classes, stdlib dependencies from local CPython 3.13.5 GIL runtime; no free-threaded runtime/CI or whole upstream suite."
+}
