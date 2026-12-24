@@ -1,0 +1,9 @@
+3.14.0
+   ('//', 'a') '' cold \\a\ | after str() \\a | DIFF
+   ('//', 'srv') 'share' cold \\srv\share\ | after str() \\srv\share\ 
+   ('//', 'srv') 'share/x' cold \\srv\share\x | after str() \\srv\share\x 
+   ('//', 'srv', 'share') 'x' cold \\srv\share\x | after str() \\srv\share\x 
+   ('//', 'a') '/' cold \\\ | after str() \\a\ | DIFF
+   ('//', 'a') '/b' cold \\\b | after str() \\a\b\ | DIFF
+   p==q True  p/"/b"==q/"/b" True
+   sweep 4913 history-dependent 46 [(('//', '.'), ''), (('//', 'a'), ''), (('//', '/'), '/'), (('//s', '.'), '/'), (('//s', 'a'), '/'), (('//s', '/'), '/'), (('//?/', '.'), ''), (('//?/', 'a'), ''), (('//?/C:', '.'), ''), (('//?/C:', 'a'), ''), (('//?/UNC', '.'), ''), (('//?/UNC', 'a'), ''), (('//?/UNC', '/'), '/'), (('//?/UNC/s', '.'), '/')]

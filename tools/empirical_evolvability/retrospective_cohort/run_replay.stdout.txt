@@ -1,0 +1,6 @@
+cpython {"base": "c5438fdf4706a70bdd19338edc000dacffff6837", "head": "3a30a9b57e90b2af5b82139dbd14a34804623af3", "candidates": 637, "cases": 506, "recall3": {"F": 0.0543, "R": 0.0277, "L": 0.5268, "H": 0.5669}, "H_minus_F": 0.5126, "ci95": [0.466, 0.5549]}
+pytest {"base": "9c02a3f6ed59215a06fb146ccb573182e9481e06", "head": "a7c379643b67faedab706756dc5d6ad7dc4315fc", "candidates": 82, "cases": 126, "recall3": {"F": 0.1976, "R": 0.1447, "L": 0.4048, "H": 0.4946}, "H_minus_F": 0.297, "ci95": [0.2169, 0.379]}
+mypy {"base": "9bf5169ae401bd07d10f02976167f609ea14d8da", "head": "29081ec6a3e4964f25776bfa437a0dfd442fe844", "candidates": 236, "cases": 344, "recall3": {"F": 0.2188, "R": 0.2188, "L": 0.0974, "H": 0.2201}, "H_minus_F": 0.0013, "ci95": [-0.0444, 0.0457]}
+pip {"base": "bc553db53c264abe3bb63c6bcd6fc6f303c6f6e3", "head": "4a58567566995695d5b3ca5c7699316cc92a30c0", "candidates": 157, "cases": 77, "recall3": {"F": 0.0108, "R": 0.03, "L": 0.3058, "H": 0.261}, "H_minus_F": 0.2502, "ci95": [0.158, 0.3455]}
+sphinx {"base": "8519590e01d03cedf4c61e250fdfa6beea70bfc5", "head": "456bf308c6fdf530a7f3e03098462470381bca93", "candidates": 203, "cases": 37, "recall3": {"F": 0.1577, "R": 0.1712, "L": 0.4189, "H": 0.4685}, "H_minus_F": 0.3108, "ci95": [0.1757, 0.4595]}
+wins 5 of 5

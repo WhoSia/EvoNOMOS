@@ -1,0 +1,10 @@
+# Retrospective baseline cohort — sealed before outcomes are computed (2026-12-25)
+Question: what macro recall@3 do simple rankers reach on code-changing fixes, and does adding subject words to history beat history alone?
+Projects (fixed): python/cpython (Lib/ only), pytest-dev/pytest, python/mypy, pypa/pip, sphinx-doc/sphinx.
+Cutoff: history = commits before 2025-01-01 UTC. Evaluation = non-merge commits 2025-01-01..2026-11-30, committer date.
+Candidates: .py files in the tree at cutoff, excluding test/doc/vendor paths.
+Eligible case: subject matches \b(fix|fixes|fixed|bug)\b (case-insensitive) and changes 1..10 candidate files. Gold = those files (changed-file label, NOT necessity).
+Query: commit subject with issue/PR numbers removed. It is written with the fix, so lexical scores are optimistic (leakage).
+Methods: F = historical commit count; R = count in the 180 days before cutoff; L = TF-IDF overlap of subject words with path words; H = reciprocal rank fusion (k=60) of F and L. Ties: path order.
+Metric: macro recall@3 per project; paired H-F difference with 2000-resample bootstrap 95% interval (seed 1); one-sided sign test over 5 projects (all wins: p=1/32).
+Decision: "words add information" only if H-F > 0 in all 5 projects. No tuning after the first run.

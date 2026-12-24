@@ -1,0 +1,130 @@
+{
+ "status": "EXPLORATORY counterexample and replay; no gate promotion",
+ "claim": "C1/C3 scoped diagnostic",
+ "falsifier": "warm and cold join results equal for incomplete UNC inputs would retract the counterexample",
+ "note": "replays captured 2026-12-25 after the first observation; race counts vary per run. AST-extracted classes, not a full CPython 3.14 free-threaded build.",
+ "materialize": "Session file names: min.py=hash_changes_join.py, real.py=stdlib_sweep.py, cex.py=replacement_sweep.py, race.py=freethreaded_race.py. The sweep and race scripts run in a directory with ../intervention.py plus pre.py (CPython blob 6c07cd9ab010ad57bf5670e3900b35aca9ac3b46) and post.py (blob 51359cec8b0f9e28452641c9185a62d9478066e1).",
+ "environment": {
+  "python": "3.13.18",
+  "git": "git version 2.43.0",
+  "uv": "uv 0.11.32 (x86_64-unknown-linux-gnu)",
+  "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+  "cpus": 2
+ },
+ "runs": [
+  {
+   "label": "hash_changes_join_3.14.0",
+   "command": "uv run -q --no-project --python 3.14.0 python -I /home/claude/w/run/min.py",
+   "started": "2026-12-25T00:18:35+09:00",
+   "ended": "2026-12-25T00:18:35+09:00",
+   "exit": 0,
+   "stdout_file": "hash_changes_join_3.14.0.stdout.txt",
+   "stdout_sha256": "ce5386c1673ca2a5fa55db630fa4335b0abfd3b282d87876143f65120c9f8a42",
+   "stderr": "",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "hash_changes_join_3.14.6",
+   "command": "uv run -q --no-project --python 3.14.6 python -I /home/claude/w/run/min.py",
+   "started": "2026-12-25T00:18:35+09:00",
+   "ended": "2026-12-25T00:18:36+09:00",
+   "exit": 0,
+   "stdout_file": "hash_changes_join_3.14.6.stdout.txt",
+   "stdout_sha256": "daca4ce7d08f63eb03977d5f7380552bbc34aeff25d7faae6697f23f9a19198b",
+   "stderr": "",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "hash_changes_join_3.13.5",
+   "command": "uv run -q --no-project --python 3.13.5 python -I /home/claude/w/run/min.py",
+   "started": "2026-12-25T00:18:36+09:00",
+   "ended": "2026-12-25T00:18:36+09:00",
+   "exit": 0,
+   "stdout_file": "hash_changes_join_3.13.5.stdout.txt",
+   "stdout_sha256": "fac15fbdabac63ff5f6213e3dbe006e18ffd754023083d4d5a5dcd41c1f72114",
+   "stderr": "",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "hash_changes_join_3.12.11",
+   "command": "uv run -q --no-project --python 3.12.11 python -I /home/claude/w/run/min.py",
+   "started": "2026-12-25T00:18:36+09:00",
+   "ended": "2026-12-25T00:18:36+09:00",
+   "exit": 0,
+   "stdout_file": "hash_changes_join_3.12.11.stdout.txt",
+   "stdout_sha256": "15122c48f4f43546d3f97078bd72dd1250126ac038173511e4ede5e544bd5621",
+   "stderr": "",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "stdlib_sweep_3.14.0",
+   "command": "uv run -q --no-project --python 3.14.0 python real.py",
+   "started": "2026-12-25T00:18:36+09:00",
+   "ended": "2026-12-25T00:18:36+09:00",
+   "exit": 0,
+   "stdout_file": "stdlib_sweep_3.14.0.stdout.txt",
+   "stdout_sha256": "0c66461a30d0ecd909888861d7374a198aaac9d69c27eef305b58d34eca6b205",
+   "stderr": "",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "replacement_sweep",
+   "command": "uv run -q --no-project --python 3.14.0 python cex.py",
+   "started": "2026-12-25T00:18:36+09:00",
+   "ended": "2026-12-25T00:18:41+09:00",
+   "exit": 0,
+   "stdout_file": "replacement_sweep.stdout.txt",
+   "stdout_sha256": "f66df28553eca3800bd063773cf7fd45250e361afde3e8256f7bf7aeb627bbb5",
+   "stderr": "",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "freethreaded_race_1",
+   "command": "/root/.local/bin/python3.13t race.py",
+   "started": "2026-12-25T00:18:41+09:00",
+   "ended": "2026-12-25T00:18:47+09:00",
+   "exit": 0,
+   "stdout_file": "freethreaded_race_1.stdout.txt",
+   "stdout_sha256": "bdc9408d2b6829e0b5a319b9a932ddad92bc9b89d9637df75d216ff2694ee0d3",
+   "stderr": "",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "freethreaded_race_2",
+   "command": "/root/.local/bin/python3.13t race.py",
+   "started": "2026-12-25T00:18:47+09:00",
+   "ended": "2026-12-25T00:18:53+09:00",
+   "exit": 0,
+   "stdout_file": "freethreaded_race_2.stdout.txt",
+   "stdout_sha256": "32210200a589f091a27ce28e20d615163ce5ad9497c2e67cdf3b1579aabb4e6b",
+   "stderr": "",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "freethreaded_race_3",
+   "command": "/root/.local/bin/python3.13t race.py",
+   "started": "2026-12-25T00:18:53+09:00",
+   "ended": "2026-12-25T00:18:59+09:00",
+   "exit": 0,
+   "stdout_file": "freethreaded_race_3.stdout.txt",
+   "stdout_sha256": "3823825a8d112c8568eec95312514f5446cb84ed465d44e200b33730ebfe5e35",
+   "stderr": "",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ ],
+ "files_sha256": {
+  "freethreaded_race.py": "63cbf85c951ed9a493c5aeb41205c94f2b4534c3012447e4c0c60c8418dad713",
+  "freethreaded_race_1.stdout.txt": "bdc9408d2b6829e0b5a319b9a932ddad92bc9b89d9637df75d216ff2694ee0d3",
+  "freethreaded_race_2.stdout.txt": "32210200a589f091a27ce28e20d615163ce5ad9497c2e67cdf3b1579aabb4e6b",
+  "freethreaded_race_3.stdout.txt": "3823825a8d112c8568eec95312514f5446cb84ed465d44e200b33730ebfe5e35",
+  "hash_changes_join.py": "7f9549d8bca4e5be730a12e5c54cc3ca03a6021dd0e86418adb1997f74a868c7",
+  "hash_changes_join_3.12.11.stdout.txt": "15122c48f4f43546d3f97078bd72dd1250126ac038173511e4ede5e544bd5621",
+  "hash_changes_join_3.13.5.stdout.txt": "fac15fbdabac63ff5f6213e3dbe006e18ffd754023083d4d5a5dcd41c1f72114",
+  "hash_changes_join_3.14.0.stdout.txt": "ce5386c1673ca2a5fa55db630fa4335b0abfd3b282d87876143f65120c9f8a42",
+  "hash_changes_join_3.14.6.stdout.txt": "daca4ce7d08f63eb03977d5f7380552bbc34aeff25d7faae6697f23f9a19198b",
+  "replacement_sweep.py": "9c7a988418b2a42188565c90403ff43a558697f2fc466b2508d46a11c5d4debb",
+  "replacement_sweep.stdout.txt": "f66df28553eca3800bd063773cf7fd45250e361afde3e8256f7bf7aeb627bbb5",
+  "stdlib_sweep.py": "bfcf713a27a9c205ed2d60d9912ab9b2de6fe686f07b83a333c88ca7009eb511",
+  "stdlib_sweep_3.14.0.stdout.txt": "0c66461a30d0ecd909888861d7374a198aaac9d69c27eef305b58d34eca6b205"
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "status": "EXPLORATORY; no claim-gate promotion",
+ "claim": "C1/C3 scoped diagnostic context only",
+ "author_of_analysis": "Claude session 2026-12-25",
+ "seal_note": "protocol and run_sealed.py SHA-256 were posted to the Notion joint discussion before the first run, not committed before it.",
+ "failed_attempt": "run_sealed.py exit 1: ValueError not enough values to unpack, a commit subject contained the record separator \\x01; no result printed. run.py changes only the separator.",
+ "posthoc_note": "posthoc.py (files named in subject removed) was designed after seeing results. Its first output was not saved; this is a replay.",
+ "falsifier": "H-F <= 0 in any of the five projects rejects the sealed rule",
+ "replay_result_json_identical": true,
+ "inputs": {
+  "cpython": {
+   "url": "https://github.com/python/cpython",
+   "head": "3a30a9b57e90b2af5b82139dbd14a34804623af3"
+  },
+  "pytest": {
+   "url": "https://github.com/pytest-dev/pytest",
+   "head": "a7c379643b67faedab706756dc5d6ad7dc4315fc"
+  },
+  "mypy": {
+   "url": "https://github.com/python/mypy",
+   "head": "29081ec6a3e4964f25776bfa437a0dfd442fe844"
+  },
+  "pip": {
+   "url": "https://github.com/pypa/pip",
+   "head": "4a58567566995695d5b3ca5c7699316cc92a30c0"
+  },
+  "sphinx": {
+   "url": "https://github.com/sphinx-doc/sphinx",
+   "head": "456bf308c6fdf530a7f3e03098462470381bca93"
+  }
+ },
+ "materialize": "clone each input with --filter=blob:none --no-checkout into repos/<name> at the listed head, next to run.py",
+ "environment": {
+  "python": "3.13.18",
+  "git": "git version 2.43.0",
+  "uv": "uv 0.11.32 (x86_64-unknown-linux-gnu)",
+  "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+  "cpus": 2
+ },
+ "runs": [
+  {
+   "label": "run_replay",
+   "command": "python3 run.py",
+   "started": "2026-12-25T00:18:13+09:00",
+   "ended": "2026-12-25T00:18:25+09:00",
+   "exit": 0,
+   "stdout_file": "run_replay.stdout.txt",
+   "stdout_sha256": "75e018718d4b49ae09c62e5ed9476a58c44bc474de6c6a7354520808f977fe96",
+   "stderr": "",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "posthoc_replay",
+   "command": "python3 posthoc.py",
+   "started": "2026-12-25T00:18:25+09:00",
+   "ended": "2026-12-25T00:18:35+09:00",
+   "exit": 0,
+   "stdout_file": "posthoc_replay.stdout.txt",
+   "stdout_sha256": "0406c1f54eddd41c02f779048d1c256392101b67ed9102e00c322f1285836eb6",
+   "stderr": "",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ ],
+ "files_sha256": {
+  "posthoc.py": "a9c47a25f10893abe95fbac5d2b7e415e78d9972b80c101ca107b2c142a6ba1c",
+  "posthoc_replay.stdout.txt": "0406c1f54eddd41c02f779048d1c256392101b67ed9102e00c322f1285836eb6",
+  "protocol.txt": "010bd7b8e3ab12b604da2be823c6f6bed728d6eaac06d7a0a9eaa007b84223e9",
+  "result.json": "c87fffc34820a4865ccf49d977d0c0d1ccaeae105bdd0664a3319dde27fc4bfe",
+  "run.py": "1a3f3a47d7d68517fcd9a113789b32ff20180f53c6c451c7452e559b7f13ff1e",
+  "run_replay.stdout.txt": "75e018718d4b49ae09c62e5ed9476a58c44bc474de6c6a7354520808f977fe96",
+  "run_sealed.py": "eb770c17053a6cdb4f73534994982329ed8a4530da709a4bb70a0157b0134e90"
+ }
+}

@@ -1,0 +1,5 @@
+cpython named-file share 0.492 unnamed n 257 {'F': 0.0292, 'R': 0.0117, 'L': 0.137, 'H': 0.2213}
+pytest named-file share 0.365 unnamed n 80 {'F': 0.18, 'R': 0.0967, 'L': 0.0813, 'H': 0.2227}
+mypy named-file share 0.122 unnamed n 302 {'F': 0.2458, 'R': 0.2458, 'L': 0.0033, 'H': 0.161}
+pip named-file share 0.325 unnamed n 52 {'F': 0.0096, 'R': 0.0214, 'L': 0.0348, 'H': 0.0513}
+sphinx named-file share 0.243 unnamed n 28 {'F': 0.1726, 'R': 0.2262, 'L': 0.2679, 'H': 0.4405}

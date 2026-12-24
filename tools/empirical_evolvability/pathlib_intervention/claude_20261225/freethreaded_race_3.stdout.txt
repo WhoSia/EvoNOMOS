@@ -1,0 +1,6 @@
+original {'construct': (741, ["'leaf'"], 'writer_err', 0, []), 'absolute': (6, ['False'], 'writer_err', 0, []), 'reduce': (1, ["'.'"], 'writer_err', 0, []), 'str': (2311, ["'.'", 'TypeError("join() missing 1 required positional argument: \'a\'")'], 'writer_err', 1, ['TypeError("join() missing 1 required positional argument: \'a\'")'])}
+removal {'construct': (0, [], 'writer_err', 0, []), 'absolute': (0, [], 'writer_err', 0, []), 'reduce': (0, [], 'writer_err', 0, []), 'str': (0, [], 'writer_err', 0, [])}
+raw_lock {'construct': (61, ["'leaf'"], 'writer_err', 0, []), 'absolute': (0, [], 'writer_err', 0, []), 'reduce': (0, [], 'writer_err', 0, []), 'str': (0, [], 'writer_err', 0, [])}
+replacement {'construct': (0, [], 'writer_err', 0, []), 'absolute': (0, [], 'writer_err', 0, []), 'reduce': (0, [], 'writer_err', 0, []), 'str': (0, [], 'writer_err', 0, [])}
+separate {'construct': (0, [], 'writer_err', 0, []), 'absolute': (0, [], 'writer_err', 0, []), 'reduce': (0, [], 'writer_err', 0, []), 'str': (0, [], 'writer_err', 0, [])}
+3.13.14 experimental free-threading build (main, Jul 18 2026, 17:02:32) [Clang 22.1.3 ] GIL False
