@@ -1,0 +1,51 @@
+# Pathlib warm-cache repair — does a guarded compression keep the cache-free contract?
+
+Context: ../pathlib_intervention/incomplete_unc_history/ observed on CPython 3.14.0 that hash()
+(through str()) of PureWindowsPath('//', 'a') changes the result of a later join, and that the
+compressed "replacement" representation disagrees with the cache-free "removal" on 65/9261
+(2 pieces) and 1721/194481 (3 pieces) Windows cases after warm observation. The earlier
+256 vs 32,896 copy comparison therefore compared non-equivalent structures.
+
+Question: can a compressed representation keep the cache-free contract on that domain, or must
+compression be given up on those inputs?
+
+Classification: exploratory; C1/C3 scoped context only, no claim-gate change.
+
+Inputs (immutable source blobs of python/cpython):
+  pre  = Lib/pathlib/__init__.py at v3.14.0, git blob 6c07cd9ab010ad57bf5670e3900b35aca9ac3b46
+  post = same file with the lazy join cache removed, git blob 51359cec8b0f9e28452641c9185a62d9478066e1
+         (its _raw_path body is the one shipped in v3.14.6)
+
+Variants (PurePath classes AST-extracted from the source, as in ../pathlib_intervention/intervention.py):
+  original     pre unchanged.
+  removal      post; cache-free reference.
+  replacement  pre with the in-place compression replaced by self._raw_paths = [path] (unconditional).
+  guarded      pre with compression only when parser.splitroot(joined)[0] does not start with
+               '//' or two backslashes.
+
+Domain (exhaustive, fixed): argument tuples of length 2 and 3 over
+  PureWindowsPath W = ['', '.', 'a', 'a:b', 'C:', 'c:', 'C:a', 'C:/', 'D:', '/', '//', '//s', '//s/h',
+                       '//s/h/', '//?/', '//?/C:', '//?/UNC', '//?/UNC/s', '//./', '\\.\x', ' ']
+  PurePosixPath   P = ['', '.', '..', '/', '//', '///', '//a', 'a', 'a/', 'a//b']
+and suffix s in the same token set. Every combination is kept (no filtering).
+Observation vector of p / s: (str, parts, is_absolute, drive, root).
+Histories: cold = construct p, then p / s. warm = construct p, str(p), then p / s.
+Reference: removal warm.
+
+Decision / falsifier: "guarded preserves the contract" only if warm-vs-reference and
+cold-vs-reference mismatch counts are 0 over the whole domain for both classes and both lengths.
+Otherwise rejected, with counts and first examples kept.
+
+Cost check: warm chain, n = 256 steps of joinpath('b') from '/a' (POSIX), 'C:/a' (Windows drive)
+and '//srv/share/a' (Windows UNC), calling str() after each construction. At each step record the
+references the child constructor copies from the parent (len(parent._raw_paths), the list.extend
+argument) and compare the final str with removal. Predictions: removal 32,896 copies; original and
+replacement 256; guarded 256 on the POSIX and drive chains and 32,896 on the UNC chain; every final
+string equals removal.
+
+Stopping rule: one run of the whole domain and the three chains. No tuning after the first result.
+Keep every mismatch and every failed prediction.
+
+Limits: AST-extracted classes in CPython 3.14.0, not a CPython build, test suite or patch proposal.
+Small synthetic token domain. Single-threaded. Copy counts are source-level counts, not runtime.
+No claim about arbitrary subclasses, parsers, other Python versions, or elapsed time.
