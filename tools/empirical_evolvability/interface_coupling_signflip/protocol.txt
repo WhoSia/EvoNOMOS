@@ -1,0 +1,78 @@
+# Interface coupling sign-flip — concrete coupling vs relay interface vs DIP vs over-abstraction
+
+Context: C2 HYPOTHESIS in tools/adr_pilot/claim_gates.json — "Architecture x demand sequence x maintainer
+interaction may reverse tradeoffs" (status HYPOTHESIS; no claim-gate change here). The founding question is
+conditional: under which requirements does a structural intervention help, and where does its sign flip?
+MacCormack et al. (2006) report on a toy DSM with 6 clients and 3 implementations and the same 9 dependency
+edges: concrete coupling PC 0.333, a relay interface PC 0.37 (higher), a reversed (DIP-style) interface
+PC 0.19. Those are static propagation-cost values, not a demand-sequence cost, and C2 is still unmeasured.
+
+Question: with k client modules reusing m interchangeable implementations, and demand events split between
+provider-specific changes (share r) and contract-wide changes (share 1-r), at which (r, k) does a structural
+intervention change the sign of its expected change cost: concrete coupling vs a relay interface vs a
+DIP-style interface vs over-abstraction? What runtime indirection does each add?
+
+Classification: exploratory synthetic intervention contrast. The fixture is generated executable Python,
+not observed maintainer edits. No claim-gate change: C2 remains HYPOTHESIS, C5 BLOCKED, LAW-R2 HOLD.
+
+Structures (generated per k clients, m providers; flat modules p0..p{m-1}, c0..c{k-1}, interface, a0..a{k-1}):
+  concrete      providers define compute(x); every client imports all m providers directly and calls the
+                selected one (client may use any provider).
+  relay         interface imports all m providers and dispatches compute(i, x); clients import interface only.
+  dip           interface defines Service (compute raises NotImplementedError); providers import interface
+                and subclass Service with make(); clients import interface and call service.compute(x) on
+                an injected instance. (No composition-root module is counted; see Limits.)
+  over          interface Service; per-client adapter a{j} imports interface and forwards compute(x);
+                client c{j} imports only a{j}. Providers import interface as in dip.
+  partitioned   sensitivity only: concrete layout where client c{j} imports only provider p{j mod m}.
+
+Demand process (T demand events per lifecycle; r in [0,1] = share of provider-specific demands):
+  provider-specific demand (probability r): a change seeded at one provider module, uniformly chosen.
+  contract-wide demand (probability 1-r): the shared contract changes; seeds are all provider modules and
+    the interface module when present.
+Affected set for a demand = the seed modules together with every module that transitively imports a seed
+in the generated fixture's AST-measured import graph. Affected files = |affected set|; propagation count =
+number of non-seed modules in it. One test module is assumed per source module, so regression tests to rerun
+= affected files. Expected change cost E_s(r) = r * mean_i |closure(p_i)| + (1-r) * |closure(seeds_global)|.
+
+Prediction P1 (structure invariants, for every k >= 1, m >= 1):
+  concrete: local k+1, global k+m;  relay: local k+2, global k+m+1;
+  dip: local 1, global k+m+1;       over: local 1, global 2k+m+1.
+Falsifier: any measured closure differs from these values.
+
+Prediction P2 (sign-flip threshold, concrete vs dip): E_dip(r) < E_concrete(r) iff r > 1/(k+1); the
+threshold is independent of m. Grid r = 0.00, 0.01, ..., 1.00; k = 1, 2, ..., 32 (every integer);
+m in {1,2,3,5}. Falsifier: first grid r where dip is strictly better differs from 1/(k+1) by more than
+one grid step (0.0101), or depends on m.
+
+Prediction P3 (dominance): relay never strictly beats concrete; over never strictly beats dip, at any grid
+point. Falsifier: any grid point where it does.
+
+Prediction P4 (MacCormack reproduction): at k=6, m=3 the generated import graphs give PC = 0.3333 concrete,
+0.37 relay, 0.19 dip (tolerance 1e-4). Reported alongside: over PC. Falsifier: any value outside tolerance.
+
+Observation O5 (runtime): measure ns per service call on the generated primary fixture (k=6, m=3) with
+timeit (50,000 calls per repetition, 7 repetitions, min; client function bound locally) for each structure's
+natural call path: concrete c0.compute(0, x); relay c0.compute(0, x); dip c0.compute(provider, x); over
+c0.compute(adapter, x). Reported as ns/call and percent over concrete. No pass/fail threshold; predicted
+qualitatively relay > concrete, over > relay, dip close to concrete.
+
+Prediction P6 (partitioned sensitivity): with partitioned clients the concrete local cost is 1 + k/m and
+the concrete-vs-dip threshold becomes r = m/(k+m), computed on the same grid for m in {1,3}.
+Falsifier: first grid r differs by more than one grid step (0.0101) or any dip win at r below it.
+
+Also reported (not a prediction): setup = module count and source lines per structure, and the amortized
+threshold with T = 100 demand events and setup counted in modules (dip pays +1 module vs concrete):
+dip total cost < concrete total cost iff r > (1 + 1/T) / (k+1).
+
+Behavioral equivalence check: at k=6, m=3 (and k=1, m=1) every structure is executed and must return
+(x * (i+1)) % 97 for every provider i and a fixed input battery, so structures are compared only after their
+observable behavior is shown equal.
+
+Stopping rule: one run of this sealed harness. No tuning after the first result. All predictions and failed
+predictions are kept in result.json and receipt.json.
+
+Limits: synthetic generated fixture and AST-measured import graph; affected set is a static-import
+transitive closure model of propagation and regression scope, not observed edits or maintainer time; no
+composition-root module is counted in any structure (a wiring module in dip would raise dip local by 1 and
+the threshold to about 1/k); runtime is single-machine CPython; no human adjudication, no C5 evidence.
