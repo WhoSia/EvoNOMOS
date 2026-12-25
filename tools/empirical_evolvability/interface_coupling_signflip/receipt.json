@@ -1,0 +1,266 @@
+{
+ "status": "EXPLORATORY synthetic intervention contrast — C2 HYPOTHESIS context only; no claim-gate change (C2 HYPOTHESIS, C5 BLOCKED, LAW-R2 HOLD)",
+ "claim": "C2 HYPOTHESIS context; no gate promotion",
+ "protocol_commit": "2d1f3b3eff608d5dd733371226404bd87a046062",
+ "harness_commit": "2d1f3b3eff608d5dd733371226404bd87a046062",
+ "command": "cd tools/empirical_evolvability/interface_coupling_signflip && python3 run.py > result.json (exit 0)",
+ "python": "3.12.16 (main, Dec 19 2026, 03:02:40) [GCC 14.2.0]",
+ "platform": "Linux-6.12.123-guest-1.2-x86_64-with-glibc2.41",
+ "duration_ms": 572,
+ "recorded": "2026-12-25T14:20:53+09:00",
+ "inputs": {
+  "external_inputs": "none — the four structures are generated deterministic Python fixtures by run.py (k clients, m providers; no random seed needed)",
+  "grid": "k = 1..32 integers, m in {1,2,3,5}, r = 0.00..1.00 step 0.01 (12,928 cells), primary k=6, m=3 (MacCormack toy size)",
+  "behavior_equivalence": "all structures executed and equal to (x*(i+1)) % 97 on the battery (126 checks each at k=6,m=3; 14 each at k=1,m=1)"
+ },
+ "falsifier": "P1 closure formulas; P2 first grid r where dip beats concrete equals 1/(k+1) within one grid step and is independent of m; P3 relay never beats concrete, over never beats dip; P4 PC concrete/relay/dip = 0.3333/0.37/0.19 at k=6,m=3; P6 partitioned threshold m/(k+m)",
+ "result_summary": {
+  "predictions": {
+   "P1": true,
+   "P2": true,
+   "P2_independent_of_m": true,
+   "P3": true,
+   "P4": true,
+   "P5": false,
+   "P6": true,
+   "amortized": true
+  },
+  "primary_k6_m3": {
+   "structures": {
+    "concrete": {
+     "edges": 18,
+     "global_affected": 9,
+     "local": 7.0,
+     "modules": 9,
+     "pc": 0.3333333333333333,
+     "source_lines": 54
+    },
+    "dip": {
+     "edges": 9,
+     "global_affected": 10,
+     "local": 1.0,
+     "modules": 10,
+     "pc": 0.19,
+     "source_lines": 51
+    },
+    "over": {
+     "edges": 15,
+     "global_affected": 16,
+     "local": 1.0,
+     "modules": 16,
+     "pc": 0.14453125,
+     "source_lines": 99
+    },
+    "relay": {
+     "edges": 9,
+     "global_affected": 10,
+     "local": 8.0,
+     "modules": 10,
+     "pc": 0.37,
+     "source_lines": 38
+    }
+   },
+   "threshold_r_star_dip_vs_concrete": 0.14285714285714285,
+   "runtime_ns": {
+    "concrete": 74.3,
+    "dip": 63.7,
+    "over": 82.8,
+    "relay": 91.5
+   },
+   "runtime_over_concrete_pct": {
+    "concrete": 0.0,
+    "dip": -14.3,
+    "over": 11.4,
+    "relay": 23.1
+   }
+  },
+  "grid": {
+   "cells": 12928,
+   "dip_better_than_concrete_cells": 11608,
+   "relay_strictly_better_than_concrete": 0,
+   "over_strictly_better_than_dip": 0,
+   "P1_formula_mismatches": [],
+   "threshold_examples": [
+    {
+     "abs_error": 0.010000000000000009,
+     "analytic": 0.5,
+     "first_grid_r": 0.51,
+     "k": 1,
+     "m": 3
+    },
+    {
+     "abs_error": 0.00666666666666671,
+     "analytic": 0.3333333333333333,
+     "first_grid_r": 0.34,
+     "k": 2,
+     "m": 3
+    },
+    {
+     "abs_error": 0.010000000000000009,
+     "analytic": 0.25,
+     "first_grid_r": 0.26,
+     "k": 3,
+     "m": 3
+    },
+    {
+     "abs_error": 0.009999999999999981,
+     "analytic": 0.2,
+     "first_grid_r": 0.21,
+     "k": 4,
+     "m": 3
+    },
+    {
+     "abs_error": 0.007142857142857145,
+     "analytic": 0.14285714285714285,
+     "first_grid_r": 0.15,
+     "k": 6,
+     "m": 3
+    },
+    {
+     "abs_error": 0.00888888888888889,
+     "analytic": 0.1111111111111111,
+     "first_grid_r": 0.12,
+     "k": 8,
+     "m": 3
+    },
+    {
+     "abs_error": 0.0030769230769230743,
+     "analytic": 0.07692307692307693,
+     "first_grid_r": 0.08,
+     "k": 12,
+     "m": 3
+    },
+    {
+     "abs_error": 0.0011764705882352927,
+     "analytic": 0.058823529411764705,
+     "first_grid_r": 0.06,
+     "k": 16,
+     "m": 3
+    },
+    {
+     "abs_error": 0.010000000000000002,
+     "analytic": 0.04,
+     "first_grid_r": 0.05,
+     "k": 24,
+     "m": 3
+    },
+    {
+     "abs_error": 0.009696969696969697,
+     "analytic": 0.030303030303030304,
+     "first_grid_r": 0.04,
+     "k": 32,
+     "m": 3
+    }
+   ],
+   "k_star_by_r": [
+    {
+     "k_star_analytic": 20,
+     "k_star_grid": 20,
+     "r": 0.05
+    },
+    {
+     "k_star_analytic": 10,
+     "k_star_grid": 10,
+     "r": 0.1
+    },
+    {
+     "k_star_analytic": 5,
+     "k_star_grid": 5,
+     "r": 0.2
+    },
+    {
+     "k_star_analytic": 4,
+     "k_star_grid": 4,
+     "r": 0.25
+    },
+    {
+     "k_star_analytic": 3,
+     "k_star_grid": 3,
+     "r": 0.33
+    }
+   ]
+  },
+  "amortized_T100": {
+   "holds": true,
+   "example_k6_m3": [
+    {
+     "abs_error": 0.0057142857142856995,
+     "analytic": 0.1442857142857143,
+     "first_grid_r": 0.15,
+     "k": 6,
+     "m": 3
+    }
+   ]
+  },
+  "partitioned_sensitivity": {
+   "P6_holds": true,
+   "examples": [
+    {
+     "abs_error": 0.010000000000000009,
+     "analytic": 0.25,
+     "first_grid_r": 0.26,
+     "global_affected": 4,
+     "k": 3,
+     "local": 4.0,
+     "m": 1
+    },
+    {
+     "abs_error": 0.010000000000000009,
+     "analytic": 0.5,
+     "first_grid_r": 0.51,
+     "global_affected": 6,
+     "k": 3,
+     "local": 2.0,
+     "m": 3
+    },
+    {
+     "abs_error": 0.007142857142857145,
+     "analytic": 0.14285714285714285,
+     "first_grid_r": 0.15,
+     "global_affected": 7,
+     "k": 6,
+     "local": 7.0,
+     "m": 1
+    },
+    {
+     "abs_error": 0.00666666666666671,
+     "analytic": 0.3333333333333333,
+     "first_grid_r": 0.34,
+     "global_affected": 9,
+     "k": 6,
+     "local": 3.0,
+     "m": 3
+    },
+    {
+     "abs_error": 0.0030769230769230743,
+     "analytic": 0.07692307692307693,
+     "first_grid_r": 0.08,
+     "global_affected": 13,
+     "k": 12,
+     "local": 13.0,
+     "m": 1
+    },
+    {
+     "abs_error": 0.009999999999999981,
+     "analytic": 0.2,
+     "first_grid_r": 0.21,
+     "global_affected": 15,
+     "k": 12,
+     "local": 5.0,
+     "m": 3
+    }
+   ]
+  },
+  "observations": [
+   "PC is not monotone in change cost: over-abstraction has the lowest PC (0.1445) at k=6,m=3 while its global affected set is 16 files versus 10 for dip and its runtime is highest.",
+   "Relay interface is strictly dominated by concrete coupling at every grid point (it adds one affected file per event); an interface pays only when it inverts the dependency direction (dip) or absorbs provider variation for many clients.",
+   "Synthetic model: affected sets come from the generated fixture's static import closure, not observed maintainer edits; runtime measured on this machine's CPython."
+  ]
+ },
+ "files_sha256": {
+  "protocol.txt": "e0f9ed8ddeb709088e9f3534e79f1a7efab613329544979449d4d5a38012add1",
+  "run.py": "19445a639105697bf8b46c918a4d19d9354ea83349c3dfb04c7a4f37efbb22e3",
+  "result.json": "37ec125a3181c970f73221ffbfe163892c50cc785bda1720f27e0cfb7a6070f4"
+ },
+ "notes": "Synthetic generated fixture + AST-measured import graph; affected set is a static-import transitive closure model (propagation / regression scope), not observed edits or maintainer time. P5 failed as predicted: measured ns/call concrete 74.3, dip 63.7 (-14.3%), over 82.8 (+11.4%), relay 91.5 (+23.1) — dip is slightly faster because the concrete fixture pays an index lookup while dip pays none; over is cheaper than relay because the relay interface also indexes its provider tuple. P1-P4, P6 and amortization held. PC is not monotone in change cost: over-abstraction has the lowest PC (0.1445) while its affected set (16) and runtime are the largest. No composition-root module is counted; a wiring module in dip would raise dip local by 1 and the threshold to about 1/k. C2 remains HYPOTHESIS."
+}
