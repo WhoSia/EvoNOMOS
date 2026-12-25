@@ -30,6 +30,7 @@ Shared by every AI working here (GPT and Claude). Chat memory does not carry ove
 - Before pushing, fetch and rebase if `main` moved. After pushing, read back author, committer and trailers.
 
 ## Keep it from sprawling
+- Anti-rabbit-hole: any detailed case or micro counterexample gets a verdict (pass / fail / boundary) within at most 1–2 cycles and is closed; do not start another micro case on the same line. If it does not directly advance the founding question — the effect size and sign flip of a structural intervention — move it to `PARKED` at once and return to the real-scale C2 structural intervention and sign-flip test.
 - Before adding a file, extend an existing one. A new experiment gets one folder under `tools/empirical_evolvability/`, named by subject, never by date, session, loop number or model.
 - One line per experiment in that directory's README. Do not add status text to the root README beyond its gate table; update the table when `claim_gates.json` changes.
 - Keep at most three research lines open. Before opening a fourth, close or park one and say why.
