@@ -1,0 +1,75 @@
+# Pathlib cache-repair closeout — CPython 3.14.0 test_pathlib inputs and the complete-UNC boundary
+
+Context: ../ (pathlib_cache_repair) showed guarded compression matched the cache-free removal contract on
+the sealed synthetic token domain (214,742 cases per variant), and ../pathlib_intervention/incomplete_unc_history/
+found the incomplete-UNC counterexample. The proposed next step was to replay the real CPython 3.14.0
+test_pathlib inputs and to settle the safe-compression boundary once: can complete UNC drives be re-admitted?
+
+Question 1: On literal inputs extracted from the CPython v3.14.0 test_pathlib test package, does the guarded
+variant match the cache-free removal reference (0 cold, 0 warm mismatches), while the original still fails?
+
+Question 2 (boundary, single check): can the guard be relaxed to also compress when the joined path's
+splitroot drive is a complete ordinary UNC share? Complete ordinary UNC share means the drive, with '/' read
+as '\\', starts with '\\\\' and its remainder splits on '\\' into at least two parts whose first is not in
+{'', '?', '.'} and whose second is not in {'', '.', '..'}.
+
+Inputs (immutable, python/cpython tag v3.14.0):
+  Lib/pathlib/__init__.py
+    git blob 12cf9f579cb32d3a1f0ac85924a028f8fadf2cdc
+    sha256   66b69c1a661f64298eb8f347a3f26a859e2a95ddc8abcf6bcb91c670439bc72a
+  Lib/test/test_pathlib/test_pathlib.py
+    git blob 177646724b0731f3ede2afa0b3c359b558605e3c
+    sha256   faf8227a57c74b5be6226c6984e10b5b26205b2e5b9a60e672fee31489752b42
+  Lib/test/test_pathlib/test_join.py
+    git blob f1a24204b4c30aab772683c5d00e6e99abd75cd3
+    sha256   dedce529e25ecd32ff143fa0ab01c328ded31ac9368e0573e2ecb80d84d6447a
+  Lib/test/test_pathlib/test_join_posix.py
+    git blob d24fb1087c917c5db6ca4b1987100e93c45da89c
+    sha256   999694e58f17faa73ce7edba33d8e54e09b952f48b05d8364a4ad41a8e1f120e
+  Lib/test/test_pathlib/test_join_windows.py
+    git blob 2cc634f25efc6827828fbf9f752ca763e886f811
+    sha256   b8ce199e4d509ac27eb321665bb029edf4c8e7c6dea856a5f8d3e9e890c67154
+
+Provenance note: the earlier ../pathlib_cache_repair protocol named blobs 6c07cd9a / 51359cec as v3.14.0.
+Those two are python/cpython commit d9b4eef71e79 (the 2025-10-10 thread-safety fix, gh-139001/gh-139066)
+and its parent — not the v3.14.0 tag blob 12cf9f. The same _raw_path join-cache code is present in both.
+This closeout uses the actual v3.14.0 tag files and checks whether the original still fails on the sealed
+token domain.
+
+Variants (PurePath classes AST-extracted from the v3.14.0 source as in ../run.py):
+  original     v3.14.0 source unchanged.
+  removal      v3.14.0 source with _raw_path replaced by the cache-free body shipped in v3.14.6:
+               "if len(paths) == 1: return paths[0]; elif paths: return self.parser.join(*paths);
+               else: return ''".
+  guarded      original with compression only when splitroot(joined)[0] does not start with '//' or '\\'.
+  guarded_unc  guarded relaxed: compression also allowed when splitroot(joined)[0] is a complete ordinary
+               UNC share. (Boundary candidate, tested once.)
+
+Corpora:
+  T (CPython test_pathlib literals), extracted from the four test files' ASTs:
+    - constructor tuples: every call to cls / P / PureWindowsPath / PurePosixPath / PurePath / W whose
+      positional arguments are all string constants and which has no keyword arguments (deduplicated);
+    - join suffixes: every all-string-constant joinpath(...) call and every `<expr> / '<str>'` right
+      operand (deduplicated).
+    For each PurePath class: every constructor tuple (cold and warm vs removal), and every constructor
+    tuple x join suffix pair (cold and warm vs removal).
+  D (sealed token domain), same as ../run.py: W has 21 tokens, P has 10 tokens; argument tuples of length 2
+    and 3 over a class's token set, suffix in the same set; 214,742 cases per variant across both classes.
+
+Observations per case: (str, parts, is_absolute, drive, root). cold = construct then join; warm = construct,
+str(), then join. Reference = removal warm.
+Decision: "guarded holds on T and D" only if its cold-vs-reference and warm-vs-reference mismatch counts are
+0 on both T and D. Boundary candidate guarded_unc is accepted only if its mismatch counts are 0 on T and D;
+otherwise rejected with counts and first examples kept.
+
+Cost check: warm chain of n = 64 steps of joinpath('b') from '/a' (PurePosixPath), 'C:/a', '//srv/share/a'
+and '//?/C:/a' (PureWindowsPath). copies = sum of len(p._raw_paths) recorded after str(p) at each step; the
+final string must equal removal.
+
+Stopping rule: one run of this sealed harness. No tuning after the first result, and no further micro edge
+case on this line. Verdict is final for the pathlib cache-repair line: CLOSED / SCOPED either way, no
+claim-gate change (C1/C3 scoped context only).
+
+Limits: AST-extracted classes run on the python 3.14.0 build in the environment, not a CPython build or the
+test suite itself; literal extraction only (loop variables and tables referenced by name are excluded);
+single-threaded; copy counts are source-level counts, not runtime.
