@@ -1,0 +1,257 @@
+{
+ "status": "CLOSED / SCOPED — guarded compressed raw-path cache holds on CPython v3.14.0 test_pathlib literal inputs and the sealed token domain; the complete-UNC relaxation is rejected; the pathlib cache-repair line is closed",
+ "claim": "C1/C3 scoped context only; no claim-gate change",
+ "protocol_commit": "dc44f4f95813b6eb1780c7d285462924be5e5702",
+ "harness_commit": "dc44f4f95813b6eb1780c7d285462924be5e5702",
+ "command": "cd tools/empirical_evolvability/pathlib_cache_repair/closeout && uv run -q --no-project --python 3.14.0 python run.py <v3.14.0 Lib/pathlib/__init__.py> <dir with the four v3.14.0 test_pathlib files> > result.json (exit 0)",
+ "python": "3.14.0 (main, Nov 19 2025, 22:48:15) [Clang 21.1.4 ]",
+ "uv": "0.13.12 (x86_64-unknown-linux-musl)",
+ "platform": "Linux-6.12.123-guest-1.2-x86_64-with-glibc2.41",
+ "duration_ms": 13376,
+ "recorded": "2026-12-25T14:19:17+09:00",
+ "inputs": {
+  "pre_git_blob": "12cf9f579cb32d3a1f0ac85924a028f8fadf2cdc",
+  "pre_sha256": "66b69c1a661f64298eb8f347a3f26a859e2a95ddc8abcf6bcb91c670439bc72a",
+  "tests": {
+   "test_join.py": {
+    "git_blob": "f1a24204b4c30aab772683c5d00e6e99abd75cd3",
+    "sha256": "dedce529e25ecd32ff143fa0ab01c328ded31ac9368e0573e2ecb80d84d6447a"
+   },
+   "test_join_posix.py": {
+    "git_blob": "d24fb1087c917c5db6ca4b1987100e93c45da89c",
+    "sha256": "999694e58f17faa73ce7edba33d8e54e09b952f48b05d8364a4ad41a8e1f120e"
+   },
+   "test_join_windows.py": {
+    "git_blob": "2cc634f25efc6827828fbf9f752ca763e886f811",
+    "sha256": "b8ce199e4d509ac27eb321665bb029edf4c8e7c6dea856a5f8d3e9e890c67154"
+   },
+   "test_pathlib.py": {
+    "git_blob": "177646724b0731f3ede2afa0b3c359b558605e3c",
+    "sha256": "faf8227a57c74b5be6226c6984e10b5b26205b2e5b9a60e672fee31489752b42"
+   }
+  },
+  "materialize": "gh api repos/python/cpython/git/blobs/<blob> --jq .content | base64 -d > <file>  (pre)  ;  gh api repos/python/cpython/contents/Lib/test/test_pathlib/<file>?ref=v3.14.0 --jq .content | base64 -d > <file>  (tests)",
+  "provenance_correction": "Earlier ../protocol.txt named blobs 6c07cd9a/51359cec as v3.14.0; those are python/cpython commit d9b4eef71e79 (2025-10-10 thread-safety fix gh-139001/gh-139066) and its parent. This closeout uses the actual v3.14.0 tag blobs and reproduces the same 65/1721 counterexample counts on the sealed token domain."
+ },
+ "falsifier": "guarded warm-vs-reference or cold-vs-reference mismatch above 0 on T or D; guarded_unc accepted only if 0 on both; original fails on D",
+ "result_summary": {
+  "extraction": {
+   "constructor_tuples": 270,
+   "join_suffixes": 124
+  },
+  "test_corpus": {
+   "join_cases_per_class": 33480,
+   "ctor_cases_per_class": 270,
+   "guarded_mismatches": 0,
+   "guarded_unc_mismatches": 0,
+   "original_mismatches": 0,
+   "note": "The literal test_pathlib corpus does not contain the counterexample combination; the counterexample lives on the sealed token domain D."
+  },
+  "token_domain": {
+   "cases_per_variant": 214742,
+   "original_warm_vs_ref": {
+    "PureWindowsPath_L2": 65,
+    "PureWindowsPath_L3": 1721,
+    "PurePosixPath_L2": 0,
+    "PurePosixPath_L3": 0
+   },
+   "guarded_warm_vs_ref": {
+    "PureWindowsPath_L2": 0,
+    "PureWindowsPath_L3": 0,
+    "PurePosixPath_L2": 0,
+    "PurePosixPath_L3": 0
+   },
+   "guarded_unc_warm_vs_ref": {
+    "PureWindowsPath_L2": 4,
+    "PureWindowsPath_L3": 120,
+    "PurePosixPath_L2": 0,
+    "PurePosixPath_L3": 0
+   },
+   "guarded_unc_first_example": {
+    "args": [
+     "//s",
+     "a"
+    ],
+    "cold": [
+     "\\\\s\\",
+     [
+      "\\\\s\\"
+     ],
+     true,
+     "\\\\s\\",
+     ""
+    ],
+    "ref": [
+     "\\\\s\\",
+     [
+      "\\\\s\\"
+     ],
+     true,
+     "\\\\s\\",
+     ""
+    ],
+    "suffix": "/",
+    "warm": [
+     "\\\\s\\a\\",
+     [
+      "\\\\s\\a\\"
+     ],
+     true,
+     "\\\\s\\a",
+     "\\"
+    ]
+   }
+  },
+  "chains": [
+   {
+    "chain": "posix",
+    "copies": 64,
+    "final_equals_removal": true,
+    "n": 64,
+    "raw_args_after_warm": 2,
+    "variant": "original"
+   },
+   {
+    "chain": "win_drive",
+    "copies": 64,
+    "final_equals_removal": true,
+    "n": 64,
+    "raw_args_after_warm": 2,
+    "variant": "original"
+   },
+   {
+    "chain": "win_unc_share",
+    "copies": 64,
+    "final_equals_removal": true,
+    "n": 64,
+    "raw_args_after_warm": 2,
+    "variant": "original"
+   },
+   {
+    "chain": "win_unc_device",
+    "copies": 64,
+    "final_equals_removal": true,
+    "n": 64,
+    "raw_args_after_warm": 2,
+    "variant": "original"
+   },
+   {
+    "chain": "posix",
+    "copies": 2080,
+    "final_equals_removal": true,
+    "n": 64,
+    "raw_args_after_warm": 65,
+    "variant": "removal"
+   },
+   {
+    "chain": "win_drive",
+    "copies": 2080,
+    "final_equals_removal": true,
+    "n": 64,
+    "raw_args_after_warm": 65,
+    "variant": "removal"
+   },
+   {
+    "chain": "win_unc_share",
+    "copies": 2080,
+    "final_equals_removal": true,
+    "n": 64,
+    "raw_args_after_warm": 65,
+    "variant": "removal"
+   },
+   {
+    "chain": "win_unc_device",
+    "copies": 2080,
+    "final_equals_removal": true,
+    "n": 64,
+    "raw_args_after_warm": 65,
+    "variant": "removal"
+   },
+   {
+    "chain": "posix",
+    "copies": 64,
+    "final_equals_removal": true,
+    "n": 64,
+    "raw_args_after_warm": 2,
+    "variant": "guarded"
+   },
+   {
+    "chain": "win_drive",
+    "copies": 64,
+    "final_equals_removal": true,
+    "n": 64,
+    "raw_args_after_warm": 2,
+    "variant": "guarded"
+   },
+   {
+    "chain": "win_unc_share",
+    "copies": 2080,
+    "final_equals_removal": true,
+    "n": 64,
+    "raw_args_after_warm": 65,
+    "variant": "guarded"
+   },
+   {
+    "chain": "win_unc_device",
+    "copies": 2080,
+    "final_equals_removal": true,
+    "n": 64,
+    "raw_args_after_warm": 65,
+    "variant": "guarded"
+   },
+   {
+    "chain": "posix",
+    "copies": 64,
+    "final_equals_removal": true,
+    "n": 64,
+    "raw_args_after_warm": 2,
+    "variant": "guarded_unc"
+   },
+   {
+    "chain": "win_drive",
+    "copies": 64,
+    "final_equals_removal": true,
+    "n": 64,
+    "raw_args_after_warm": 2,
+    "variant": "guarded_unc"
+   },
+   {
+    "chain": "win_unc_share",
+    "copies": 64,
+    "final_equals_removal": true,
+    "n": 64,
+    "raw_args_after_warm": 2,
+    "variant": "guarded_unc"
+   },
+   {
+    "chain": "win_unc_device",
+    "copies": 2080,
+    "final_equals_removal": true,
+    "n": 64,
+    "raw_args_after_warm": 65,
+    "variant": "guarded_unc"
+   }
+  ],
+  "verdict": {
+   "boundary": "guarded (no compression on any UNC-like drive) stands; complete-UNC relaxation rejected",
+   "guarded_holds_on_D": true,
+   "guarded_holds_on_T": true,
+   "guarded_mismatch_total_D": 0,
+   "guarded_mismatch_total_T": 0,
+   "guarded_unc_accepted": false,
+   "guarded_unc_mismatch_total_D": 124,
+   "guarded_unc_mismatch_total_T": 0,
+   "line_status": "CLOSED / SCOPED",
+   "original_fails_on_D": true,
+   "original_fails_on_T": false,
+   "original_mismatch_total_D": 1786,
+   "original_mismatch_total_T": 0
+  }
+ },
+ "files_sha256": {
+  "protocol.txt": "b6ca451aef1bb32b858e77c9744cc2004b1c8e218cbb4ed9de5660272e96c6a4",
+  "run.py": "d8d3f7b0582890ba97da04e7eb0b8d1a04ed62542f47901880d0c0ac6cc45b49",
+  "result.json": "23b060602a9fab47e92060cdeaf0ff952c6a202f439a725b0af936f2abb2bf30"
+ },
+ "notes": "Boundary check done once: relaxing the guard to compress complete ordinary UNC shares (joined splitroot drive \\\\server\\share) produced 4 + 120 warm mismatches on the sealed token domain (e.g. args ('//s','a') suffix '/' : an incomplete UNC prefix plus a segment can form a complete-looking UNC drive), though 0 on the literal test_pathlib corpus. Relaxation rejected; the conservative guarded variant (no compression on any UNC-like drive) stands and remains the line's boundary. On the sealed domain the original reproduces 65/9261 and 1721/194481 warm mismatches on actual v3.14.0 source; guarded is 0. Chains n=64: guarded keeps 64 copies on POSIX and drive chains and 2080 on UNC/device chains (removal 2080); guarded_unc would cut complete-UNC chain to 64 but was rejected. No further micro edge case is opened on this line (AGENTS.md anti-rabbit-hole rule)."
+}

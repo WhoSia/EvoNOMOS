@@ -4,9 +4,10 @@ Each experiment keeps its question, frozen inputs, outputs and receipt together.
 
 | Item | Question | Standing |
 | --- | --- | --- |
-| [`pathlib_intervention/`](pathlib_intervention) | Do cold and warm path representations keep the same public behavior under concurrency? | Scoped diagnostic |
-| [`pathlib_intervention/incomplete_unc_history/`](pathlib_intervention/incomplete_unc_history) | Does a cached representation change results for incomplete UNC inputs? | Exploratory counterexample (yes, on CPython 3.14.0) |
-| [`pathlib_cache_repair/`](pathlib_cache_repair) | Can a guarded compressed raw-path cache keep the cache-free contract on small PurePath inputs? | Exploratory; guarded matches the reference on 214,742 cases per variant; UNC-like drives lose compression |
+| [`pathlib_intervention/`](pathlib_intervention) | Do cold and warm path representations keep the same public behavior under concurrency? | CLOSED / SCOPED — diagnostic closed with the pathlib line |
+| [`pathlib_intervention/incomplete_unc_history/`](pathlib_intervention/incomplete_unc_history) | Does a cached representation change results for incomplete UNC inputs? | CLOSED / SCOPED — counterexample (yes, on CPython 3.14.0); no further micro cases |
+| [`pathlib_cache_repair/`](pathlib_cache_repair) | Can a guarded compressed raw-path cache keep the cache-free contract on small PurePath inputs? | CLOSED / SCOPED — guarded matches removal on 214,742 cases; UNC-like drives lose compression |
+| [`pathlib_cache_repair/closeout/`](pathlib_cache_repair/closeout) | Does the guarded cache hold on CPython 3.14.0 test_pathlib literal inputs, and can complete UNC drives be re-admitted? | **CLOSED / SCOPED** — guarded 0 mismatches on test_pathlib literals and 214,742 sealed cases; complete-UNC relaxation rejected (124 mismatches); line closed |
 | [`pathlib_prediction/`](pathlib_prediction) | Do temporal-split rankers predict files changed later? | **PARKED (instrumental inversion — changed-file leakage benchmark, not a structural intervention or sign-flip test)**. Resume only as a ranker inside a real C2 intervention cohort. |
 | [`retrospective_cohort/`](retrospective_cohort) | What do simple rankers reach on fix commits? | **PARKED (instrumental inversion — changed-file leakage benchmark, not a structural intervention or sign-flip test)**. Resume only inside a real C2 intervention cohort. |
 | [`retrospective_cohort/message_history/`](retrospective_cohort/message_history) | Without file names, does retrieval over past commit subjects beat frequency and path words? | **PARKED (instrumental inversion — changed-file leakage benchmark, not a structural intervention or sign-flip test)**. Resume only inside a real C2 intervention cohort. |

@@ -1,0 +1,887 @@
+{
+ "chains": [
+  {
+   "chain": "posix",
+   "copies": 64,
+   "final_equals_removal": true,
+   "n": 64,
+   "raw_args_after_warm": 2,
+   "variant": "original"
+  },
+  {
+   "chain": "win_drive",
+   "copies": 64,
+   "final_equals_removal": true,
+   "n": 64,
+   "raw_args_after_warm": 2,
+   "variant": "original"
+  },
+  {
+   "chain": "win_unc_share",
+   "copies": 64,
+   "final_equals_removal": true,
+   "n": 64,
+   "raw_args_after_warm": 2,
+   "variant": "original"
+  },
+  {
+   "chain": "win_unc_device",
+   "copies": 64,
+   "final_equals_removal": true,
+   "n": 64,
+   "raw_args_after_warm": 2,
+   "variant": "original"
+  },
+  {
+   "chain": "posix",
+   "copies": 2080,
+   "final_equals_removal": true,
+   "n": 64,
+   "raw_args_after_warm": 65,
+   "variant": "removal"
+  },
+  {
+   "chain": "win_drive",
+   "copies": 2080,
+   "final_equals_removal": true,
+   "n": 64,
+   "raw_args_after_warm": 65,
+   "variant": "removal"
+  },
+  {
+   "chain": "win_unc_share",
+   "copies": 2080,
+   "final_equals_removal": true,
+   "n": 64,
+   "raw_args_after_warm": 65,
+   "variant": "removal"
+  },
+  {
+   "chain": "win_unc_device",
+   "copies": 2080,
+   "final_equals_removal": true,
+   "n": 64,
+   "raw_args_after_warm": 65,
+   "variant": "removal"
+  },
+  {
+   "chain": "posix",
+   "copies": 64,
+   "final_equals_removal": true,
+   "n": 64,
+   "raw_args_after_warm": 2,
+   "variant": "guarded"
+  },
+  {
+   "chain": "win_drive",
+   "copies": 64,
+   "final_equals_removal": true,
+   "n": 64,
+   "raw_args_after_warm": 2,
+   "variant": "guarded"
+  },
+  {
+   "chain": "win_unc_share",
+   "copies": 2080,
+   "final_equals_removal": true,
+   "n": 64,
+   "raw_args_after_warm": 65,
+   "variant": "guarded"
+  },
+  {
+   "chain": "win_unc_device",
+   "copies": 2080,
+   "final_equals_removal": true,
+   "n": 64,
+   "raw_args_after_warm": 65,
+   "variant": "guarded"
+  },
+  {
+   "chain": "posix",
+   "copies": 64,
+   "final_equals_removal": true,
+   "n": 64,
+   "raw_args_after_warm": 2,
+   "variant": "guarded_unc"
+  },
+  {
+   "chain": "win_drive",
+   "copies": 64,
+   "final_equals_removal": true,
+   "n": 64,
+   "raw_args_after_warm": 2,
+   "variant": "guarded_unc"
+  },
+  {
+   "chain": "win_unc_share",
+   "copies": 64,
+   "final_equals_removal": true,
+   "n": 64,
+   "raw_args_after_warm": 2,
+   "variant": "guarded_unc"
+  },
+  {
+   "chain": "win_unc_device",
+   "copies": 2080,
+   "final_equals_removal": true,
+   "n": 64,
+   "raw_args_after_warm": 65,
+   "variant": "guarded_unc"
+  }
+ ],
+ "extraction": {
+  "constructor_tuples": 270,
+  "join_suffixes": 124
+ },
+ "inputs": {
+  "pre": {
+   "git_blob": "12cf9f579cb32d3a1f0ac85924a028f8fadf2cdc",
+   "sha256": "66b69c1a661f64298eb8f347a3f26a859e2a95ddc8abcf6bcb91c670439bc72a"
+  },
+  "tests": {
+   "test_join.py": {
+    "git_blob": "f1a24204b4c30aab772683c5d00e6e99abd75cd3",
+    "sha256": "dedce529e25ecd32ff143fa0ab01c328ded31ac9368e0573e2ecb80d84d6447a"
+   },
+   "test_join_posix.py": {
+    "git_blob": "d24fb1087c917c5db6ca4b1987100e93c45da89c",
+    "sha256": "999694e58f17faa73ce7edba33d8e54e09b952f48b05d8364a4ad41a8e1f120e"
+   },
+   "test_join_windows.py": {
+    "git_blob": "2cc634f25efc6827828fbf9f752ca763e886f811",
+    "sha256": "b8ce199e4d509ac27eb321665bb029edf4c8e7c6dea856a5f8d3e9e890c67154"
+   },
+   "test_pathlib.py": {
+    "git_blob": "177646724b0731f3ede2afa0b3c359b558605e3c",
+    "sha256": "faf8227a57c74b5be6226c6984e10b5b26205b2e5b9a60e672fee31489752b42"
+   }
+  }
+ },
+ "python": "3.14.0",
+ "runtime": "3.14.0 (main, Nov 19 2025, 22:48:15) [Clang 21.1.4 ]",
+ "test_corpus": {
+  "guarded": {
+   "PurePosixPath": {
+    "ctor_cases": 270,
+    "ctor_cold_mismatch": 0,
+    "ctor_warm_mismatch": 0,
+    "examples": [],
+    "join_cases": 33480,
+    "join_cold_mismatch": 0,
+    "join_warm_mismatch": 0
+   },
+   "PureWindowsPath": {
+    "ctor_cases": 270,
+    "ctor_cold_mismatch": 0,
+    "ctor_warm_mismatch": 0,
+    "examples": [],
+    "join_cases": 33480,
+    "join_cold_mismatch": 0,
+    "join_warm_mismatch": 0
+   }
+  },
+  "guarded_unc": {
+   "PurePosixPath": {
+    "ctor_cases": 270,
+    "ctor_cold_mismatch": 0,
+    "ctor_warm_mismatch": 0,
+    "examples": [],
+    "join_cases": 33480,
+    "join_cold_mismatch": 0,
+    "join_warm_mismatch": 0
+   },
+   "PureWindowsPath": {
+    "ctor_cases": 270,
+    "ctor_cold_mismatch": 0,
+    "ctor_warm_mismatch": 0,
+    "examples": [],
+    "join_cases": 33480,
+    "join_cold_mismatch": 0,
+    "join_warm_mismatch": 0
+   }
+  },
+  "original": {
+   "PurePosixPath": {
+    "ctor_cases": 270,
+    "ctor_cold_mismatch": 0,
+    "ctor_warm_mismatch": 0,
+    "examples": [],
+    "join_cases": 33480,
+    "join_cold_mismatch": 0,
+    "join_warm_mismatch": 0
+   },
+   "PureWindowsPath": {
+    "ctor_cases": 270,
+    "ctor_cold_mismatch": 0,
+    "ctor_warm_mismatch": 0,
+    "examples": [],
+    "join_cases": 33480,
+    "join_cold_mismatch": 0,
+    "join_warm_mismatch": 0
+   }
+  }
+ },
+ "token_domain": {
+  "guarded": {
+   "PurePosixPath_L2": {
+    "cases": 1000,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 0,
+    "examples": [],
+    "warm_vs_ref": 0
+   },
+   "PurePosixPath_L3": {
+    "cases": 10000,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 0,
+    "examples": [],
+    "warm_vs_ref": 0
+   },
+   "PureWindowsPath_L2": {
+    "cases": 9261,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 0,
+    "examples": [],
+    "warm_vs_ref": 0
+   },
+   "PureWindowsPath_L3": {
+    "cases": 194481,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 0,
+    "examples": [],
+    "warm_vs_ref": 0
+   }
+  },
+  "guarded_unc": {
+   "PurePosixPath_L2": {
+    "cases": 1000,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 0,
+    "examples": [],
+    "warm_vs_ref": 0
+   },
+   "PurePosixPath_L3": {
+    "cases": 10000,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 0,
+    "examples": [],
+    "warm_vs_ref": 0
+   },
+   "PureWindowsPath_L2": {
+    "cases": 9261,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 4,
+    "examples": [
+     {
+      "args": [
+       "//s",
+       "a"
+      ],
+      "cold": [
+       "\\\\s\\",
+       [
+        "\\\\s\\"
+       ],
+       true,
+       "\\\\s\\",
+       ""
+      ],
+      "ref": [
+       "\\\\s\\",
+       [
+        "\\\\s\\"
+       ],
+       true,
+       "\\\\s\\",
+       ""
+      ],
+      "suffix": "/",
+      "warm": [
+       "\\\\s\\a\\",
+       [
+        "\\\\s\\a\\"
+       ],
+       true,
+       "\\\\s\\a",
+       "\\"
+      ]
+     },
+     {
+      "args": [
+       "//s",
+       "a"
+      ],
+      "cold": [
+       "\\\\s\\a\\",
+       [
+        "\\\\s\\a\\"
+       ],
+       true,
+       "\\\\s\\a",
+       "\\"
+      ],
+      "ref": [
+       "\\\\s\\a\\",
+       [
+        "\\\\s\\a\\"
+       ],
+       true,
+       "\\\\s\\a",
+       "\\"
+      ],
+      "suffix": "//s",
+      "warm": [
+       "\\\\s",
+       [
+        "\\\\s"
+       ],
+       true,
+       "\\\\s",
+       ""
+      ]
+     },
+     {
+      "args": [
+       "//s",
+       " "
+      ],
+      "cold": [
+       "\\\\s\\",
+       [
+        "\\\\s\\"
+       ],
+       true,
+       "\\\\s\\",
+       ""
+      ],
+      "ref": [
+       "\\\\s\\",
+       [
+        "\\\\s\\"
+       ],
+       true,
+       "\\\\s\\",
+       ""
+      ],
+      "suffix": "/",
+      "warm": [
+       "\\\\s\\ \\",
+       [
+        "\\\\s\\ \\"
+       ],
+       true,
+       "\\\\s\\ ",
+       "\\"
+      ]
+     },
+     {
+      "args": [
+       "//s",
+       " "
+      ],
+      "cold": [
+       "\\\\s\\ \\",
+       [
+        "\\\\s\\ \\"
+       ],
+       true,
+       "\\\\s\\ ",
+       "\\"
+      ],
+      "ref": [
+       "\\\\s\\ \\",
+       [
+        "\\\\s\\ \\"
+       ],
+       true,
+       "\\\\s\\ ",
+       "\\"
+      ],
+      "suffix": "//s",
+      "warm": [
+       "\\\\s",
+       [
+        "\\\\s"
+       ],
+       true,
+       "\\\\s",
+       ""
+      ]
+     }
+    ],
+    "warm_vs_ref": 4
+   },
+   "PureWindowsPath_L3": {
+    "cases": 194481,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 120,
+    "examples": [
+     {
+      "args": [
+       "",
+       "//s",
+       "a"
+      ],
+      "cold": [
+       "\\\\s\\",
+       [
+        "\\\\s\\"
+       ],
+       true,
+       "\\\\s\\",
+       ""
+      ],
+      "ref": [
+       "\\\\s\\",
+       [
+        "\\\\s\\"
+       ],
+       true,
+       "\\\\s\\",
+       ""
+      ],
+      "suffix": "/",
+      "warm": [
+       "\\\\s\\a\\",
+       [
+        "\\\\s\\a\\"
+       ],
+       true,
+       "\\\\s\\a",
+       "\\"
+      ]
+     },
+     {
+      "args": [
+       "",
+       "//s",
+       "a"
+      ],
+      "cold": [
+       "\\\\s\\a\\",
+       [
+        "\\\\s\\a\\"
+       ],
+       true,
+       "\\\\s\\a",
+       "\\"
+      ],
+      "ref": [
+       "\\\\s\\a\\",
+       [
+        "\\\\s\\a\\"
+       ],
+       true,
+       "\\\\s\\a",
+       "\\"
+      ],
+      "suffix": "//s",
+      "warm": [
+       "\\\\s",
+       [
+        "\\\\s"
+       ],
+       true,
+       "\\\\s",
+       ""
+      ]
+     },
+     {
+      "args": [
+       "",
+       "//s",
+       " "
+      ],
+      "cold": [
+       "\\\\s\\",
+       [
+        "\\\\s\\"
+       ],
+       true,
+       "\\\\s\\",
+       ""
+      ],
+      "ref": [
+       "\\\\s\\",
+       [
+        "\\\\s\\"
+       ],
+       true,
+       "\\\\s\\",
+       ""
+      ],
+      "suffix": "/",
+      "warm": [
+       "\\\\s\\ \\",
+       [
+        "\\\\s\\ \\"
+       ],
+       true,
+       "\\\\s\\ ",
+       "\\"
+      ]
+     },
+     {
+      "args": [
+       "",
+       "//s",
+       " "
+      ],
+      "cold": [
+       "\\\\s\\ \\",
+       [
+        "\\\\s\\ \\"
+       ],
+       true,
+       "\\\\s\\ ",
+       "\\"
+      ],
+      "ref": [
+       "\\\\s\\ \\",
+       [
+        "\\\\s\\ \\"
+       ],
+       true,
+       "\\\\s\\ ",
+       "\\"
+      ],
+      "suffix": "//s",
+      "warm": [
+       "\\\\s",
+       [
+        "\\\\s"
+       ],
+       true,
+       "\\\\s",
+       ""
+      ]
+     }
+    ],
+    "warm_vs_ref": 120
+   }
+  },
+  "original": {
+   "PurePosixPath_L2": {
+    "cases": 1000,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 0,
+    "examples": [],
+    "warm_vs_ref": 0
+   },
+   "PurePosixPath_L3": {
+    "cases": 10000,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 0,
+    "examples": [],
+    "warm_vs_ref": 0
+   },
+   "PureWindowsPath_L2": {
+    "cases": 9261,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 65,
+    "examples": [
+     {
+      "args": [
+       "//",
+       "."
+      ],
+      "cold": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ],
+      "ref": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ],
+      "suffix": "",
+      "warm": [
+       "\\\\.",
+       [
+        "\\\\."
+       ],
+       true,
+       "\\\\.",
+       ""
+      ]
+     },
+     {
+      "args": [
+       "//",
+       "."
+      ],
+      "cold": [
+       "\\\\\\",
+       [
+        "\\\\\\"
+       ],
+       true,
+       "\\\\\\",
+       ""
+      ],
+      "ref": [
+       "\\\\\\",
+       [
+        "\\\\\\"
+       ],
+       true,
+       "\\\\\\",
+       ""
+      ],
+      "suffix": "/",
+      "warm": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ]
+     },
+     {
+      "args": [
+       "//",
+       "."
+      ],
+      "cold": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ],
+      "ref": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ],
+      "suffix": "//",
+      "warm": [
+       "\\\\",
+       [
+        "\\\\"
+       ],
+       true,
+       "\\\\",
+       ""
+      ]
+     },
+     {
+      "args": [
+       "//",
+       "a"
+      ],
+      "cold": [
+       "\\\\a\\",
+       [
+        "\\\\a\\"
+       ],
+       true,
+       "\\\\a\\",
+       ""
+      ],
+      "ref": [
+       "\\\\a\\",
+       [
+        "\\\\a\\"
+       ],
+       true,
+       "\\\\a\\",
+       ""
+      ],
+      "suffix": "",
+      "warm": [
+       "\\\\a",
+       [
+        "\\\\a"
+       ],
+       true,
+       "\\\\a",
+       ""
+      ]
+     }
+    ],
+    "warm_vs_ref": 65
+   },
+   "PureWindowsPath_L3": {
+    "cases": 194481,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 1721,
+    "examples": [
+     {
+      "args": [
+       "",
+       "//",
+       "."
+      ],
+      "cold": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ],
+      "ref": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ],
+      "suffix": "",
+      "warm": [
+       "\\\\.",
+       [
+        "\\\\."
+       ],
+       true,
+       "\\\\.",
+       ""
+      ]
+     },
+     {
+      "args": [
+       "",
+       "//",
+       "."
+      ],
+      "cold": [
+       "\\\\\\",
+       [
+        "\\\\\\"
+       ],
+       true,
+       "\\\\\\",
+       ""
+      ],
+      "ref": [
+       "\\\\\\",
+       [
+        "\\\\\\"
+       ],
+       true,
+       "\\\\\\",
+       ""
+      ],
+      "suffix": "/",
+      "warm": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ]
+     },
+     {
+      "args": [
+       "",
+       "//",
+       "."
+      ],
+      "cold": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ],
+      "ref": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ],
+      "suffix": "//",
+      "warm": [
+       "\\\\",
+       [
+        "\\\\"
+       ],
+       true,
+       "\\\\",
+       ""
+      ]
+     },
+     {
+      "args": [
+       "",
+       "//",
+       "a"
+      ],
+      "cold": [
+       "\\\\a\\",
+       [
+        "\\\\a\\"
+       ],
+       true,
+       "\\\\a\\",
+       ""
+      ],
+      "ref": [
+       "\\\\a\\",
+       [
+        "\\\\a\\"
+       ],
+       true,
+       "\\\\a\\",
+       ""
+      ],
+      "suffix": "",
+      "warm": [
+       "\\\\a",
+       [
+        "\\\\a"
+       ],
+       true,
+       "\\\\a",
+       ""
+      ]
+     }
+    ],
+    "warm_vs_ref": 1721
+   }
+  }
+ },
+ "verdict": {
+  "boundary": "guarded (no compression on any UNC-like drive) stands; complete-UNC relaxation rejected",
+  "guarded_holds_on_D": true,
+  "guarded_holds_on_T": true,
+  "guarded_mismatch_total_D": 0,
+  "guarded_mismatch_total_T": 0,
+  "guarded_unc_accepted": false,
+  "guarded_unc_mismatch_total_D": 124,
+  "guarded_unc_mismatch_total_T": 0,
+  "line_status": "CLOSED / SCOPED",
+  "original_fails_on_D": true,
+  "original_fails_on_T": false,
+  "original_mismatch_total_D": 1786,
+  "original_mismatch_total_T": 0
+ }
+}
