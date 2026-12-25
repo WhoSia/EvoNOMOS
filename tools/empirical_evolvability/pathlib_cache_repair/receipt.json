@@ -1,0 +1,202 @@
+{
+ "status": "Exploratory: guarded compression matched the cache-free reference on the whole sealed domain and kept the compressed copy count on non-UNC-drive chains; no claim-gate promotion",
+ "claim": "C1/C3 scoped context only",
+ "protocol_commit": "de1c00c2aa85fab3d1d2bb385b5aa0bf22cc4437",
+ "harness_commit": "b890f9fedec4336d38ff71920f8773838fc7fb70",
+ "command": "cd tools/empirical_evolvability/pathlib_cache_repair && uv run -q --no-project --python 3.14.0 python run.py pre.py post.py > result.json (exit 0)",
+ "python": "3.14.0 (main, Nov 19 2025, 22:48:15) [Clang 21.1.4 ]",
+ "uv": "0.13.12 (x86_64-unknown-linux-musl)",
+ "platform": "Linux 6.12.123-guest-1.2",
+ "duration_ms": 13166,
+ "recorded": "2026-12-25T14:03:30+09:00",
+ "inputs": {
+  "pre_blob": "6c07cd9ab010ad57bf5670e3900b35aca9ac3b46",
+  "post_blob": "51359cec8b0f9e28452641c9185a62d9478066e1",
+  "pre_sha256": "489f1adae0333f3e26f928ea53cd1ac6a8958b36e24a73e274d4ac378294c1c0",
+  "post_sha256": "8e00783a4218b5838e5546f13d427e90f0b31b946e292aaddebc8d16cf99bcc4",
+  "materialize": "gh api repos/python/cpython/git/blobs/<blob> --jq .content | base64 -d > pre.py  (and post.py)"
+ },
+ "falsifier": "guarded warm-vs-reference or cold-vs-reference mismatch count above 0 in any class/length, or warm-chain copy count not 256 on POSIX and drive chains",
+ "result_summary": {
+  "guarded": {
+   "PurePosixPath_L2": {
+    "cases": 1000,
+    "cold_vs_ref": 0,
+    "warm_vs_ref": 0,
+    "cold_vs_warm": 0
+   },
+   "PurePosixPath_L3": {
+    "cases": 10000,
+    "cold_vs_ref": 0,
+    "warm_vs_ref": 0,
+    "cold_vs_warm": 0
+   },
+   "PureWindowsPath_L2": {
+    "cases": 9261,
+    "cold_vs_ref": 0,
+    "warm_vs_ref": 0,
+    "cold_vs_warm": 0
+   },
+   "PureWindowsPath_L3": {
+    "cases": 194481,
+    "cold_vs_ref": 0,
+    "warm_vs_ref": 0,
+    "cold_vs_warm": 0
+   }
+  },
+  "original": {
+   "PurePosixPath_L2": {
+    "cases": 1000,
+    "cold_vs_ref": 0,
+    "warm_vs_ref": 0,
+    "cold_vs_warm": 0
+   },
+   "PurePosixPath_L3": {
+    "cases": 10000,
+    "cold_vs_ref": 0,
+    "warm_vs_ref": 0,
+    "cold_vs_warm": 0
+   },
+   "PureWindowsPath_L2": {
+    "cases": 9261,
+    "cold_vs_ref": 0,
+    "warm_vs_ref": 65,
+    "cold_vs_warm": 65
+   },
+   "PureWindowsPath_L3": {
+    "cases": 194481,
+    "cold_vs_ref": 0,
+    "warm_vs_ref": 1721,
+    "cold_vs_warm": 1721
+   }
+  },
+  "removal": {
+   "PurePosixPath_L2": {
+    "cases": 1000,
+    "cold_vs_ref": 0,
+    "warm_vs_ref": 0,
+    "cold_vs_warm": 0
+   },
+   "PurePosixPath_L3": {
+    "cases": 10000,
+    "cold_vs_ref": 0,
+    "warm_vs_ref": 0,
+    "cold_vs_warm": 0
+   },
+   "PureWindowsPath_L2": {
+    "cases": 9261,
+    "cold_vs_ref": 0,
+    "warm_vs_ref": 0,
+    "cold_vs_warm": 0
+   },
+   "PureWindowsPath_L3": {
+    "cases": 194481,
+    "cold_vs_ref": 0,
+    "warm_vs_ref": 0,
+    "cold_vs_warm": 0
+   }
+  },
+  "replacement": {
+   "PurePosixPath_L2": {
+    "cases": 1000,
+    "cold_vs_ref": 0,
+    "warm_vs_ref": 0,
+    "cold_vs_warm": 0
+   },
+   "PurePosixPath_L3": {
+    "cases": 10000,
+    "cold_vs_ref": 0,
+    "warm_vs_ref": 0,
+    "cold_vs_warm": 0
+   },
+   "PureWindowsPath_L2": {
+    "cases": 9261,
+    "cold_vs_ref": 0,
+    "warm_vs_ref": 65,
+    "cold_vs_warm": 65
+   },
+   "PureWindowsPath_L3": {
+    "cases": 194481,
+    "cold_vs_ref": 0,
+    "warm_vs_ref": 1721,
+    "cold_vs_warm": 1721
+   }
+  }
+ },
+ "cost_summary": {
+  "original": {
+   "posix": {
+    "copies": 256,
+    "raw_args_after_warm": 1,
+    "final_equals_removal": true
+   },
+   "win_drive": {
+    "copies": 256,
+    "raw_args_after_warm": 1,
+    "final_equals_removal": true
+   },
+   "win_unc": {
+    "copies": 256,
+    "raw_args_after_warm": 1,
+    "final_equals_removal": true
+   }
+  },
+  "removal": {
+   "posix": {
+    "copies": 32896,
+    "raw_args_after_warm": 257,
+    "final_equals_removal": true
+   },
+   "win_drive": {
+    "copies": 32896,
+    "raw_args_after_warm": 257,
+    "final_equals_removal": true
+   },
+   "win_unc": {
+    "copies": 32896,
+    "raw_args_after_warm": 257,
+    "final_equals_removal": true
+   }
+  },
+  "replacement": {
+   "posix": {
+    "copies": 256,
+    "raw_args_after_warm": 1,
+    "final_equals_removal": true
+   },
+   "win_drive": {
+    "copies": 256,
+    "raw_args_after_warm": 1,
+    "final_equals_removal": true
+   },
+   "win_unc": {
+    "copies": 256,
+    "raw_args_after_warm": 1,
+    "final_equals_removal": true
+   }
+  },
+  "guarded": {
+   "posix": {
+    "copies": 256,
+    "raw_args_after_warm": 1,
+    "final_equals_removal": true
+   },
+   "win_drive": {
+    "copies": 256,
+    "raw_args_after_warm": 1,
+    "final_equals_removal": true
+   },
+   "win_unc": {
+    "copies": 32896,
+    "raw_args_after_warm": 257,
+    "final_equals_removal": true
+   }
+  }
+ },
+ "files_sha256": {
+  "protocol.txt": "a2c7e4f461b28ae4790f5da6778ba356912fb9f37ee59fef276ca6100d344634",
+  "run.py": "febfb6b81b6fe98af5016656bfd00d022fa4118f011154b121e379bb54a91d3f",
+  "result.json": "749b4b09acb71a3b1458df6109bf6edbd30ae8bb93d54763b99e89d476439d9e"
+ },
+ "notes": "Reproduces the earlier counterexample counts (original/replacement: 65 of 9261 at two pieces, 1721 of 194481 at three pieces, warm only). Guarded is conservative: it declines compression on every UNC-like drive, including complete UNC chains where original kept 256 copies."
+}

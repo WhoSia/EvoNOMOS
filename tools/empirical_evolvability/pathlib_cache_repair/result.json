@@ -1,0 +1,944 @@
+{
+ "cost": [
+  {
+   "chain": "posix",
+   "copies": 256,
+   "final": "/a/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b",
+   "final_equals_removal": true,
+   "n": 256,
+   "raw_args_after_warm": 1,
+   "variant": "original"
+  },
+  {
+   "chain": "win_drive",
+   "copies": 256,
+   "final": "C:\\a\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b",
+   "final_equals_removal": true,
+   "n": 256,
+   "raw_args_after_warm": 1,
+   "variant": "original"
+  },
+  {
+   "chain": "win_unc",
+   "copies": 256,
+   "final": "\\\\srv\\share\\a\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b",
+   "final_equals_removal": true,
+   "n": 256,
+   "raw_args_after_warm": 1,
+   "variant": "original"
+  },
+  {
+   "chain": "posix",
+   "copies": 32896,
+   "final": "/a/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b",
+   "final_equals_removal": true,
+   "n": 256,
+   "raw_args_after_warm": 257,
+   "variant": "removal"
+  },
+  {
+   "chain": "win_drive",
+   "copies": 32896,
+   "final": "C:\\a\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b",
+   "final_equals_removal": true,
+   "n": 256,
+   "raw_args_after_warm": 257,
+   "variant": "removal"
+  },
+  {
+   "chain": "win_unc",
+   "copies": 32896,
+   "final": "\\\\srv\\share\\a\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b",
+   "final_equals_removal": true,
+   "n": 256,
+   "raw_args_after_warm": 257,
+   "variant": "removal"
+  },
+  {
+   "chain": "posix",
+   "copies": 256,
+   "final": "/a/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b",
+   "final_equals_removal": true,
+   "n": 256,
+   "raw_args_after_warm": 1,
+   "variant": "replacement"
+  },
+  {
+   "chain": "win_drive",
+   "copies": 256,
+   "final": "C:\\a\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b",
+   "final_equals_removal": true,
+   "n": 256,
+   "raw_args_after_warm": 1,
+   "variant": "replacement"
+  },
+  {
+   "chain": "win_unc",
+   "copies": 256,
+   "final": "\\\\srv\\share\\a\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b",
+   "final_equals_removal": true,
+   "n": 256,
+   "raw_args_after_warm": 1,
+   "variant": "replacement"
+  },
+  {
+   "chain": "posix",
+   "copies": 256,
+   "final": "/a/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b/b",
+   "final_equals_removal": true,
+   "n": 256,
+   "raw_args_after_warm": 1,
+   "variant": "guarded"
+  },
+  {
+   "chain": "win_drive",
+   "copies": 256,
+   "final": "C:\\a\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b",
+   "final_equals_removal": true,
+   "n": 256,
+   "raw_args_after_warm": 1,
+   "variant": "guarded"
+  },
+  {
+   "chain": "win_unc",
+   "copies": 32896,
+   "final": "\\\\srv\\share\\a\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b\\b",
+   "final_equals_removal": true,
+   "n": 256,
+   "raw_args_after_warm": 257,
+   "variant": "guarded"
+  }
+ ],
+ "inputs": {
+  "post_sha256": "8e00783a4218b5838e5546f13d427e90f0b31b946e292aaddebc8d16cf99bcc4",
+  "pre_sha256": "489f1adae0333f3e26f928ea53cd1ac6a8958b36e24a73e274d4ac378294c1c0"
+ },
+ "matrix": {
+  "guarded": {
+   "PurePosixPath_L2": {
+    "cases": 1000,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 0,
+    "examples": [],
+    "warm_vs_ref": 0
+   },
+   "PurePosixPath_L3": {
+    "cases": 10000,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 0,
+    "examples": [],
+    "warm_vs_ref": 0
+   },
+   "PureWindowsPath_L2": {
+    "cases": 9261,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 0,
+    "examples": [],
+    "warm_vs_ref": 0
+   },
+   "PureWindowsPath_L3": {
+    "cases": 194481,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 0,
+    "examples": [],
+    "warm_vs_ref": 0
+   }
+  },
+  "original": {
+   "PurePosixPath_L2": {
+    "cases": 1000,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 0,
+    "examples": [],
+    "warm_vs_ref": 0
+   },
+   "PurePosixPath_L3": {
+    "cases": 10000,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 0,
+    "examples": [],
+    "warm_vs_ref": 0
+   },
+   "PureWindowsPath_L2": {
+    "cases": 9261,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 65,
+    "examples": [
+     {
+      "args": [
+       "//",
+       "."
+      ],
+      "cold": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ],
+      "ref": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ],
+      "suffix": "",
+      "warm": [
+       "\\\\.",
+       [
+        "\\\\."
+       ],
+       true,
+       "\\\\.",
+       ""
+      ]
+     },
+     {
+      "args": [
+       "//",
+       "."
+      ],
+      "cold": [
+       "\\\\\\",
+       [
+        "\\\\\\"
+       ],
+       true,
+       "\\\\\\",
+       ""
+      ],
+      "ref": [
+       "\\\\\\",
+       [
+        "\\\\\\"
+       ],
+       true,
+       "\\\\\\",
+       ""
+      ],
+      "suffix": "/",
+      "warm": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ]
+     },
+     {
+      "args": [
+       "//",
+       "."
+      ],
+      "cold": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ],
+      "ref": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ],
+      "suffix": "//",
+      "warm": [
+       "\\\\",
+       [
+        "\\\\"
+       ],
+       true,
+       "\\\\",
+       ""
+      ]
+     },
+     {
+      "args": [
+       "//",
+       "a"
+      ],
+      "cold": [
+       "\\\\a\\",
+       [
+        "\\\\a\\"
+       ],
+       true,
+       "\\\\a\\",
+       ""
+      ],
+      "ref": [
+       "\\\\a\\",
+       [
+        "\\\\a\\"
+       ],
+       true,
+       "\\\\a\\",
+       ""
+      ],
+      "suffix": "",
+      "warm": [
+       "\\\\a",
+       [
+        "\\\\a"
+       ],
+       true,
+       "\\\\a",
+       ""
+      ]
+     },
+     {
+      "args": [
+       "//",
+       "a"
+      ],
+      "cold": [
+       "\\\\\\",
+       [
+        "\\\\\\"
+       ],
+       true,
+       "\\\\\\",
+       ""
+      ],
+      "ref": [
+       "\\\\\\",
+       [
+        "\\\\\\"
+       ],
+       true,
+       "\\\\\\",
+       ""
+      ],
+      "suffix": "/",
+      "warm": [
+       "\\\\a\\",
+       [
+        "\\\\a\\"
+       ],
+       true,
+       "\\\\a\\",
+       ""
+      ]
+     }
+    ],
+    "warm_vs_ref": 65
+   },
+   "PureWindowsPath_L3": {
+    "cases": 194481,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 1721,
+    "examples": [
+     {
+      "args": [
+       "",
+       "//",
+       "."
+      ],
+      "cold": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ],
+      "ref": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ],
+      "suffix": "",
+      "warm": [
+       "\\\\.",
+       [
+        "\\\\."
+       ],
+       true,
+       "\\\\.",
+       ""
+      ]
+     },
+     {
+      "args": [
+       "",
+       "//",
+       "."
+      ],
+      "cold": [
+       "\\\\\\",
+       [
+        "\\\\\\"
+       ],
+       true,
+       "\\\\\\",
+       ""
+      ],
+      "ref": [
+       "\\\\\\",
+       [
+        "\\\\\\"
+       ],
+       true,
+       "\\\\\\",
+       ""
+      ],
+      "suffix": "/",
+      "warm": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ]
+     },
+     {
+      "args": [
+       "",
+       "//",
+       "."
+      ],
+      "cold": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ],
+      "ref": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ],
+      "suffix": "//",
+      "warm": [
+       "\\\\",
+       [
+        "\\\\"
+       ],
+       true,
+       "\\\\",
+       ""
+      ]
+     },
+     {
+      "args": [
+       "",
+       "//",
+       "a"
+      ],
+      "cold": [
+       "\\\\a\\",
+       [
+        "\\\\a\\"
+       ],
+       true,
+       "\\\\a\\",
+       ""
+      ],
+      "ref": [
+       "\\\\a\\",
+       [
+        "\\\\a\\"
+       ],
+       true,
+       "\\\\a\\",
+       ""
+      ],
+      "suffix": "",
+      "warm": [
+       "\\\\a",
+       [
+        "\\\\a"
+       ],
+       true,
+       "\\\\a",
+       ""
+      ]
+     },
+     {
+      "args": [
+       "",
+       "//",
+       "a"
+      ],
+      "cold": [
+       "\\\\\\",
+       [
+        "\\\\\\"
+       ],
+       true,
+       "\\\\\\",
+       ""
+      ],
+      "ref": [
+       "\\\\\\",
+       [
+        "\\\\\\"
+       ],
+       true,
+       "\\\\\\",
+       ""
+      ],
+      "suffix": "/",
+      "warm": [
+       "\\\\a\\",
+       [
+        "\\\\a\\"
+       ],
+       true,
+       "\\\\a\\",
+       ""
+      ]
+     }
+    ],
+    "warm_vs_ref": 1721
+   }
+  },
+  "removal": {
+   "PurePosixPath_L2": {
+    "cases": 1000,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 0,
+    "examples": [],
+    "warm_vs_ref": 0
+   },
+   "PurePosixPath_L3": {
+    "cases": 10000,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 0,
+    "examples": [],
+    "warm_vs_ref": 0
+   },
+   "PureWindowsPath_L2": {
+    "cases": 9261,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 0,
+    "examples": [],
+    "warm_vs_ref": 0
+   },
+   "PureWindowsPath_L3": {
+    "cases": 194481,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 0,
+    "examples": [],
+    "warm_vs_ref": 0
+   }
+  },
+  "replacement": {
+   "PurePosixPath_L2": {
+    "cases": 1000,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 0,
+    "examples": [],
+    "warm_vs_ref": 0
+   },
+   "PurePosixPath_L3": {
+    "cases": 10000,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 0,
+    "examples": [],
+    "warm_vs_ref": 0
+   },
+   "PureWindowsPath_L2": {
+    "cases": 9261,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 65,
+    "examples": [
+     {
+      "args": [
+       "//",
+       "."
+      ],
+      "cold": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ],
+      "ref": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ],
+      "suffix": "",
+      "warm": [
+       "\\\\.",
+       [
+        "\\\\."
+       ],
+       true,
+       "\\\\.",
+       ""
+      ]
+     },
+     {
+      "args": [
+       "//",
+       "."
+      ],
+      "cold": [
+       "\\\\\\",
+       [
+        "\\\\\\"
+       ],
+       true,
+       "\\\\\\",
+       ""
+      ],
+      "ref": [
+       "\\\\\\",
+       [
+        "\\\\\\"
+       ],
+       true,
+       "\\\\\\",
+       ""
+      ],
+      "suffix": "/",
+      "warm": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ]
+     },
+     {
+      "args": [
+       "//",
+       "."
+      ],
+      "cold": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ],
+      "ref": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ],
+      "suffix": "//",
+      "warm": [
+       "\\\\",
+       [
+        "\\\\"
+       ],
+       true,
+       "\\\\",
+       ""
+      ]
+     },
+     {
+      "args": [
+       "//",
+       "a"
+      ],
+      "cold": [
+       "\\\\a\\",
+       [
+        "\\\\a\\"
+       ],
+       true,
+       "\\\\a\\",
+       ""
+      ],
+      "ref": [
+       "\\\\a\\",
+       [
+        "\\\\a\\"
+       ],
+       true,
+       "\\\\a\\",
+       ""
+      ],
+      "suffix": "",
+      "warm": [
+       "\\\\a",
+       [
+        "\\\\a"
+       ],
+       true,
+       "\\\\a",
+       ""
+      ]
+     },
+     {
+      "args": [
+       "//",
+       "a"
+      ],
+      "cold": [
+       "\\\\\\",
+       [
+        "\\\\\\"
+       ],
+       true,
+       "\\\\\\",
+       ""
+      ],
+      "ref": [
+       "\\\\\\",
+       [
+        "\\\\\\"
+       ],
+       true,
+       "\\\\\\",
+       ""
+      ],
+      "suffix": "/",
+      "warm": [
+       "\\\\a\\",
+       [
+        "\\\\a\\"
+       ],
+       true,
+       "\\\\a\\",
+       ""
+      ]
+     }
+    ],
+    "warm_vs_ref": 65
+   },
+   "PureWindowsPath_L3": {
+    "cases": 194481,
+    "cold_vs_ref": 0,
+    "cold_vs_warm": 1721,
+    "examples": [
+     {
+      "args": [
+       "",
+       "//",
+       "."
+      ],
+      "cold": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ],
+      "ref": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ],
+      "suffix": "",
+      "warm": [
+       "\\\\.",
+       [
+        "\\\\."
+       ],
+       true,
+       "\\\\.",
+       ""
+      ]
+     },
+     {
+      "args": [
+       "",
+       "//",
+       "."
+      ],
+      "cold": [
+       "\\\\\\",
+       [
+        "\\\\\\"
+       ],
+       true,
+       "\\\\\\",
+       ""
+      ],
+      "ref": [
+       "\\\\\\",
+       [
+        "\\\\\\"
+       ],
+       true,
+       "\\\\\\",
+       ""
+      ],
+      "suffix": "/",
+      "warm": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ]
+     },
+     {
+      "args": [
+       "",
+       "//",
+       "."
+      ],
+      "cold": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ],
+      "ref": [
+       "\\\\.\\",
+       [
+        "\\\\.\\"
+       ],
+       true,
+       "\\\\.\\",
+       ""
+      ],
+      "suffix": "//",
+      "warm": [
+       "\\\\",
+       [
+        "\\\\"
+       ],
+       true,
+       "\\\\",
+       ""
+      ]
+     },
+     {
+      "args": [
+       "",
+       "//",
+       "a"
+      ],
+      "cold": [
+       "\\\\a\\",
+       [
+        "\\\\a\\"
+       ],
+       true,
+       "\\\\a\\",
+       ""
+      ],
+      "ref": [
+       "\\\\a\\",
+       [
+        "\\\\a\\"
+       ],
+       true,
+       "\\\\a\\",
+       ""
+      ],
+      "suffix": "",
+      "warm": [
+       "\\\\a",
+       [
+        "\\\\a"
+       ],
+       true,
+       "\\\\a",
+       ""
+      ]
+     },
+     {
+      "args": [
+       "",
+       "//",
+       "a"
+      ],
+      "cold": [
+       "\\\\\\",
+       [
+        "\\\\\\"
+       ],
+       true,
+       "\\\\\\",
+       ""
+      ],
+      "ref": [
+       "\\\\\\",
+       [
+        "\\\\\\"
+       ],
+       true,
+       "\\\\\\",
+       ""
+      ],
+      "suffix": "/",
+      "warm": [
+       "\\\\a\\",
+       [
+        "\\\\a\\"
+       ],
+       true,
+       "\\\\a\\",
+       ""
+      ]
+     }
+    ],
+    "warm_vs_ref": 1721
+   }
+  }
+ },
+ "python": "3.14.0",
+ "runtime": "3.14.0 (main, Nov 19 2025, 22:48:15) [Clang 21.1.4 ]",
+ "source_blobs": [
+  "6c07cd9ab010ad57bf5670e3900b35aca9ac3b46",
+  "51359cec8b0f9e28452641c9185a62d9478066e1"
+ ],
+ "variants": [
+  "original",
+  "removal",
+  "replacement",
+  "guarded"
+ ]
+}
