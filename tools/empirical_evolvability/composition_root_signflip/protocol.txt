@@ -1,0 +1,85 @@
+# Composition-root boundary of the interface-coupling sign flip
+
+Context: C2 HYPOTHESIS in tools/adr_pilot/claim_gates.json ("Architecture x demand sequence x maintainer
+interaction may reverse tradeoffs"). The exploratory experiment tools/empirical_evolvability/
+interface_coupling_signflip/ (2026-12-25) reported that with k clients reusing m interchangeable providers
+and provider-specific demand share r, a DIP-style interface beats concrete coupling iff r > 1/(k+1)
+(12,928 synthetic grid cells), and recorded one unmeasured limit: "no composition-root module is counted in
+any structure (a wiring module in dip would raise dip local by 1 and the threshold to about 1/k)".
+
+Question: does the sign-flip threshold survive when every structure includes its composition root (the
+wiring module that builds objects and calls the clients), and how does the root's own dependency on the
+concrete providers move the threshold?
+
+Classification: exploratory synthetic boundary test on generated executable Python fixtures with
+AST-measured static import graphs. No claim-gate change: C2 stays HYPOTHESIS, C5 BLOCKED, LAW-R2 HOLD.
+
+Structures (generated per k clients c0..c{k-1}, m providers p0..p{m-1}; every rooted structure adds one
+composition root app.py whose compute(i, x) calls c0.compute):
+  concrete_root       providers define compute(x); clients import all m providers; app imports clients only.
+  relay_root          interface imports all m providers and dispatches compute(i, x); clients import
+                      interface only; app imports clients only.
+  dip_root            interface defines Service (compute raises NotImplementedError); providers import
+                      interface and subclass Service with make(); clients import interface; app imports
+                      interface, all m provider modules and the clients (direct construction).
+  dip_registry_root   as dip_root, plus: interface holds _REGISTRY and register(i, cls) / make(i); each
+                      provider registers itself at import time; app imports interface and clients only and
+                      loads provider module i by name on first use (importlib.import_module('p%d' % i)),
+                      so the static import graph has no app -> p_i edge.
+  over_root           interface Service; per-client adapter a{j} forwards compute(x) to an injected Service;
+                      client c{j} imports a{j}; app imports interface, providers, adapters and clients.
+  concrete (no root)  the 2026-12-25 concrete structure without app.py (baseline for the asymmetric case).
+
+Demand process and cost (identical to interface_coupling_signflip):
+  provider-specific demand (probability r): a change seeded at one provider module, uniformly chosen.
+  contract-wide demand (probability 1-r): seeds = all provider modules and the interface module when present.
+  affected set = seeds + every module that transitively imports a seed in the AST-measured import graph.
+  local = mean over providers of |closure({p_i})|; global = |closure(seeds_global)|;
+  E_s(r) = r * local + (1-r) * global.
+Grid: r = 0.00, 0.01, ..., 1.00; k = 1..32 integers; m in {1,2,3,5} (12,928 cells). Primary k=6, m=3.
+
+Prediction P1 (closure invariants of the rooted fixtures, every k >= 1, m >= 1):
+  concrete_root: local k+2, global k+m+1;   relay_root: local k+3, global k+m+2;
+  dip_root: local 2, global k+m+2;           dip_registry_root: local 1, global k+m+2;
+  over_root: local 2, global 2k+m+2.
+Falsifier: any measured closure differs from these values.
+
+Prediction P2 (symmetric direct root leaves the threshold unchanged): for every k, m, dip_root beats
+concrete_root iff r > 1/(k+1). Falsifier: first grid r where dip_root is strictly cheaper differs from
+1/(k+1) by more than one grid step (0.0101), or it depends on m.
+
+Prediction P3 (registry root relaxes the threshold): dip_registry_root beats concrete_root iff r > 1/(k+2)
+(within one grid step, 0.0101).
+
+Prediction P4 (asymmetric accounting: root counted only in dip): dip_root beats the no-root concrete
+structure iff r > 2/(k+1) (within one grid step) for k >= 2; for k = 1 no strict dip_root win exists on the
+grid (tie at r = 1.00). This is the exact predicted form of the previous protocol's "about 1/k" caveat.
+
+Prediction P5 (dominance persists under the symmetric root): relay_root never strictly beats
+concrete_root; over_root never strictly beats dip_root or dip_registry_root, at any grid point.
+
+Prediction P6 (amortized setup, T=100 demand events, one module counted as one setup unit): total =
+T*E(r) + module count; dip_root total < concrete_root total iff r > (1 + 1/T)/(k+1) (within one grid step).
+
+Prediction P7 (baseline replication, no root): the 2026-12-25 no-root fixtures reproduce: dip beats
+concrete iff r > 1/(k+1); relay never strictly beats concrete; over never strictly beats dip.
+
+Observation O8 (runtime through the composition root, no pass/fail): at k=6, m=3 measure ns per call of
+app.compute(0, 7) (timeit, 50,000 calls per repetition, 7 repetitions, min) for the five rooted structures.
+No prediction is made because the 2026-12-25 runtime prediction (its P5) failed.
+
+Also reported without a prediction: PC (average closure share, sum of closure sizes / n^2) for the rooted
+fixtures at k=6, m=3, module counts and source lines.
+
+Behavioral equivalence check: at k=6, m=3 and k=1, m=1 every rooted structure is executed and must return
+(x * (i+1)) % 97 for every provider i and x in -3..10, both via app.compute and via every client called
+directly.
+
+Stopping rule: one run of this sealed harness. No tuning after the first result. All predictions and failed
+predictions stay in result.json and receipt.json.
+
+Limits: synthetic generated fixtures and AST-measured static import graphs; affected set is a static import
+closure proxy for propagation and regression scope, not observed edits or maintainer time; the registry
+variant's runtime import is invisible to the static graph (its local closure 1 is the static-model value); a
+real composition root may be several modules or a framework container; single-machine CPython runtime; no
+human adjudication and no C5 evidence.
