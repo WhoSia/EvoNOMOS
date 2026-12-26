@@ -46,7 +46,12 @@ def load_previous() -> Any:
     spec = importlib.util.spec_from_file_location('interface_coupling_signflip_run', path)
     assert spec is not None and spec.loader is not None, 'cannot load %s' % path
     mod = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(mod)
+    previous_bytecode = sys.dont_write_bytecode
+    sys.dont_write_bytecode = True
+    try:
+        spec.loader.exec_module(mod)
+    finally:
+        sys.dont_write_bytecode = previous_bytecode
     return mod
 
 
