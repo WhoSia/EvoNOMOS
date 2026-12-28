@@ -1,0 +1,149 @@
+{
+ "claim": "C2 HYPOTHESIS context; no gate promotion",
+ "command": "cd tools/empirical_evolvability/runtime_import_closure_signflip && python3 run.py > result.json (exit 0)",
+ "duration_ms": 3302,
+ "falsifier": "P1 static closure formulas replicate df351fdf on all 128 (k,m); P2 runtime edge set equals static for concrete_root/relay_root/dip_root/over_root; P3 dip_registry_root runtime edges = static + exactly m edges app -> p_i; P4 runtime closures give dip_registry_root local 2 / global k+m+2 and unchanged others; P5 runtime dip_registry_root vs concrete_root first grid r = 1/(k+1) within 0.0101, independent of m (static 1/(k+2) does not survive); P6 dip_registry_root ties dip_root at all 12,928 cells and relay/over dominance unchanged; P7 PREV.purge omits app (stale app reused) and all five rooted structures pass reference behavior after purging app (294 checks at k=6,m=3; 28 at k=1,m=1 each)",
+ "files_sha256": {
+  "protocol.txt": "fd7da932f7a4f163ec3a336a404328a856698491cf6f6beec3c6498125542abc",
+  "result.json": "c769b8e068f2bb7d8c7ed931dbb377501a28cf64cef4cc9e2d0b44000325a623",
+  "run.py": "4e553d8d33a2d5d46ffb1474100f997c6b355987f4e1cbd4f5f5a8c705e4d990",
+  "test_run.py": "ecaf0bf87ddce6468fd2139e29d5e261100eb0666d71fb3b370edfb2dd58f7a8"
+ },
+ "harness_commit": "a1d1777bd791fc5a263c1fb94201024fb480c21f",
+ "inputs": {
+  "behavior_equivalence": "all five rooted structures executed after purging every fixture module including app, at k=6,m=3 (294 checks each) and k=1,m=1 (28 checks each), returning (x*(i+1)) % 97 via app.compute and via every client called directly",
+  "external_inputs": "none — all fixtures are generated deterministic Python fixtures by the imported sealed composition_root_signflip harness (gen_rooted / write_fixture); static edges via interface_coupling_signflip.import_graph; no external files",
+  "grid": "k = 1..32 integers, m in {1,2,3,5} (128 (k,m) pairs), r = 0.00..1.00 step 0.01 (12,928 cells), primary k=6, m=3; runtime trace 640 fixture loads (5 structures x 128 pairs) exercising every provider once",
+  "prior_evidence": "composition_root_signflip (df351fdf) and interface_coupling_signflip (cf773dc5) sealed harnesses imported unchanged from sibling folders"
+ },
+ "notes": "All seven predictions held on the full grid and all behavioral/trace checks passed. Runtime import tracing finds exactly the m dynamic edges app -> p_i in dip_registry_root (invisible to the static AST graph), so its local closure rises from 1 to 2, its global closure stays k+m+2, it ties dip_root at every cell, and its sign-flip threshold against concrete_root is r > 1/(k+1) — not the static-model r > 1/(k+2) recorded in df351fdf. The static codicil therefore does not survive runtime dependency accounting; the synthetic interface-coupling composition-root line is given a verdict and closed (no further synthetic micro-case; next is real-scale C2). Secondary audit finding: interface_coupling_signflip.purge (OURNAME) does not remove module app, so df351fdf behavior_check and runtime_ns after the first structure operated on a stale concrete_root app object; with app purged, all five rooted structures still pass the reference behavior (294 and 28 checks). Neither finding changes the static closure formulas P1-P7 of df351fdf; both affect only its dynamic observations. Limits: synthetic fixtures; import dependency closure remains a propagation proxy, not observed edits or labor; runtime edges are the union seen while exercising each provider once; CPython 3.12 single machine; no C5 evidence.",
+ "platform": "Linux-6.12.123-guest-1.2-x86_64-with-glibc2.41",
+ "protocol_commit": "f0c23a7c2ca1dfa5d867956f4a7f907389d7d9b0",
+ "python": "3.12.16",
+ "recorded": "2026-12-29T03:58:30+09:00",
+ "result_summary": {
+  "behavior_check_purged": {
+   "concrete_root": {
+    "checks": 294,
+    "ok": true
+   },
+   "concrete_root_k1_m1": {
+    "checks": 28,
+    "ok": true
+   },
+   "dip_registry_root": {
+    "checks": 294,
+    "ok": true
+   },
+   "dip_registry_root_k1_m1": {
+    "checks": 28,
+    "ok": true
+   },
+   "dip_root": {
+    "checks": 294,
+    "ok": true
+   },
+   "dip_root_k1_m1": {
+    "checks": 28,
+    "ok": true
+   },
+   "over_root": {
+    "checks": 294,
+    "ok": true
+   },
+   "over_root_k1_m1": {
+    "checks": 28,
+    "ok": true
+   },
+   "relay_root": {
+    "checks": 294,
+    "ok": true
+   },
+   "relay_root_k1_m1": {
+    "checks": 28,
+    "ok": true
+   }
+  },
+  "dominance_runtime": {
+   "cells": 12928,
+   "over_lt_dip": 0,
+   "over_lt_registry": 0,
+   "relay_lt_concrete": 0
+  },
+  "formulas_runtime_mismatch_count": 0,
+  "formulas_static_mismatch_count": 0,
+  "predictions": {
+   "P1": true,
+   "P2": true,
+   "P3": true,
+   "P4": true,
+   "P5": true,
+   "P5_independent_of_m": true,
+   "P6": true,
+   "P7": true,
+   "behavior_all_ok": true,
+   "trace_all_ok": true
+  },
+  "primary_k6_m3_runtime_local_global": {
+   "concrete_root": {
+    "global_affected": 10,
+    "local": 8.0,
+    "static_global_affected": 10,
+    "static_local": 8.0
+   },
+   "dip_registry_root": {
+    "global_affected": 11,
+    "local": 2.0,
+    "static_global_affected": 11,
+    "static_local": 1.0
+   },
+   "dip_root": {
+    "global_affected": 11,
+    "local": 2.0,
+    "static_global_affected": 11,
+    "static_local": 2.0
+   },
+   "over_root": {
+    "global_affected": 17,
+    "local": 2.0,
+    "static_global_affected": 17,
+    "static_local": 2.0
+   },
+   "relay_root": {
+    "global_affected": 11,
+    "local": 9.0,
+    "static_global_affected": 11,
+    "static_local": 9.0
+   }
+  },
+  "runtime_registry_pair_diffs_at_k6_m3": [
+   [
+    "app",
+    "p0"
+   ],
+   [
+    "app",
+    "p1"
+   ],
+   [
+    "app",
+    "p2"
+   ]
+  ],
+  "stale_app_probe": {
+   "app_purged_by_ourname": false,
+   "app_survives_prev_purge": true,
+   "client_reloaded": true,
+   "reused_same_app_object": true
+  },
+  "threshold_k6_m3": {
+   "runtime_analytic": 0.14285714285714285,
+   "runtime_first_grid_r": 0.15,
+   "static_analytic": 0.125,
+   "static_first_grid_r": 0.13
+  },
+  "tie_mismatch_cells": 0
+ },
+ "status": "EXPLORATORY synthetic boundary/counterexample test — C2 HYPOTHESIS context only; no claim-gate change (C2 HYPOTHESIS, C5 BLOCKED, LAW-R2 HOLD); closes the synthetic interface-coupling composition-root line",
+ "test_command": "cd tools/empirical_evolvability/runtime_import_closure_signflip && python3 -m unittest -v test_run (5 tests OK)"
+}
