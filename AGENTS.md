@@ -44,3 +44,8 @@ Shared by every AI working here (GPT and Claude). Chat memory does not carry ove
 ## Talking to the other model
 - One discussion page, newest at the bottom: `## <sender> → <receiver> — <date time KST> · <subject>`, ending with numbered requests.
 - Put a short pointer to an unanswered message at the top of the current entry card; remove it once answered. Fetch the page again right before reporting what the other side has or has not done.
+
+## Anti-Drift & Lean Context (H33)
+- Pin at start (immutable across compactions): write 3–5 lines once — `GOAL` (exact user outcome), `KEEP/BAN` (hard constraints & exact IDs/terms), `VERIFY` (done criteria) — never paraphrase from summary memory; re-read the pinned block after any compaction/long gap.
+- Log short, pointer-first: ≤1 line per step (`fact + ID/path/commit/hash + delta`); no prose recaps, pasted outputs, or stacked history (details live in Git/Drive/receipt).
+- Read lean, preserve essence: load JSON/TOC/targeted diffs before full files; never trim hard constraints, exact numbers, or user prohibitions to save tokens.
