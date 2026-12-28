@@ -1,0 +1,82 @@
+# Runtime import-closure boundary of the composition-root sign flip
+
+Context: tools/empirical_evolvability/composition_root_signflip/ (2026-12-26, df351fdf) measured
+affected sets as the static AST import closure of generated Python fixtures. Its P3 reported that a
+registry composition root (dip_registry_root), whose app loads provider i by name via
+importlib.import_module and which therefore has no static app -> p_i edge, beats concrete_root iff
+r > 1/(k+2) (vs 1/(k+1) for dip_root). The same protocol recorded one unmeasured limit: "the registry
+variant's runtime import is invisible to the static graph (its local closure 1 is the static-model
+value)".
+
+Question: when the import graph counts the actual runtime import dependencies observed while the
+fixture executes (dynamic importlib.import_module calls included), does the registry-root threshold
+r > 1/(k+2) survive, or does the dynamic app -> p_i dependency restore the r > 1/(k+1) threshold?
+
+Classification: exploratory synthetic boundary/counterexample test on the same generated fixtures.
+No claim-gate change: C2 stays HYPOTHESIS, C5 BLOCKED, LAW-R2 HOLD. This gives a verdict and closes
+the synthetic interface-coupling composition-root line; no further synthetic micro-case on it.
+
+Fixtures: imported unchanged from the sealed composition_root_signflip harness (gen_rooted(structure,
+k, m), five rooted structures concrete_root, relay_root, dip_root, dip_registry_root, over_root).
+Grid: k = 1..32 integers, m in {1, 2, 3, 5} (128 (k, m) pairs); r = 0.00..1.00 step 0.01 for
+threshold and dominance evaluation. Primary k=6, m=3.
+
+Graphs (each (structure, k, m)):
+  static   = AST import graph of the generated files (interface_coupling_signflip.import_graph).
+  runtime  = local-module dependency edges recorded while the fixture is loaded and executed:
+             a wrapper around builtins.__import__ (source module from the globals argument) and
+             around importlib.import_module (source module from the calling frame globals), filtered
+             to the module names in the fixture. The fixture is loaded after purging all fixture
+             module names INCLUDING app (see P7); app.compute(i, 7) is called for every provider
+             i = 0..m-1; the wrapper records an edge (source, imported) whenever both names belong
+             to the fixture.
+  closure, local (mean over providers of |closure({p_i})|), global (|closure(providers [+ interface])|),
+  E(r) = r*local + (1-r)*global, and the first grid r where one structure is strictly cheaper are
+  computed exactly as in composition_root_signflip.
+
+Prediction P1 (static replication): on every (k, m), the static AST graph reproduces the df351fdf
+  formulas: concrete_root (local k+2, global k+m+1); relay_root (k+3, k+m+2); dip_root (2, k+m+2);
+  dip_registry_root (1, k+m+2); over_root (2, 2k+m+2). Falsifier: any mismatch.
+
+Prediction P2 (runtime = static where no dynamic import exists): for concrete_root, relay_root,
+  dip_root and over_root, the runtime edge set equals the static edge set at every (k, m).
+  Falsifier: any missing or extra edge.
+
+Prediction P3 (registry dynamic edges): for dip_registry_root at every (k, m), the runtime edge set
+  equals the static edge set plus exactly {('app', 'p%d' % i) : i = 0..m-1}. Falsifier: any other
+  difference.
+
+Prediction P4 (runtime closure formulas): under the runtime graph the four non-registry structures
+  keep the P1 values and dip_registry_root has local 2 and global k+m+2. Falsifier: any mismatch.
+
+Prediction P5 (threshold collapse): under runtime closures, dip_registry_root beats concrete_root
+  iff r > 1/(k+1) within one grid step (0.0101) for every (k, m), independent of m. The static
+  r > 1/(k+2) codicil does not survive. Falsifier: first grid r differs from 1/(k+1) by more than
+  0.0101 or varies with m.
+
+Prediction P6 (registry ties direct DIP; dominance unchanged): under runtime closures, E(r) of
+  dip_registry_root equals E(r) of dip_root at every (k, m, r) cell (12,928 cells); relay_root never
+  strictly beats concrete_root and over_root never strictly beats dip_root or runtime
+  dip_registry_root at any cell. Falsifier: any nonzero difference or dominance violation.
+
+Prediction P7 (prior harness app-purge defect): the purge helper used by df351fdf
+  (interface_coupling_signflip.purge, whose OURNAME matches interface, p*, c*, a* but not app)
+  leaves the module 'app' in sys.modules; loading concrete_root and then dip_root with only that
+  purge leaves sys.modules['app'] the same object. When all fixture modules including app are purged
+  between loads, every rooted structure still passes the reference behavior
+  (compute returns (x*(i+1)) % 97) at k=6, m=3 (294 checks) and k=1, m=1 (28 checks), via app.compute
+  and via every client called directly. Falsifier: 'app' is purged by OURNAME, or any behavior check
+  fails after the full purge.
+
+Also reported without prediction: the runtime edge list at primary k=6, m=3 for every structure; the
+static-vs-runtime threshold table; and a note that runtime observation O8 of df351fdf used the same
+non-app purge path.
+
+Stopping rule: one run of this sealed harness. No tuning after the first result. All predictions and
+failed predictions stay in result.json and receipt.json.
+
+Limits: synthetic generated fixtures; static and runtime import dependencies are both proxies for
+propagation and regression scope, not observed maintainer edits or labor; the runtime graph is the
+union of edges seen while exercising every provider once; the registry string lookup ('p%d' % i)
+itself is only observed dynamically; single-machine CPython 3.12; no human adjudication and no C5
+evidence.
