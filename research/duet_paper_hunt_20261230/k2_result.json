@@ -1,0 +1,1135 @@
+{
+ "summary": {
+  "verdict_H2": "FALSIFIED",
+  "modules": 153,
+  "failed": 1,
+  "with_runtime_only": 4,
+  "share": 0.026143790849673203,
+  "wilson95": [
+   0.010212574388730519,
+   0.06528780306214987
+  ],
+  "median_overapprox_ratio": 37.3,
+  "mean_runtime_only": 0.0457516339869281,
+  "top_runtime_only": [
+   [
+    "_sysconfigdata__x86_64-linux-gnu",
+    2
+   ],
+   [
+    "__mp_main__",
+    1
+   ],
+   [
+    "pyexpat.errors",
+    1
+   ],
+   [
+    "pyexpat.model",
+    1
+   ],
+   [
+    "xml.parsers.expat.errors",
+    1
+   ],
+   [
+    "xml.parsers.expat.model",
+    1
+   ]
+  ],
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "stdlib": "/usr/lib/python3.13",
+  "stdlib_py_tree_sha256": "f41bbe2f5ac08bd5bb2ac864d1a9b834c531777d36d5a0450a1d57c7dbec1530",
+  "seconds": 6.23
+ },
+ "rows": [
+  {
+   "module": "abc",
+   "static": 372,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 372
+  },
+  {
+   "module": "argparse",
+   "static": 372,
+   "runtime": 8,
+   "runtime_only": [],
+   "static_only": 364
+  },
+  {
+   "module": "ast",
+   "static": 372,
+   "runtime": 9,
+   "runtime_only": [],
+   "static_only": 363
+  },
+  {
+   "module": "asyncio",
+   "static": 372,
+   "runtime": 90,
+   "runtime_only": [],
+   "static_only": 282
+  },
+  {
+   "module": "base64",
+   "static": 372,
+   "runtime": 3,
+   "runtime_only": [],
+   "static_only": 369
+  },
+  {
+   "module": "bdb",
+   "static": 372,
+   "runtime": 27,
+   "runtime_only": [],
+   "static_only": 345
+  },
+  {
+   "module": "bisect",
+   "static": 1,
+   "runtime": 1,
+   "runtime_only": [],
+   "static_only": 0
+  },
+  {
+   "module": "bz2",
+   "static": 372,
+   "runtime": 9,
+   "runtime_only": [],
+   "static_only": 363
+  },
+  {
+   "module": "cProfile",
+   "static": 377,
+   "runtime": 6,
+   "runtime_only": [],
+   "static_only": 371
+  },
+  {
+   "module": "calendar",
+   "static": 372,
+   "runtime": 4,
+   "runtime_only": [],
+   "static_only": 368
+  },
+  {
+   "module": "cmd",
+   "static": 372,
+   "runtime": 28,
+   "runtime_only": [],
+   "static_only": 344
+  },
+  {
+   "module": "code",
+   "static": 372,
+   "runtime": 14,
+   "runtime_only": [],
+   "static_only": 358
+  },
+  {
+   "module": "codecs",
+   "static": 7,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 7
+  },
+  {
+   "module": "codeop",
+   "static": 372,
+   "runtime": 2,
+   "runtime_only": [],
+   "static_only": 370
+  },
+  {
+   "module": "collections",
+   "static": 372,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 372
+  },
+  {
+   "module": "colorsys",
+   "static": 0,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 0
+  },
+  {
+   "module": "compileall",
+   "static": 374,
+   "runtime": 31,
+   "runtime_only": [],
+   "static_only": 343
+  },
+  {
+   "module": "concurrent",
+   "static": 0,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 0
+  },
+  {
+   "module": "configparser",
+   "static": 373,
+   "runtime": 8,
+   "runtime_only": [],
+   "static_only": 365
+  },
+  {
+   "module": "contextlib",
+   "static": 372,
+   "runtime": 7,
+   "runtime_only": [],
+   "static_only": 365
+  },
+  {
+   "module": "contextvars",
+   "static": 1,
+   "runtime": 1,
+   "runtime_only": [],
+   "static_only": 0
+  },
+  {
+   "module": "copy",
+   "static": 372,
+   "runtime": 2,
+   "runtime_only": [],
+   "static_only": 370
+  },
+  {
+   "module": "copyreg",
+   "static": 372,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 372
+  },
+  {
+   "module": "csv",
+   "static": 372,
+   "runtime": 1,
+   "runtime_only": [],
+   "static_only": 371
+  },
+  {
+   "module": "ctypes",
+   "static": 372,
+   "runtime": 15,
+   "runtime_only": [],
+   "static_only": 357
+  },
+  {
+   "module": "curses",
+   "static": 375,
+   "runtime": 8,
+   "runtime_only": [],
+   "static_only": 367
+  },
+  {
+   "module": "dataclasses",
+   "static": 372,
+   "runtime": 27,
+   "runtime_only": [],
+   "static_only": 345
+  },
+  {
+   "module": "datetime",
+   "static": 372,
+   "runtime": 1,
+   "runtime_only": [],
+   "static_only": 371
+  },
+  {
+   "module": "dbm",
+   "static": 375,
+   "runtime": 11,
+   "runtime_only": [],
+   "static_only": 364
+  },
+  {
+   "module": "decimal",
+   "static": 372,
+   "runtime": 2,
+   "runtime_only": [],
+   "static_only": 370
+  },
+  {
+   "module": "difflib",
+   "static": 372,
+   "runtime": 2,
+   "runtime_only": [],
+   "static_only": 370
+  },
+  {
+   "module": "dis",
+   "static": 372,
+   "runtime": 3,
+   "runtime_only": [],
+   "static_only": 369
+  },
+  {
+   "module": "doctest",
+   "static": 372,
+   "runtime": 58,
+   "runtime_only": [],
+   "static_only": 314
+  },
+  {
+   "module": "email",
+   "static": 372,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 372
+  },
+  {
+   "module": "encodings",
+   "static": 7,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 7
+  },
+  {
+   "module": "enum",
+   "static": 372,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 372
+  },
+  {
+   "module": "filecmp",
+   "static": 373,
+   "runtime": 7,
+   "runtime_only": [],
+   "static_only": 366
+  },
+  {
+   "module": "fileinput",
+   "static": 373,
+   "runtime": 7,
+   "runtime_only": [],
+   "static_only": 366
+  },
+  {
+   "module": "fnmatch",
+   "static": 372,
+   "runtime": 7,
+   "runtime_only": [],
+   "static_only": 365
+  },
+  {
+   "module": "fractions",
+   "static": 372,
+   "runtime": 4,
+   "runtime_only": [],
+   "static_only": 368
+  },
+  {
+   "module": "ftplib",
+   "static": 372,
+   "runtime": 20,
+   "runtime_only": [],
+   "static_only": 352
+  },
+  {
+   "module": "functools",
+   "static": 372,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 372
+  },
+  {
+   "module": "getopt",
+   "static": 372,
+   "runtime": 8,
+   "runtime_only": [],
+   "static_only": 364
+  },
+  {
+   "module": "getpass",
+   "static": 372,
+   "runtime": 9,
+   "runtime_only": [],
+   "static_only": 363
+  },
+  {
+   "module": "gettext",
+   "static": 372,
+   "runtime": 7,
+   "runtime_only": [],
+   "static_only": 365
+  },
+  {
+   "module": "glob",
+   "static": 372,
+   "runtime": 9,
+   "runtime_only": [],
+   "static_only": 363
+  },
+  {
+   "module": "graphlib",
+   "static": 373,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 373
+  },
+  {
+   "module": "gzip",
+   "static": 372,
+   "runtime": 13,
+   "runtime_only": [],
+   "static_only": 359
+  },
+  {
+   "module": "hashlib",
+   "static": 372,
+   "runtime": 2,
+   "runtime_only": [],
+   "static_only": 370
+  },
+  {
+   "module": "heapq",
+   "static": 372,
+   "runtime": 1,
+   "runtime_only": [],
+   "static_only": 371
+  },
+  {
+   "module": "hmac",
+   "static": 372,
+   "runtime": 4,
+   "runtime_only": [],
+   "static_only": 368
+  },
+  {
+   "module": "html",
+   "static": 372,
+   "runtime": 1,
+   "runtime_only": [],
+   "static_only": 371
+  },
+  {
+   "module": "http",
+   "static": 372,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 372
+  },
+  {
+   "module": "imaplib",
+   "static": 373,
+   "runtime": 36,
+   "runtime_only": [],
+   "static_only": 337
+  },
+  {
+   "module": "importlib",
+   "static": 372,
+   "runtime": 2,
+   "runtime_only": [],
+   "static_only": 370
+  },
+  {
+   "module": "inspect",
+   "static": 372,
+   "runtime": 25,
+   "runtime_only": [],
+   "static_only": 347
+  },
+  {
+   "module": "io",
+   "static": 372,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 372
+  },
+  {
+   "module": "ipaddress",
+   "static": 372,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 372
+  },
+  {
+   "module": "json",
+   "static": 372,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 372
+  },
+  {
+   "module": "keyword",
+   "static": 0,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 0
+  },
+  {
+   "module": "linecache",
+   "static": 372,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 372
+  },
+  {
+   "module": "locale",
+   "static": 372,
+   "runtime": 1,
+   "runtime_only": [],
+   "static_only": 371
+  },
+  {
+   "module": "logging",
+   "static": 372,
+   "runtime": 19,
+   "runtime_only": [],
+   "static_only": 353
+  },
+  {
+   "module": "lzma",
+   "static": 372,
+   "runtime": 9,
+   "runtime_only": [],
+   "static_only": 363
+  },
+  {
+   "module": "mailbox",
+   "static": 373,
+   "runtime": 52,
+   "runtime_only": [],
+   "static_only": 321
+  },
+  {
+   "module": "mimetypes",
+   "static": 372,
+   "runtime": 12,
+   "runtime_only": [],
+   "static_only": 360
+  },
+  {
+   "module": "modulefinder",
+   "static": 373,
+   "runtime": 15,
+   "runtime_only": [],
+   "static_only": 358
+  },
+  {
+   "module": "multiprocessing",
+   "static": 372,
+   "runtime": 26,
+   "runtime_only": [
+    "__mp_main__"
+   ],
+   "static_only": 347
+  },
+  {
+   "module": "netrc",
+   "static": 372,
+   "runtime": 7,
+   "runtime_only": [],
+   "static_only": 365
+  },
+  {
+   "module": "ntpath",
+   "static": 372,
+   "runtime": 7,
+   "runtime_only": [],
+   "static_only": 365
+  },
+  {
+   "module": "nturl2path",
+   "static": 372,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 372
+  },
+  {
+   "module": "numbers",
+   "static": 372,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 372
+  },
+  {
+   "module": "opcode",
+   "static": 2,
+   "runtime": 2,
+   "runtime_only": [],
+   "static_only": 0
+  },
+  {
+   "module": "operator",
+   "static": 372,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 372
+  },
+  {
+   "module": "optparse",
+   "static": 373,
+   "runtime": 11,
+   "runtime_only": [],
+   "static_only": 362
+  },
+  {
+   "module": "os",
+   "static": 372,
+   "runtime": 6,
+   "runtime_only": [],
+   "static_only": 366
+  },
+  {
+   "module": "pathlib",
+   "static": 372,
+   "runtime": 16,
+   "runtime_only": [],
+   "static_only": 356
+  },
+  {
+   "module": "pdb",
+   "static": 372,
+   "runtime": 43,
+   "runtime_only": [],
+   "static_only": 329
+  },
+  {
+   "module": "pickle",
+   "static": 372,
+   "runtime": 4,
+   "runtime_only": [],
+   "static_only": 368
+  },
+  {
+   "module": "pickletools",
+   "static": 373,
+   "runtime": 5,
+   "runtime_only": [],
+   "static_only": 368
+  },
+  {
+   "module": "pkgutil",
+   "static": 372,
+   "runtime": 18,
+   "runtime_only": [],
+   "static_only": 354
+  },
+  {
+   "module": "platform",
+   "static": 372,
+   "runtime": 7,
+   "runtime_only": [],
+   "static_only": 365
+  },
+  {
+   "module": "plistlib",
+   "static": 372,
+   "runtime": 20,
+   "runtime_only": [
+    "pyexpat.errors",
+    "pyexpat.model",
+    "xml.parsers.expat.errors",
+    "xml.parsers.expat.model"
+   ],
+   "static_only": 356
+  },
+  {
+   "module": "poplib",
+   "static": 373,
+   "runtime": 20,
+   "runtime_only": [],
+   "static_only": 353
+  },
+  {
+   "module": "posixpath",
+   "static": 372,
+   "runtime": 6,
+   "runtime_only": [],
+   "static_only": 366
+  },
+  {
+   "module": "pprint",
+   "static": 372,
+   "runtime": 28,
+   "runtime_only": [],
+   "static_only": 344
+  },
+  {
+   "module": "profile",
+   "static": 375,
+   "runtime": 4,
+   "runtime_only": [],
+   "static_only": 371
+  },
+  {
+   "module": "pstats",
+   "static": 373,
+   "runtime": 28,
+   "runtime_only": [],
+   "static_only": 345
+  },
+  {
+   "module": "pty",
+   "static": 373,
+   "runtime": 10,
+   "runtime_only": [],
+   "static_only": 363
+  },
+  {
+   "module": "py_compile",
+   "static": 372,
+   "runtime": 19,
+   "runtime_only": [],
+   "static_only": 353
+  },
+  {
+   "module": "pyclbr",
+   "static": 373,
+   "runtime": 15,
+   "runtime_only": [],
+   "static_only": 358
+  },
+  {
+   "module": "pydoc",
+   "static": 372,
+   "runtime": 40,
+   "runtime_only": [
+    "_sysconfigdata__x86_64-linux-gnu"
+   ],
+   "static_only": 333
+  },
+  {
+   "module": "queue",
+   "static": 372,
+   "runtime": 13,
+   "runtime_only": [],
+   "static_only": 359
+  },
+  {
+   "module": "quopri",
+   "static": 372,
+   "runtime": 1,
+   "runtime_only": [],
+   "static_only": 371
+  },
+  {
+   "module": "random",
+   "static": 372,
+   "runtime": 11,
+   "runtime_only": [],
+   "static_only": 361
+  },
+  {
+   "module": "re",
+   "static": 372,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 372
+  },
+  {
+   "module": "reprlib",
+   "static": 5,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 5
+  },
+  {
+   "module": "rlcompleter",
+   "static": 372,
+   "runtime": 29,
+   "runtime_only": [],
+   "static_only": 343
+  },
+  {
+   "module": "runpy",
+   "static": 372,
+   "runtime": 13,
+   "runtime_only": [],
+   "static_only": 359
+  },
+  {
+   "module": "sched",
+   "static": 373,
+   "runtime": 12,
+   "runtime_only": [],
+   "static_only": 361
+  },
+  {
+   "module": "secrets",
+   "static": 372,
+   "runtime": 21,
+   "runtime_only": [],
+   "static_only": 351
+  },
+  {
+   "module": "selectors",
+   "static": 372,
+   "runtime": 2,
+   "runtime_only": [],
+   "static_only": 370
+  },
+  {
+   "module": "shelve",
+   "static": 376,
+   "runtime": 5,
+   "runtime_only": [],
+   "static_only": 371
+  },
+  {
+   "module": "shlex",
+   "static": 372,
+   "runtime": 7,
+   "runtime_only": [],
+   "static_only": 365
+  },
+  {
+   "module": "shutil",
+   "static": 372,
+   "runtime": 14,
+   "runtime_only": [],
+   "static_only": 358
+  },
+  {
+   "module": "signal",
+   "static": 372,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 372
+  },
+  {
+   "module": "site",
+   "static": 401,
+   "runtime": 8,
+   "runtime_only": [],
+   "static_only": 393
+  },
+  {
+   "module": "smtplib",
+   "static": 373,
+   "runtime": 53,
+   "runtime_only": [],
+   "static_only": 320
+  },
+  {
+   "module": "socket",
+   "static": 372,
+   "runtime": 12,
+   "runtime_only": [],
+   "static_only": 360
+  },
+  {
+   "module": "socketserver",
+   "static": 372,
+   "runtime": 16,
+   "runtime_only": [],
+   "static_only": 356
+  },
+  {
+   "module": "sqlite3",
+   "static": 375,
+   "runtime": 5,
+   "runtime_only": [],
+   "static_only": 370
+  },
+  {
+   "module": "sre_compile",
+   "static": 373,
+   "runtime": 11,
+   "runtime_only": [],
+   "static_only": 362
+  },
+  {
+   "module": "sre_constants",
+   "static": 373,
+   "runtime": 11,
+   "runtime_only": [],
+   "static_only": 362
+  },
+  {
+   "module": "sre_parse",
+   "static": 373,
+   "runtime": 11,
+   "runtime_only": [],
+   "static_only": 362
+  },
+  {
+   "module": "ssl",
+   "static": 372,
+   "runtime": 19,
+   "runtime_only": [],
+   "static_only": 353
+  },
+  {
+   "module": "stat",
+   "static": 1,
+   "runtime": 1,
+   "runtime_only": [],
+   "static_only": 0
+  },
+  {
+   "module": "statistics",
+   "static": 372,
+   "runtime": 17,
+   "runtime_only": [],
+   "static_only": 355
+  },
+  {
+   "module": "string",
+   "static": 372,
+   "runtime": 1,
+   "runtime_only": [],
+   "static_only": 371
+  },
+  {
+   "module": "stringprep",
+   "static": 1,
+   "runtime": 1,
+   "runtime_only": [],
+   "static_only": 0
+  },
+  {
+   "module": "struct",
+   "static": 1,
+   "runtime": 1,
+   "runtime_only": [],
+   "static_only": 0
+  },
+  {
+   "module": "subprocess",
+   "static": 372,
+   "runtime": 19,
+   "runtime_only": [],
+   "static_only": 353
+  },
+  {
+   "module": "symtable",
+   "static": 374,
+   "runtime": 3,
+   "runtime_only": [],
+   "static_only": 371
+  },
+  {
+   "module": "sysconfig",
+   "static": 372,
+   "runtime": 10,
+   "runtime_only": [],
+   "static_only": 362
+  },
+  {
+   "module": "tabnanny",
+   "static": 373,
+   "runtime": 10,
+   "runtime_only": [],
+   "static_only": 363
+  },
+  {
+   "module": "tarfile",
+   "static": 372,
+   "runtime": 22,
+   "runtime_only": [],
+   "static_only": 350
+  },
+  {
+   "module": "tempfile",
+   "static": 372,
+   "runtime": 23,
+   "runtime_only": [],
+   "static_only": 349
+  },
+  {
+   "module": "textwrap",
+   "static": 372,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 372
+  },
+  {
+   "module": "threading",
+   "static": 372,
+   "runtime": 9,
+   "runtime_only": [],
+   "static_only": 363
+  },
+  {
+   "module": "timeit",
+   "static": 373,
+   "runtime": 1,
+   "runtime_only": [],
+   "static_only": 372
+  },
+  {
+   "module": "token",
+   "static": 0,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 0
+  },
+  {
+   "module": "tokenize",
+   "static": 372,
+   "runtime": 2,
+   "runtime_only": [],
+   "static_only": 370
+  },
+  {
+   "module": "tomllib",
+   "static": 376,
+   "runtime": 10,
+   "runtime_only": [],
+   "static_only": 366
+  },
+  {
+   "module": "trace",
+   "static": 373,
+   "runtime": 35,
+   "runtime_only": [],
+   "static_only": 338
+  },
+  {
+   "module": "traceback",
+   "static": 372,
+   "runtime": 12,
+   "runtime_only": [],
+   "static_only": 360
+  },
+  {
+   "module": "tracemalloc",
+   "static": 372,
+   "runtime": 14,
+   "runtime_only": [],
+   "static_only": 358
+  },
+  {
+   "module": "tty",
+   "static": 1,
+   "runtime": 1,
+   "runtime_only": [],
+   "static_only": 0
+  },
+  {
+   "module": "types",
+   "static": 372,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 372
+  },
+  {
+   "module": "typing",
+   "static": 372,
+   "runtime": 1,
+   "runtime_only": [],
+   "static_only": 371
+  },
+  {
+   "module": "unittest",
+   "static": 372,
+   "runtime": 49,
+   "runtime_only": [],
+   "static_only": 323
+  },
+  {
+   "module": "urllib",
+   "static": 0,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 0
+  },
+  {
+   "module": "uuid",
+   "static": 374,
+   "runtime": 8,
+   "runtime_only": [],
+   "static_only": 366
+  },
+  {
+   "module": "venv",
+   "static": 373,
+   "runtime": 39,
+   "runtime_only": [],
+   "static_only": 334
+  },
+  {
+   "module": "warnings",
+   "static": 372,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 372
+  },
+  {
+   "module": "wave",
+   "static": 375,
+   "runtime": 2,
+   "runtime_only": [],
+   "static_only": 373
+  },
+  {
+   "module": "weakref",
+   "static": 372,
+   "runtime": 1,
+   "runtime_only": [],
+   "static_only": 371
+  },
+  {
+   "module": "webbrowser",
+   "static": 372,
+   "runtime": 29,
+   "runtime_only": [],
+   "static_only": 343
+  },
+  {
+   "module": "wsgiref",
+   "static": 0,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 0
+  },
+  {
+   "module": "xml",
+   "static": 0,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 0
+  },
+  {
+   "module": "xmlrpc",
+   "static": 0,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 0
+  },
+  {
+   "module": "zipapp",
+   "static": 373,
+   "runtime": 37,
+   "runtime_only": [],
+   "static_only": 336
+  },
+  {
+   "module": "zipfile",
+   "static": 372,
+   "runtime": 36,
+   "runtime_only": [],
+   "static_only": 336
+  },
+  {
+   "module": "zipimport",
+   "static": 372,
+   "runtime": 0,
+   "runtime_only": [],
+   "static_only": 372
+  },
+  {
+   "module": "zoneinfo",
+   "static": 377,
+   "runtime": 20,
+   "runtime_only": [
+    "_sysconfigdata__x86_64-linux-gnu"
+   ],
+   "static_only": 358
+  }
+ ],
+ "failed": [
+  {
+   "module": "genericpath",
+   "error": "AttributeError: partially initialized module 'genericpath' has no attribute '_splitext' (most likely due to a circular import)"
+  }
+ ]
+}
