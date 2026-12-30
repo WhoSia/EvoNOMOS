@@ -1,0 +1,34 @@
+{
+  "schema": "evonomos.archive_receipt.v1",
+  "date": "2026-12-30",
+  "repo": "WhoSia/EvoNOMOS",
+  "base_commit": "bfbfe20cc612b57b52eefe99dc424485e1614516",
+  "selection": "Unused Python scripts with no active references: no .github/workflows path or path-trigger match, no README/active-doc or repository markdown path reference, no non-JSON code reference, no import from remaining Python, and no workflow-referenced manifest reference. Active engines (lawkit, tools/audit), current experiments (tools/empirical_evolvability), CI-discovered tests (tools/p36-p37-rival-court), tools/adr_pilot, and papers-referenced scripts (tools/p35-p7) were kept.",
+  "removed_file_count": 85,
+  "removed_bytes": 348220,
+  "removal_commit_range": {
+    "first": "15f2437e4b071976885b394af29c5a3088b4fa7b",
+    "last": "8b8ab58abc11c1661d03911b0e2c63338f679cdb",
+    "count": 85
+  },
+  "drive": {
+    "lab_folder_id": "119TVHvVOUWD0PLUOUbf_tM-6X4ORFpjj",
+    "archive_folder_id": "1zFdkBgRrgWICIoLcVzfBqsipR9I3WCZe",
+    "folder_id": "1tJEuQwrhfVwTcXX3kWS6jEsZBbo8wHgq",
+    "folder_path": "EvoNOMOS/_archive/code_archive_20261230",
+    "zip": {
+      "id": "1myjhErPHN616XYvBrjjYi23XIQSKFkEM",
+      "name": "EvoNOMOS_code_archive_20261230.zip",
+      "bytes": 151499,
+      "sha256": "a051a0fa812168abe3d2b5ed5696a6a577c26d0fc3751d125c53e4bbacbc2a64"
+    },
+    "manifest": {
+      "id": "1oRDC5b27e87KnHVETNkN6T-dBH2Fn9z-",
+      "name": "MANIFEST.tsv",
+      "bytes": 13724,
+      "sha256": "edc708430d2a89797092bb9d7e9108f19fb17646b7cfe79150778667c3226a1c"
+    },
+    "round_trip_download_sha256_match": true
+  },
+  "note": "Removed files remain in Git history and in the Drive archive zip+MANIFEST.tsv. No duplicate copy was placed in 피클 라이브러리."
+}
