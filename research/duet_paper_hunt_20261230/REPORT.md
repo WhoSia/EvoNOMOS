@@ -25,7 +25,7 @@
 - 킬게이트: 공개 저장소 5개(httpx, requests, werkzeug, rich, click)의 최근 첫 부모 커밋 최대 1,500개씩을 AST로 훑어 ρ를 잰다. Wilson 하한·부트스트랩 하한 ≥ 0.5면 PASS, 두 상한 < 0.5면 FALSIFIED.
 - 가장 위협적인 기존 연구:
   - Zimmermann et al. (2005), *Mining Version Histories to Guide Software Changes* — Drive `1kKedERHSngK7qKCX2MNbZISrCebK38dw`, 학습 노트 STUDIED. 이력의 동시 변경으로 다음 변경을 예측한다.
-  - Hassan & Holt (2004), *Predicting Change Propagation in Software Systems* (ICSM 2004) — 웹 검색으로 서지만 확인, 원문 미독, Drive 없음 → 미보유 원장 [060].
+  - Hassan & Holt (2004), *Predicting Change Propagation in Software Systems* (ICSM 2004) — 웹 검색으로 서지만 확인, 원문 미독, Drive 없음 → 작성 당시(12-30) 미보유 원장 [060]. 아래 "원장 번호" 참고.
   - 차별점: 둘은 동시 변경을 **예측**한다. 이 후보는 동시 변경을 **구조 선택 법칙(문턱)의 반증 자료**로 쓴다.
 - 검증 커널: **Python** (CPython `ast`가 기준 파서이고 Go 표준 라이브러리에는 Python 파서가 없다). git 순회만 느리면 그 부분을 Go로 옮길 수 있다.
 
@@ -33,7 +33,7 @@
 - 출발점: `runtime_import_closure_signflip` (a1d1777b). 합성 픽스처에서 `importlib` 동적 간선 하나가 문턱을 1/(k+2)에서 1/(k+1)로 옮겼다.
 - 반증 가능 명제: 공개 순수 Python 표준 라이브러리 모듈 중 10% 이상에서, 새 인터프리터로 import할 때 정적 AST 폐포에 없는 모듈이 적재된다.
 - 킬게이트: 모듈마다 `python3 -I -S` 하위 프로세스에서 `sys.modules` 차이를 재고 정적 폐포와 비교. Wilson 하한 ≥ 0.10 PASS, 상한 < 0.10 FALSIFIED.
-- 가장 위협적인 기존 연구 (둘 다 웹 검색으로 서지만 확인, 원문 미독, Drive 없음 → 원장 [061], [062]):
+- 가장 위협적인 기존 연구 (둘 다 웹 검색으로 서지만 확인, 원문 미독, Drive 없음 → 작성 당시(12-30) 원장 [061], [062]):
   - Salis et al. (2021), *PyCG: Practical Call Graph Generation in Python* (ICSE 2021, arXiv 2103.00587).
   - Åkerblom et al. (2014), *Tracing Dynamic Features in Python Programs*.
   - 차별점: 그들은 호출 그래프와 동적 기능 사용 빈도를 다룬다. 이 후보는 **모듈 단위 import 폐포의 빈틈이 설계 법칙의 문턱을 움직이는지**를 본다.
@@ -135,5 +135,6 @@ top_runtime_only: _sysconfigdata__x86_64-linux-gnu 2, __mp_main__ 1, pyexpat.err
 - 커밋(전부 `main` 직행, 작성자=커미터 `WhoSia <71053804+WhoSia@users.noreply.github.com>`, AI 트레일러 0개 확인): `6e1c87b`, `d155d2f`, `031997a`, `3a19f98`, `665e572`, `8e7e0e8`, `98c7c97`, `fd0457e`, `06a7991`, `7019887`, 그리고 이 보고서 커밋.
 - 건드리지 않은 경로: Go 이관 파일, `lawkit/`, `receipts`, `tools/`. 사용자 지시대로 새 폴더 `research/duet_paper_hunt_20261230/`에만 썼다. (AGENTS.md의 "새 실험은 `tools/empirical_evolvability/` 아래" 규칙보다 이번 지시를 따랐다.)
 - 미보유 문헌: 00_MISSING_LITERATURE에 [060] Hassan & Holt 2004, [061] Salis et al. 2021, [062] Åkerblom et al. 2014 추가, 헤더 59 → 62건, 번호 연속·링크 3개 되읽기 확인.
+- 원장 번호(2026-12-31 되읽기): 위 [060]–[062] 세 항목은 현재 원장에 없다. 현재 [060], [061]은 Oliva 두 문헌이며 전체는 61건이다.
 - 학습 노트: 이번에 정독한 논문 없음 → 새 노트 없음. 전보: 다른 랩의 다음 단계를 바꾸는 결과 없음 → 발송 없음. 「연결 대기」 표시 대상 노트 없음. Notion 현재 항목과 GPT 토론장은 이번 지시 범위(격리) 때문에 고치지 않았다.
 - 한계: 저장소 5개는 연구자가 골랐다(표본 아님). 동시 수정은 "바뀐 파일" 결과이지 "바꿔야 했던 파일" 결과가 아니다. 쌍은 사건 안에서 독립이 아니다(그래서 사건 군집 부트스트랩을 함께 냈다). K2/K3는 import 시점만 본다. 인간 판정·노동 시간 없음.
