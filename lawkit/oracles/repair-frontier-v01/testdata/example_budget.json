@@ -1,0 +1,12 @@
+{
+  "scope": "declared finite graph; hypothetical rights only",
+  "option": {
+    "cost": 1,
+    "additional_owners": [
+      "upstream"
+    ],
+    "edges": [
+      2
+    ]
+  }
+}
