@@ -1,0 +1,47 @@
+{
+ "verdict_H3": "FALSIFIED",
+ "n": 153,
+ "spearman": 0.40324754699033555,
+ "bootstrap95": [
+  0.2717210602151715,
+  0.5135663015613601
+ ],
+ "kendall_tau_b": 0.31530906609311055,
+ "top15_overlap": 0.06666666666666667,
+ "top15_runtime": [
+  "asyncio",
+  "compileall",
+  "doctest",
+  "imaplib",
+  "mailbox",
+  "pdb",
+  "pydoc",
+  "rlcompleter",
+  "smtplib",
+  "trace",
+  "unittest",
+  "venv",
+  "webbrowser",
+  "zipapp",
+  "zipfile"
+ ],
+ "top15_static": [
+  "cProfile",
+  "compileall",
+  "configparser",
+  "curses",
+  "dbm",
+  "filecmp",
+  "profile",
+  "shelve",
+  "site",
+  "sqlite3",
+  "symtable",
+  "tomllib",
+  "uuid",
+  "wave",
+  "zoneinfo"
+ ],
+ "seed": 20261230,
+ "bootstrap": 5000
+}
