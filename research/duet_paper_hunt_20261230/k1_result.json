@@ -1,0 +1,2715 @@
+{
+ "summary": {
+  "verdict_H1_rho_ge_0_5": "FALSIFIED",
+  "events": 118,
+  "pairs": 292,
+  "co_modified_pairs": 56,
+  "rho": 0.1917808219178082,
+  "wilson95": [
+   0.15074142890207953,
+   0.24082486873827935
+  ],
+  "bootstrap95_event_cluster": [
+   0.13666666666666666,
+   0.2579505300353357
+  ],
+  "events_with_any_co_client": 43,
+  "mean_event_fraction": 0.24428270213283593,
+  "control_pairs": 292,
+  "control_co": 34,
+  "control_rate": 0.11643835616438356,
+  "control_wilson95": [
+   0.08453077104632113,
+   0.15830728823945883
+  ],
+  "test_pairs": 42,
+  "test_co": 3,
+  "test_rate": 0.07142857142857142,
+  "median_clients_k": 2,
+  "r_star_closure_model": 0.3333333333333333,
+  "r_star_edit": 0.7227722772277227,
+  "per_repo": [
+   {
+    "repo": "httpx",
+    "head": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+    "commits": 1385,
+    "commits_with_py_mod": 873,
+    "events": 109,
+    "pairs": 212,
+    "co": 52
+   },
+   {
+    "repo": "requests",
+    "head": "c184a0aa7339f34552864ca8adcd1b9b5191e9ea",
+    "commits": 1500,
+    "commits_with_py_mod": 619,
+    "events": 0,
+    "pairs": 0,
+    "co": 0
+   },
+   {
+    "repo": "werkzeug",
+    "head": "8c997aa1b7b7ebdf837be46896f26e1ac5d57ef9",
+    "commits": 1500,
+    "commits_with_py_mod": 1150,
+    "events": 3,
+    "pairs": 57,
+    "co": 1
+   },
+   {
+    "repo": "rich",
+    "head": "7d1483398facc2a90e7dd247cf5a355980fb2d97",
+    "commits": 893,
+    "commits_with_py_mod": 517,
+    "events": 6,
+    "pairs": 23,
+    "co": 3
+   },
+   {
+    "repo": "click",
+    "head": "fb0a8e1a6283e5267478120a6cc0a01909fff3b0",
+    "commits": 560,
+    "commits_with_py_mod": 375,
+    "events": 0,
+    "pairs": 0,
+    "co": 0
+   }
+  ],
+  "seconds": 795.88,
+  "python": "3.13.18",
+  "seed": 20261230,
+  "window": 1500,
+  "bootstrap": 2000
+ },
+ "repos": [
+  {
+   "repo": "httpx",
+   "head": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+   "commits": 1385,
+   "commits_with_py_mod": 873,
+   "events": [
+    {
+     "commit": "336204f0121a9aefdebac5cacd81f912bafe8057",
+     "module": "httpx/_transports/default.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/_client.py",
+      "httpx/_transports/__init__.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/_decoders.py",
+      "httpx/_urls.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "12be5c44caa7a34bfe19f82eace5150ddeba2612",
+     "module": "httpx/_transports/default.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/_client.py",
+      "httpx/_transports/__init__.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/_main.py",
+      "httpx/_utils.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "e9cabc8e1deb6548c5c5e2f453e343d39a2a5321",
+     "module": "httpx/_transports/default.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/_client.py",
+      "httpx/_transports/__init__.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/_types.py",
+      "httpx/_transports/wsgi.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "92e9dfb3997ab07353bbe98f9b5a6e69b7701c70",
+     "module": "httpx/_transports/asgi.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/_client.py",
+      "httpx/_transports/__init__.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/__version__.py",
+      "httpx/__init__.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "88a81c5d31a4a8b4bd0a860dedd3bb12dc09ff86",
+     "module": "httpx/_transports/default.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/_client.py",
+      "httpx/_transports/__init__.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/_transports/base.py",
+      "httpx/_urlparse.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "0006ed0547f8f8a3cbe2edf758e996c3c73b5e7d",
+     "module": "httpx/_transports/default.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/_client.py",
+      "httpx/_transports/__init__.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/_urlparse.py",
+      "httpx/_multipart.py"
+     ],
+     "co_control": [
+      "httpx/_urlparse.py"
+     ]
+    },
+    {
+     "commit": "4de13707ee0fbc6e3ea5b30c90cf64aae0af7fb2",
+     "module": "httpx/_transports/asgi.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/_client.py",
+      "httpx/_transports/__init__.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/_config.py",
+      "httpx/_api.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "90538a3b4610ba49ce16c997bcfdb9101f9503be",
+     "module": "httpx/_transports/asgi.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/_client.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/_urls.py",
+      "httpx/_transports/mock.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "f8981f3d124f9b8db9073fd5c8afa11acb55a738",
+     "module": "httpx/_transports/default.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/_client.py"
+     ],
+     "co_clients": [
+      "httpx/_client.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/_status_codes.py",
+      "httpx/_transports/mock.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "fd60b1815cf92354d097ac46aea63ebc0f34fd21",
+     "module": "httpx/_transports/default.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/_client.py"
+     ],
+     "co_clients": [
+      "httpx/_client.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/_exceptions.py",
+      "httpx/_models.py"
+     ],
+     "co_control": [
+      "httpx/_exceptions.py",
+      "httpx/_models.py"
+     ]
+    },
+    {
+     "commit": "87f39f12c9ecdd0ebcd8d017235698e72567e9c7",
+     "module": "httpx/_transports/default.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/_client.py"
+     ],
+     "co_clients": [
+      "httpx/_client.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/_transports/__init__.py",
+      "httpx/_main.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "1b7f39eb44304f76b5f402914a2d2fbf57dc24c6",
+     "module": "httpx/_transports/default.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/_client.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/_auth.py",
+      "httpx/_urlparse.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "a54ecccd5b7e61b29ec13df45ecc0b82a2c168bb",
+     "module": "httpx/_transports/default.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/_client.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/_utils.py",
+      "httpx/_compat.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "a682f6f1c7f1c5e10c66ae5bef139aea37ef0c4e",
+     "module": "httpx/_transports/asgi.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/_client.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/_auth.py",
+      "httpx/_transports/wsgi.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "abb994c0c24b4899f1f7a39e460ef8572f7e4431",
+     "module": "httpx/_transports/wsgi.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/_client.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/_status_codes.py",
+      "httpx/_content.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "6779fae5eeab56575358c47e30e7d3913a09c18b",
+     "module": "httpx/_transports/default.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/_client.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/_transports/asgi.py",
+      "httpx/_status_codes.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "f0fd91925bc8663b4ec3635c302aa07fe5f8e72e",
+     "module": "httpx/_transports/mock.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/__version__.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "0eb97fc9888fb13ca1322d0bd5319e479621f309",
+     "module": "httpx/_transports/wsgi.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/_client.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/_main.py",
+      "httpx/_config.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "1ff67ea47cd436fd2a835d00bcc830310ff9a0cd",
+     "module": "httpx/_transports/wsgi.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/_client.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/_status_codes.py",
+      "httpx/_api.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "69e13cbc393ee13624d0e4aa4b6f861a95e3f91c",
+     "module": "httpx/_transports/mock.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/_transports/wsgi.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "1b4e7fbb4825aefa0bce9565af94499bc3ae8c76",
+     "module": "httpx/_transports/asgi.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/_client.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/_main.py",
+      "httpx/_auth.py"
+     ],
+     "co_control": [
+      "httpx/_main.py",
+      "httpx/_auth.py"
+     ]
+    },
+    {
+     "commit": "1b4e7fbb4825aefa0bce9565af94499bc3ae8c76",
+     "module": "httpx/_transports/mock.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/_utils.py"
+     ],
+     "co_control": [
+      "httpx/_utils.py"
+     ]
+    },
+    {
+     "commit": "1b4e7fbb4825aefa0bce9565af94499bc3ae8c76",
+     "module": "httpx/_transports/wsgi.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/_client.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/_decoders.py",
+      "httpx/_main.py"
+     ],
+     "co_control": [
+      "httpx/_main.py"
+     ]
+    },
+    {
+     "commit": "75a13a15aa8fea10367b791747a89463a978fa3e",
+     "module": "httpx/_transports/mock.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/_transports/__init__.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "344e01e98ae528332960d34c3eca98f5472eeabf",
+     "module": "httpx/_transports/mock.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/_models.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "8dc9b6bd59114439128d23a60609bee09daf508c",
+     "module": "httpx/_transports/default.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/_client.py"
+     ],
+     "co_clients": [],
+     "tests": [
+      "tests/test_exceptions.py"
+     ],
+     "co_tests": [],
+     "control": [
+      "httpx/_models.py",
+      "httpx/_transports/wsgi.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "406700317bfd83a65d78094e4ce8e9261c284399",
+     "module": "httpx/_transports/default.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/_client.py"
+     ],
+     "co_clients": [],
+     "tests": [
+      "tests/test_exceptions.py"
+     ],
+     "co_tests": [],
+     "control": [
+      "httpx/_transports/asgi.py",
+      "httpx/_api.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "fa03b489f0fcd0df53afa8f9c471e24949f09e3e",
+     "module": "httpx/_transports/asgi.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/_client.py"
+     ],
+     "co_clients": [
+      "httpx/_client.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/_config.py",
+      "httpx/_api.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "fa03b489f0fcd0df53afa8f9c471e24949f09e3e",
+     "module": "httpx/_transports/default.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/_client.py"
+     ],
+     "co_clients": [
+      "httpx/_client.py"
+     ],
+     "tests": [
+      "tests/test_exceptions.py"
+     ],
+     "co_tests": [],
+     "control": [
+      "httpx/_utils.py",
+      "httpx/_transports/base.py"
+     ],
+     "co_control": [
+      "httpx/_utils.py"
+     ]
+    },
+    {
+     "commit": "77246617ca6b5d282f3c3191a8532e5158005077",
+     "module": "httpx/_transports/default.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/_client.py"
+     ],
+     "co_clients": [],
+     "tests": [
+      "tests/test_exceptions.py"
+     ],
+     "co_tests": [],
+     "control": [
+      "httpx/_status_codes.py",
+      "httpx/_transports/__init__.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "b16901311568a8bdb90e69cc3f83b593749976bc",
+     "module": "httpx/_transports/wsgi.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/_client.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/_exceptions.py",
+      "httpx/_status_codes.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "589c5a0bc3e8e291b24b7bdb1427ee39267228b3",
+     "module": "httpx/_transports/default.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/_client.py"
+     ],
+     "co_clients": [],
+     "tests": [
+      "tests/test_exceptions.py"
+     ],
+     "co_tests": [],
+     "control": [
+      "httpx/_compat.py",
+      "httpx/_exceptions.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "52dd95fb5cb1aa0e1b00bdcfc3f8c1cbbdcf10b5",
+     "module": "httpx/_transports/default.py",
+     "interfaces": [
+      "httpx/_transports/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/_client.py"
+     ],
+     "co_clients": [],
+     "tests": [
+      "tests/test_exceptions.py"
+     ],
+     "co_tests": [],
+     "control": [
+      "httpx/_api.py",
+      "httpx/_transports/base.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "94323f98ac812031dcf0bfecf6227beb2afd9c41",
+     "module": "httpx/_dispatch/wsgi.py",
+     "interfaces": [
+      "httpx/_dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/_client.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/_dispatch/urllib3.py",
+      "httpx/_exceptions.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "be82404168fe41829859c300c2bffadea62604f2",
+     "module": "httpx/dispatch/urllib3.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/client.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/backends/__init__.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "2b92a78c41544da0891d2c42c7e2a28174783c57",
+     "module": "httpx/dispatch/connection_pool.py",
+     "interfaces": [
+      "httpx/backends/base.py",
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/client.py",
+      "httpx/dispatch/proxy_http.py"
+     ],
+     "co_clients": [
+      "httpx/client.py",
+      "httpx/dispatch/proxy_http.py"
+     ],
+     "tests": [
+      "tests/dispatch/test_connection_pools.py"
+     ],
+     "co_tests": [],
+     "control": [
+      "httpx/status_codes.py",
+      "httpx/__init__.py"
+     ],
+     "co_control": [
+      "httpx/__init__.py"
+     ]
+    },
+    {
+     "commit": "e1afbfa7b45d1ce717a7d9588c6c8114ee0a091b",
+     "module": "httpx/backends/asyncio.py",
+     "interfaces": [
+      "httpx/backends/base.py"
+     ],
+     "clients": [
+      "httpx/backends/base.py"
+     ],
+     "co_clients": [],
+     "tests": [
+      "tests/test_concurrency.py"
+     ],
+     "co_tests": [],
+     "control": [
+      "httpx/dispatch/http2.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "e1afbfa7b45d1ce717a7d9588c6c8114ee0a091b",
+     "module": "httpx/backends/trio.py",
+     "interfaces": [
+      "httpx/backends/base.py"
+     ],
+     "clients": [
+      "httpx/backends/base.py"
+     ],
+     "co_clients": [],
+     "tests": [
+      "tests/test_concurrency.py"
+     ],
+     "co_tests": [],
+     "control": [
+      "httpx/models.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "bd57b650a8ed84849901a3a4c54579a9a2c948b2",
+     "module": "httpx/dispatch/connection_pool.py",
+     "interfaces": [
+      "httpx/backends/base.py",
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/client.py",
+      "httpx/dispatch/proxy_http.py"
+     ],
+     "co_clients": [],
+     "tests": [
+      "tests/dispatch/test_connection_pools.py"
+     ],
+     "co_tests": [
+      "tests/dispatch/test_connection_pools.py"
+     ],
+     "control": [
+      "httpx/dispatch/http2.py",
+      "httpx/config.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "f5eaec7ab3ac6207e03dd007fa30ac740ea1606a",
+     "module": "httpx/backends/auto.py",
+     "interfaces": [
+      "httpx/backends/base.py"
+     ],
+     "clients": [
+      "httpx/backends/base.py"
+     ],
+     "co_clients": [],
+     "tests": [
+      "tests/concurrency.py"
+     ],
+     "co_tests": [
+      "tests/concurrency.py"
+     ],
+     "control": [
+      "httpx/models.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "b0bf2a7513bdbe6877c4ff1f577bb968a8515ccf",
+     "module": "httpx/dispatch/connection_pool.py",
+     "interfaces": [
+      "httpx/backends/base.py",
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/client.py",
+      "httpx/dispatch/proxy_http.py"
+     ],
+     "co_clients": [
+      "httpx/dispatch/proxy_http.py"
+     ],
+     "tests": [
+      "tests/dispatch/test_connection_pools.py"
+     ],
+     "co_tests": [],
+     "control": [
+      "httpx/status_codes.py",
+      "httpx/decoders.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "56afde1f9f84311b9582b413b6e70bb9973e5921",
+     "module": "httpx/backends/asyncio.py",
+     "interfaces": [
+      "httpx/backends/base.py"
+     ],
+     "clients": [
+      "httpx/backends/base.py"
+     ],
+     "co_clients": [],
+     "tests": [
+      "tests/concurrency.py",
+      "tests/conftest.py",
+      "tests/test_concurrency.py"
+     ],
+     "co_tests": [],
+     "control": [
+      "httpx/dispatch/__init__.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "56afde1f9f84311b9582b413b6e70bb9973e5921",
+     "module": "httpx/backends/trio.py",
+     "interfaces": [
+      "httpx/backends/base.py"
+     ],
+     "clients": [
+      "httpx/backends/base.py"
+     ],
+     "co_clients": [],
+     "tests": [
+      "tests/concurrency.py",
+      "tests/test_concurrency.py"
+     ],
+     "co_tests": [],
+     "control": [
+      "httpx/api.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "e34df7a7a19b5ebdbad59a0b7e1a54b4f011811b",
+     "module": "httpx/dispatch/connection.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/dispatch/connection_pool.py",
+      "httpx/dispatch/proxy_http.py"
+     ],
+     "co_clients": [
+      "httpx/dispatch/connection_pool.py",
+      "httpx/dispatch/proxy_http.py"
+     ],
+     "tests": [
+      "tests/dispatch/test_connections.py"
+     ],
+     "co_tests": [],
+     "control": [
+      "httpx/dispatch/asgi.py",
+      "tools/httpxprof/httpxprof/__main__.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "e34df7a7a19b5ebdbad59a0b7e1a54b4f011811b",
+     "module": "httpx/dispatch/http11.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/dispatch/connection.py"
+     ],
+     "co_clients": [
+      "httpx/dispatch/connection.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/dispatch/base.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "e34df7a7a19b5ebdbad59a0b7e1a54b4f011811b",
+     "module": "httpx/dispatch/http2.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/dispatch/connection.py"
+     ],
+     "co_clients": [
+      "httpx/dispatch/connection.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "tools/httpxprof/httpxprof/config.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "cee1fccaca1701c39901c2c9663fcaa081075b2d",
+     "module": "httpx/dispatch/asgi.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/client.py",
+      "httpx/dispatch/__init__.py"
+     ],
+     "co_clients": [
+      "httpx/client.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/decoders.py",
+      "httpx/concurrency/asyncio.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "cee1fccaca1701c39901c2c9663fcaa081075b2d",
+     "module": "httpx/dispatch/http11.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/dispatch/connection.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/dispatch/connection_pool.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "cee1fccaca1701c39901c2c9663fcaa081075b2d",
+     "module": "httpx/dispatch/http2.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/dispatch/connection.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "tools/httpxprof/httpxprof/scripts/sync.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "0783baea3ea9efc9918ef3e21c75fe8867352ee3",
+     "module": "httpx/dispatch/http2.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/dispatch/connection.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/api.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "c337938af51698c31c30d992c4f165c6fb8db92e",
+     "module": "httpx/concurrency/asyncio.py",
+     "interfaces": [
+      "httpx/concurrency/base.py"
+     ],
+     "clients": [
+      "httpx/concurrency/base.py"
+     ],
+     "co_clients": [],
+     "tests": [
+      "tests/concurrency.py",
+      "tests/conftest.py",
+      "tests/test_concurrency.py"
+     ],
+     "co_tests": [],
+     "control": [
+      "tools/httpxprof/httpxprof/scripts/sync.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "52c2c9762f400986fbc0164c918fc3ea5a0593ac",
+     "module": "httpx/dispatch/http2.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/dispatch/connection.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/dispatch/http11.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "499de51f2b4772bff5dd3955474d349a0e9324e4",
+     "module": "httpx/dispatch/connection.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/dispatch/connection_pool.py",
+      "httpx/dispatch/proxy_http.py"
+     ],
+     "co_clients": [
+      "httpx/dispatch/connection_pool.py"
+     ],
+     "tests": [
+      "tests/dispatch/test_connections.py"
+     ],
+     "co_tests": [],
+     "control": [
+      "httpx/__init__.py",
+      "httpx/concurrency/asyncio.py"
+     ],
+     "co_control": [
+      "httpx/concurrency/asyncio.py"
+     ]
+    },
+    {
+     "commit": "c033ed1b6513759de0c473962f1f597af4be04b3",
+     "module": "httpx/dispatch/connection.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/dispatch/connection_pool.py",
+      "httpx/dispatch/proxy_http.py"
+     ],
+     "co_clients": [
+      "httpx/__init__.py",
+      "httpx/dispatch/connection_pool.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/auth.py",
+      "httpx/dispatch/http2.py",
+      "httpx/concurrency/trio.py"
+     ],
+     "co_control": [
+      "httpx/dispatch/http2.py",
+      "httpx/concurrency/trio.py"
+     ]
+    },
+    {
+     "commit": "c033ed1b6513759de0c473962f1f597af4be04b3",
+     "module": "httpx/dispatch/connection_pool.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/client.py",
+      "httpx/dispatch/proxy_http.py"
+     ],
+     "co_clients": [
+      "httpx/__init__.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "setup.py",
+      "httpx/api.py",
+      "httpx/decoders.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "3cbe7315e8e768371eff398ebb15a73a31fe601d",
+     "module": "httpx/dispatch/connection.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/dispatch/connection_pool.py",
+      "httpx/dispatch/proxy_http.py"
+     ],
+     "co_clients": [
+      "httpx/dispatch/connection_pool.py",
+      "httpx/dispatch/proxy_http.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/status_codes.py",
+      "httpx/dispatch/http2.py",
+      "httpx/concurrency/__init__.py"
+     ],
+     "co_control": [
+      "httpx/dispatch/http2.py"
+     ]
+    },
+    {
+     "commit": "095b69184ab9ba63eacf6272780bd2a89d1bec94",
+     "module": "httpx/dispatch/asgi.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/client.py",
+      "httpx/dispatch/__init__.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "tools/httpxprof/httpxprof/utils.py",
+      "httpx/concurrency/base.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "a05ba2e9148c3f74c80c68a727b7e52b3d751c8c",
+     "module": "httpx/concurrency/asyncio.py",
+     "interfaces": [
+      "httpx/concurrency/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/client.py",
+      "httpx/dispatch/asgi.py",
+      "httpx/dispatch/connection.py",
+      "httpx/dispatch/connection_pool.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/dispatch/__init__.py",
+      "httpx/utils.py",
+      "httpx/concurrency/__init__.py",
+      "tools/httpxprof/httpxprof/__init__.py",
+      "tools/httpxprof/httpxprof/__main__.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "331be99cbfcd5a65ece060def2114da537061e9d",
+     "module": "httpx/concurrency/asyncio.py",
+     "interfaces": [
+      "httpx/concurrency/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/client.py",
+      "httpx/dispatch/asgi.py",
+      "httpx/dispatch/connection.py",
+      "httpx/dispatch/connection_pool.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/config.py",
+      "httpx/dispatch/base.py",
+      "httpx/dispatch/proxy_http.py",
+      "tools/httpxprof/httpxprof/utils.py",
+      "httpx/dispatch/wsgi.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "5aca0c0172c9cabc07cf6a342fd18e58f0265fa0",
+     "module": "httpx/middleware/redirect.py",
+     "interfaces": [
+      "httpx/middleware/base.py"
+     ],
+     "clients": [
+      "httpx/client.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/__init__.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "07586f97e85e1cdff1280016f1ee2a1e2ae764b5",
+     "module": "httpx/dispatch/connection.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/dispatch/connection_pool.py",
+      "httpx/dispatch/proxy_http.py"
+     ],
+     "co_clients": [
+      "httpx/dispatch/connection_pool.py",
+      "httpx/dispatch/proxy_http.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "tools/httpxprof/httpxprof/scripts/sync.py",
+      "httpx/concurrency/trio.py",
+      "setup.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "07586f97e85e1cdff1280016f1ee2a1e2ae764b5",
+     "module": "httpx/dispatch/connection_pool.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/client.py",
+      "httpx/dispatch/proxy_http.py"
+     ],
+     "co_clients": [
+      "httpx/dispatch/proxy_http.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "noxfile.py",
+      "tools/httpxprof/httpxprof/main.py",
+      "httpx/dispatch/__init__.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "88d73de7527e1e4a6d5e7cca1926e201db0b955d",
+     "module": "httpx/concurrency/asyncio.py",
+     "interfaces": [
+      "httpx/concurrency/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/client.py",
+      "httpx/dispatch/asgi.py",
+      "httpx/dispatch/connection.py",
+      "httpx/dispatch/connection_pool.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/utils.py",
+      "httpx/middleware/custom_auth.py",
+      "httpx/exceptions.py",
+      "tools/httpxprof/httpxprof/main.py",
+      "httpx/middleware/redirect.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "05f5dc26de7ed2c1b3ceeba0f2b873fcefc5907a",
+     "module": "httpx/concurrency/asyncio/backend.py",
+     "interfaces": [
+      "httpx/concurrency/base.py"
+     ],
+     "clients": [
+      "httpx/concurrency/asyncio/__init__.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/dispatch/asgi.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "cadb9a4d4c405de19324da3b8f192e887e0f36ac",
+     "module": "httpx/concurrency/asyncio.py",
+     "interfaces": [
+      "httpx/concurrency/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/client.py",
+      "httpx/dispatch/asgi.py",
+      "httpx/dispatch/connection.py",
+      "httpx/dispatch/connection_pool.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/dispatch/threaded.py",
+      "httpx/multipart.py",
+      "tools/httpxprof/httpxprof/main.py",
+      "tools/httpxprof/httpxprof/__main__.py",
+      "httpx/api.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "e62e5c3758b10a8830c751acbe588d7b572a9957",
+     "module": "httpx/dispatch/asgi.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/client.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/middleware/__init__.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "08355c62f56b899af15967906aa45392cd45dbdd",
+     "module": "httpx/dispatch/asgi.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/client.py"
+     ],
+     "co_clients": [
+      "httpx/client.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/middleware/__init__.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "b0fa0859a8954edf7aaa5e4d64d85bd16765cd23",
+     "module": "httpx/dispatch/connection_pool.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/client.py",
+      "httpx/dispatch/proxy_http.py"
+     ],
+     "co_clients": [
+      "httpx/client.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/models.py",
+      "httpx/decoders.py",
+      "httpx/concurrency/asyncio.py"
+     ],
+     "co_control": [
+      "httpx/models.py"
+     ]
+    },
+    {
+     "commit": "315a18b4cf81f95683e6afdc10dba3c75eb512b7",
+     "module": "httpx/dispatch/connection.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/dispatch/connection_pool.py",
+      "httpx/dispatch/proxy_http.py"
+     ],
+     "co_clients": [
+      "httpx/__init__.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/models.py",
+      "httpx/exceptions.py",
+      "httpx/middleware/digest_auth.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "994403bec920c923a6c3970215e75d6a99385e0c",
+     "module": "httpx/concurrency/asyncio.py",
+     "interfaces": [
+      "httpx/concurrency/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/client.py",
+      "httpx/dispatch/asgi.py",
+      "httpx/dispatch/connection.py",
+      "httpx/dispatch/connection_pool.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "setup.py",
+      "noxfile.py",
+      "httpx/dispatch/http11.py",
+      "httpx/models.py",
+      "httpx/__version__.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "6f4f18652266a9c138bf31c3dc3638055fc24be7",
+     "module": "httpx/dispatch/connection.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/dispatch/connection_pool.py"
+     ],
+     "co_clients": [
+      "httpx/dispatch/connection_pool.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/auth.py",
+      "httpx/dispatch/http2.py"
+     ],
+     "co_control": [
+      "httpx/dispatch/http2.py"
+     ]
+    },
+    {
+     "commit": "6f4f18652266a9c138bf31c3dc3638055fc24be7",
+     "module": "httpx/dispatch/connection_pool.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/client.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "setup.py",
+      "httpx/multipart.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "1872ae873bcf3dd168089902c6809e433e4bd89d",
+     "module": "httpx/dispatch/asgi.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/client.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/auth.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "1872ae873bcf3dd168089902c6809e433e4bd89d",
+     "module": "httpx/dispatch/connection.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/dispatch/connection_pool.py"
+     ],
+     "co_clients": [
+      "httpx/dispatch/connection_pool.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/api.py",
+      "httpx/status_codes.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "1872ae873bcf3dd168089902c6809e433e4bd89d",
+     "module": "httpx/dispatch/connection_pool.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/client.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/__version__.py",
+      "httpx/decoders.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "1872ae873bcf3dd168089902c6809e433e4bd89d",
+     "module": "httpx/dispatch/threaded.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/client.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/status_codes.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "1872ae873bcf3dd168089902c6809e433e4bd89d",
+     "module": "httpx/dispatch/wsgi.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/client.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/config.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "80eafe89c2c3377e9f0702952c96044c69909155",
+     "module": "httpx/dispatch/asgi.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/client.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/multipart.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "2e91d8ccddcb7306412916d6731585cd510b4c73",
+     "module": "httpx/dispatch/asgi.py",
+     "interfaces": [
+      "httpx/dispatch/base.py"
+     ],
+     "clients": [
+      "httpx/client.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "noxfile.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "c1ec1c33cddc683101ffb046dfb418a9a62cf12b",
+     "module": "httpx/dispatch/asgi.py",
+     "interfaces": [
+      "httpx/interfaces.py"
+     ],
+     "clients": [
+      "httpx/client.py"
+     ],
+     "co_clients": [
+      "httpx/client.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/dispatch/http2.py"
+     ],
+     "co_control": [
+      "httpx/dispatch/http2.py"
+     ]
+    },
+    {
+     "commit": "c1ec1c33cddc683101ffb046dfb418a9a62cf12b",
+     "module": "httpx/dispatch/threaded.py",
+     "interfaces": [
+      "httpx/interfaces.py"
+     ],
+     "clients": [
+      "httpx/client.py"
+     ],
+     "co_clients": [
+      "httpx/client.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/__version__.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "c1ec1c33cddc683101ffb046dfb418a9a62cf12b",
+     "module": "httpx/dispatch/wsgi.py",
+     "interfaces": [
+      "httpx/interfaces.py"
+     ],
+     "clients": [
+      "httpx/client.py"
+     ],
+     "co_clients": [
+      "httpx/client.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/utils.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "b2397ff39d136ed84d07fa9b37e23603c6ea2b09",
+     "module": "httpx/dispatch/connection.py",
+     "interfaces": [
+      "httpx/interfaces.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/dispatch/connection_pool.py"
+     ],
+     "co_clients": [
+      "httpx/__init__.py",
+      "httpx/dispatch/connection_pool.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/dispatch/http2.py",
+      "setup.py"
+     ],
+     "co_control": [
+      "httpx/dispatch/http2.py"
+     ]
+    },
+    {
+     "commit": "b2397ff39d136ed84d07fa9b37e23603c6ea2b09",
+     "module": "httpx/dispatch/connection_pool.py",
+     "interfaces": [
+      "httpx/interfaces.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/client.py"
+     ],
+     "co_clients": [
+      "httpx/__init__.py",
+      "httpx/client.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/status_codes.py",
+      "httpx/dispatch/connection.py"
+     ],
+     "co_control": [
+      "httpx/dispatch/connection.py"
+     ]
+    },
+    {
+     "commit": "ef9fc0f3a70b35aa98fdc3756ecc87af94f884bc",
+     "module": "httpx/dispatch/asgi.py",
+     "interfaces": [
+      "httpx/interfaces.py"
+     ],
+     "clients": [
+      "httpx/client.py"
+     ],
+     "co_clients": [
+      "httpx/client.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/dispatch/connection_pool.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "ef9fc0f3a70b35aa98fdc3756ecc87af94f884bc",
+     "module": "httpx/dispatch/wsgi.py",
+     "interfaces": [
+      "httpx/interfaces.py"
+     ],
+     "clients": [
+      "httpx/client.py"
+     ],
+     "co_clients": [
+      "httpx/client.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/dispatch/__init__.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "a960a2a8fd273960993551f88617f22bfeb85035",
+     "module": "httpx/dispatch/connection_pool.py",
+     "interfaces": [
+      "httpx/interfaces.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/client.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/dispatch/connection.py",
+      "httpx/dispatch/threaded.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "c5248e6c20650730f6d26d3255d11d713f9f7507",
+     "module": "httpx/dispatch/connection.py",
+     "interfaces": [
+      "httpx/interfaces.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/dispatch/connection_pool.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/models.py",
+      "httpx/client.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "44beaa1c8fd2e2882dc6565c026c2fc1385c8d40",
+     "module": "httpx/dispatch/connection_pool.py",
+     "interfaces": [
+      "httpx/interfaces.py"
+     ],
+     "clients": [
+      "httpx/__init__.py",
+      "httpx/client.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpx/dispatch/threaded.py",
+      "httpx/interfaces.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "5326cd1a20a5264afe5b1b89178d0a7feb23ccb7",
+     "module": "http3/concurrency.py",
+     "interfaces": [
+      "http3/interfaces.py"
+     ],
+     "clients": [
+      "http3/__init__.py",
+      "http3/client.py",
+      "http3/dispatch/connection.py",
+      "http3/dispatch/connection_pool.py",
+      "http3/dispatch/http11.py",
+      "http3/dispatch/http2.py"
+     ],
+     "co_clients": [
+      "http3/__init__.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "http3/multipart.py",
+      "http3/dispatch/wsgi.py",
+      "http3/exceptions.py",
+      "http3/decoders.py",
+      "http3/dispatch/threaded.py",
+      "http3/auth.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "56a79432065f2c9052dd0dd7ddbcf63a24f915b1",
+     "module": "http3/dispatch/threaded.py",
+     "interfaces": [
+      "http3/interfaces.py"
+     ],
+     "clients": [
+      "http3/client.py"
+     ],
+     "co_clients": [
+      "http3/client.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "http3/__init__.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "fc16d31d621fe4a93ea266af9da53d76c44b9f4d",
+     "module": "httpcore/concurrency.py",
+     "interfaces": [
+      "httpcore/interfaces.py"
+     ],
+     "clients": [
+      "httpcore/__init__.py",
+      "httpcore/dispatch/connection.py",
+      "httpcore/dispatch/connection_pool.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "setup.py",
+      "httpcore/dispatch/http2.py",
+      "httpcore/client.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "0c6f6182cf0656a574c124200acd3fda58ba0d9c",
+     "module": "httpcore/adapters/redirects.py",
+     "interfaces": [
+      "httpcore/interfaces.py"
+     ],
+     "clients": [
+      "httpcore/__init__.py",
+      "httpcore/client.py"
+     ],
+     "co_clients": [
+      "httpcore/__init__.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpcore/adapters/cookies.py",
+      "httpcore/interfaces.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "0c6f6182cf0656a574c124200acd3fda58ba0d9c",
+     "module": "httpcore/dispatch/connection.py",
+     "interfaces": [
+      "httpcore/interfaces.py"
+     ],
+     "clients": [
+      "httpcore/__init__.py",
+      "httpcore/dispatch/connection_pool.py"
+     ],
+     "co_clients": [
+      "httpcore/__init__.py",
+      "httpcore/dispatch/connection_pool.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpcore/client.py",
+      "httpcore/models.py"
+     ],
+     "co_control": [
+      "httpcore/models.py"
+     ]
+    },
+    {
+     "commit": "0c6f6182cf0656a574c124200acd3fda58ba0d9c",
+     "module": "httpcore/dispatch/connection_pool.py",
+     "interfaces": [
+      "httpcore/interfaces.py"
+     ],
+     "clients": [
+      "httpcore/__init__.py",
+      "httpcore/client.py"
+     ],
+     "co_clients": [
+      "httpcore/__init__.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpcore/config.py",
+      "httpcore/dispatch/connection.py"
+     ],
+     "co_control": [
+      "httpcore/dispatch/connection.py"
+     ]
+    },
+    {
+     "commit": "0c6f6182cf0656a574c124200acd3fda58ba0d9c",
+     "module": "httpcore/dispatch/http11.py",
+     "interfaces": [
+      "httpcore/interfaces.py"
+     ],
+     "clients": [
+      "httpcore/__init__.py",
+      "httpcore/dispatch/connection.py"
+     ],
+     "co_clients": [
+      "httpcore/__init__.py",
+      "httpcore/dispatch/connection.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpcore/models.py",
+      "httpcore/dispatch/connection_pool.py"
+     ],
+     "co_control": [
+      "httpcore/models.py",
+      "httpcore/dispatch/connection_pool.py"
+     ]
+    },
+    {
+     "commit": "0c6f6182cf0656a574c124200acd3fda58ba0d9c",
+     "module": "httpcore/dispatch/http2.py",
+     "interfaces": [
+      "httpcore/interfaces.py"
+     ],
+     "clients": [
+      "httpcore/__init__.py",
+      "httpcore/dispatch/connection.py"
+     ],
+     "co_clients": [
+      "httpcore/__init__.py",
+      "httpcore/dispatch/connection.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpcore/adapters/authentication.py",
+      "httpcore/adapters/redirects.py"
+     ],
+     "co_control": [
+      "httpcore/adapters/redirects.py"
+     ]
+    },
+    {
+     "commit": "0ca1c844cd23cc89fb55cef7a8dc8683ffe07d91",
+     "module": "httpcore/dispatch/http11.py",
+     "interfaces": [
+      "httpcore/interfaces.py"
+     ],
+     "clients": [
+      "httpcore/__init__.py",
+      "httpcore/dispatch/connection.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpcore/dispatch/__init__.py",
+      "httpcore/status_codes.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "0ca1c844cd23cc89fb55cef7a8dc8683ffe07d91",
+     "module": "httpcore/dispatch/http2.py",
+     "interfaces": [
+      "httpcore/interfaces.py"
+     ],
+     "clients": [
+      "httpcore/__init__.py",
+      "httpcore/dispatch/connection.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpcore/adapters/authentication.py",
+      "httpcore/exceptions.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "e1ecb360d9839d31d2c5645ee4021af7dbb97800",
+     "module": "httpcore/dispatch/http11.py",
+     "interfaces": [
+      "httpcore/interfaces.py"
+     ],
+     "clients": [
+      "httpcore/__init__.py",
+      "httpcore/dispatch/connection.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpcore/dispatch/__init__.py",
+      "httpcore/adapters/__init__.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "e1ecb360d9839d31d2c5645ee4021af7dbb97800",
+     "module": "httpcore/dispatch/http2.py",
+     "interfaces": [
+      "httpcore/interfaces.py"
+     ],
+     "clients": [
+      "httpcore/__init__.py",
+      "httpcore/dispatch/connection.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "setup.py",
+      "httpcore/adapters/cookies.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "b9487984147362b9869a500bcba3f16df732105f",
+     "module": "httpcore/adapters/redirects.py",
+     "interfaces": [
+      "httpcore/interfaces.py"
+     ],
+     "clients": [
+      "httpcore/__init__.py",
+      "httpcore/client.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpcore/sync.py",
+      "httpcore/adapters/cookies.py"
+     ],
+     "co_control": [
+      "httpcore/sync.py"
+     ]
+    },
+    {
+     "commit": "302fe93df9fa44218b5089379fb9f3236169dec0",
+     "module": "httpcore/adapters/redirects.py",
+     "interfaces": [
+      "httpcore/interfaces.py"
+     ],
+     "clients": [
+      "httpcore/__init__.py",
+      "httpcore/client.py"
+     ],
+     "co_clients": [
+      "httpcore/__init__.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "setup.py",
+      "httpcore/interfaces.py"
+     ],
+     "co_control": [
+      "setup.py"
+     ]
+    },
+    {
+     "commit": "302fe93df9fa44218b5089379fb9f3236169dec0",
+     "module": "httpcore/dispatch/connection.py",
+     "interfaces": [
+      "httpcore/interfaces.py"
+     ],
+     "clients": [
+      "httpcore/__init__.py",
+      "httpcore/dispatch/connection_pool.py"
+     ],
+     "co_clients": [
+      "httpcore/__init__.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpcore/adapters/redirects.py",
+      "httpcore/models.py"
+     ],
+     "co_control": [
+      "httpcore/adapters/redirects.py",
+      "httpcore/models.py"
+     ]
+    },
+    {
+     "commit": "302fe93df9fa44218b5089379fb9f3236169dec0",
+     "module": "httpcore/dispatch/http2.py",
+     "interfaces": [
+      "httpcore/interfaces.py"
+     ],
+     "clients": [
+      "httpcore/__init__.py",
+      "httpcore/dispatch/connection.py"
+     ],
+     "co_clients": [
+      "httpcore/__init__.py",
+      "httpcore/dispatch/connection.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpcore/adapters/__init__.py",
+      "setup.py"
+     ],
+     "co_control": [
+      "setup.py"
+     ]
+    },
+    {
+     "commit": "4c5511313c792cc3eee4a300b40e9ff6f98ba57f",
+     "module": "httpcore/dispatch/http11.py",
+     "interfaces": [
+      "httpcore/interfaces.py"
+     ],
+     "clients": [
+      "httpcore/__init__.py",
+      "httpcore/dispatch/connection.py"
+     ],
+     "co_clients": [
+      "httpcore/__init__.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpcore/dispatch/connection_pool.py",
+      "httpcore/adapters/environment.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "4c5511313c792cc3eee4a300b40e9ff6f98ba57f",
+     "module": "httpcore/dispatch/http2.py",
+     "interfaces": [
+      "httpcore/interfaces.py"
+     ],
+     "clients": [
+      "httpcore/__init__.py",
+      "httpcore/dispatch/connection.py"
+     ],
+     "co_clients": [
+      "httpcore/__init__.py"
+     ],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpcore/utils.py",
+      "httpcore/sync.py"
+     ],
+     "co_control": [
+      "httpcore/sync.py"
+     ]
+    },
+    {
+     "commit": "d7619a92a8fac98fa2136f262c003dd3d89df179",
+     "module": "httpcore/dispatch/http11.py",
+     "interfaces": [
+      "httpcore/interfaces.py"
+     ],
+     "clients": [
+      "httpcore/__init__.py",
+      "httpcore/dispatch/connection.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "setup.py",
+      "httpcore/config.py"
+     ],
+     "co_control": [
+      "httpcore/config.py"
+     ]
+    },
+    {
+     "commit": "d652479b074a97b1829b9fa7663bf400d5e3af04",
+     "module": "httpcore/adapters/redirects.py",
+     "interfaces": [
+      "httpcore/interfaces.py"
+     ],
+     "clients": [
+      "httpcore/__init__.py",
+      "httpcore/client.py"
+     ],
+     "co_clients": [],
+     "tests": [],
+     "co_tests": [],
+     "control": [
+      "httpcore/utils.py",
+      "httpcore/config.py"
+     ],
+     "co_control": []
+    }
+   ]
+  },
+  {
+   "repo": "requests",
+   "head": "c184a0aa7339f34552864ca8adcd1b9b5191e9ea",
+   "commits": 1500,
+   "commits_with_py_mod": 619,
+   "events": []
+  },
+  {
+   "repo": "werkzeug",
+   "head": "8c997aa1b7b7ebdf837be46896f26e1ac5d57ef9",
+   "commits": 1500,
+   "commits_with_py_mod": 1150,
+   "events": [
+    {
+     "commit": "649a32a56eded4ed1f0511ec10e4ca3cafe90fbe",
+     "module": "src/werkzeug/utils.py",
+     "interfaces": [
+      "src/werkzeug/_internal.py"
+     ],
+     "clients": [
+      "examples/couchy/utils.py",
+      "examples/couchy/views.py",
+      "examples/cupoftee/pages.py",
+      "examples/plnt/utils.py",
+      "examples/shortly/shortly.py",
+      "examples/shorty/utils.py",
+      "examples/shorty/views.py",
+      "examples/simplewiki/actions.py",
+      "examples/simplewiki/application.py",
+      "examples/simplewiki/utils.py",
+      "src/werkzeug/debug/__init__.py",
+      "src/werkzeug/debug/tbtools.py",
+      "src/werkzeug/middleware/shared_data.py",
+      "src/werkzeug/routing/exceptions.py",
+      "src/werkzeug/sansio/request.py",
+      "src/werkzeug/sansio/response.py",
+      "src/werkzeug/test.py",
+      "src/werkzeug/wrappers/request.py",
+      "src/werkzeug/wrappers/response.py"
+     ],
+     "co_clients": [],
+     "tests": [
+      "tests/middleware/test_proxy_fix.py",
+      "tests/test_send_file.py",
+      "tests/test_test.py",
+      "tests/test_utils.py"
+     ],
+     "co_tests": [],
+     "control": [
+      "examples/coolmagic/views/__init__.py",
+      "examples/manage-coolmagic.py",
+      "src/werkzeug/middleware/__init__.py",
+      "src/werkzeug/wsgi.py",
+      "examples/couchy/models.py",
+      "src/werkzeug/middleware/proxy_fix.py",
+      "examples/httpbasicauth.py",
+      "src/werkzeug/urls.py",
+      "src/werkzeug/datastructures/cache_control.py",
+      "src/werkzeug/middleware/profiler.py",
+      "examples/couchy/__init__.py",
+      "examples/wsecho.py",
+      "src/werkzeug/wrappers/__init__.py",
+      "src/werkzeug/__init__.py",
+      "src/werkzeug/datastructures/file_storage.py",
+      "src/werkzeug/datastructures/auth.py",
+      "examples/i18nurls/__init__.py",
+      "examples/webpylike/example.py",
+      "src/werkzeug/middleware/lint.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "71590240c4fb0b54bac41428c759086f3afd76fb",
+     "module": "src/werkzeug/utils.py",
+     "interfaces": [
+      "src/werkzeug/_internal.py"
+     ],
+     "clients": [
+      "examples/couchy/utils.py",
+      "examples/couchy/views.py",
+      "examples/cupoftee/pages.py",
+      "examples/plnt/utils.py",
+      "examples/shortly/shortly.py",
+      "examples/shorty/utils.py",
+      "examples/shorty/views.py",
+      "examples/simplewiki/actions.py",
+      "examples/simplewiki/application.py",
+      "examples/simplewiki/utils.py",
+      "src/werkzeug/debug/__init__.py",
+      "src/werkzeug/debug/tbtools.py",
+      "src/werkzeug/middleware/shared_data.py",
+      "src/werkzeug/routing/exceptions.py",
+      "src/werkzeug/sansio/request.py",
+      "src/werkzeug/sansio/response.py",
+      "src/werkzeug/test.py",
+      "src/werkzeug/wrappers/request.py",
+      "src/werkzeug/wrappers/response.py"
+     ],
+     "co_clients": [],
+     "tests": [
+      "tests/conftest.py",
+      "tests/middleware/test_proxy_fix.py",
+      "tests/test_send_file.py",
+      "tests/test_test.py",
+      "tests/test_utils.py"
+     ],
+     "co_tests": [],
+     "control": [
+      "src/werkzeug/sansio/utils.py",
+      "src/werkzeug/exceptions.py",
+      "examples/manage-webpylike.py",
+      "src/werkzeug/security.py",
+      "src/werkzeug/urls.py",
+      "examples/manage-i18nurls.py",
+      "src/werkzeug/datastructures/auth_headers.py",
+      "examples/coolmagic/__init__.py",
+      "src/werkzeug/middleware/dispatcher.py",
+      "src/werkzeug/datastructures/headers.py",
+      "src/werkzeug/sansio/multipart.py",
+      "examples/simplewiki/specialpages.py",
+      "examples/coolmagic/views/static.py",
+      "examples/httpbasicauth.py",
+      "examples/coolmagic/utils.py",
+      "src/werkzeug/routing/__init__.py",
+      "examples/coolmagic/application.py",
+      "examples/manage-plnt.py",
+      "src/werkzeug/datastructures/cache_control_headers.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "c3b26d0810719f9604399248a61f999a37dadf76",
+     "module": "src/werkzeug/utils.py",
+     "interfaces": [
+      "src/werkzeug/_internal.py"
+     ],
+     "clients": [
+      "examples/couchy/utils.py",
+      "examples/couchy/views.py",
+      "examples/cupoftee/pages.py",
+      "examples/plnt/utils.py",
+      "examples/shortly/shortly.py",
+      "examples/shorty/utils.py",
+      "examples/shorty/views.py",
+      "examples/simplewiki/actions.py",
+      "examples/simplewiki/application.py",
+      "examples/simplewiki/utils.py",
+      "src/werkzeug/debug/__init__.py",
+      "src/werkzeug/debug/tbtools.py",
+      "src/werkzeug/middleware/shared_data.py",
+      "src/werkzeug/routing/exceptions.py",
+      "src/werkzeug/sansio/request.py",
+      "src/werkzeug/sansio/response.py",
+      "src/werkzeug/test.py",
+      "src/werkzeug/wrappers/request.py",
+      "src/werkzeug/wrappers/response.py"
+     ],
+     "co_clients": [
+      "src/werkzeug/wrappers/response.py"
+     ],
+     "tests": [
+      "tests/conftest.py",
+      "tests/middleware/test_proxy_fix.py",
+      "tests/test_send_file.py",
+      "tests/test_test.py",
+      "tests/test_utils.py"
+     ],
+     "co_tests": [],
+     "control": [
+      "examples/webpylike/example.py",
+      "examples/cupoftee/db.py",
+      "src/werkzeug/urls.py",
+      "src/werkzeug/__init__.py",
+      "src/werkzeug/datastructures/cache_control_headers.py",
+      "examples/i18nurls/application.py",
+      "examples/plnt/webapp.py",
+      "examples/manage-webpylike.py",
+      "examples/coolmagic/views/__init__.py",
+      "src/werkzeug/middleware/dispatcher.py",
+      "examples/manage-plnt.py",
+      "examples/manage-coolmagic.py",
+      "src/werkzeug/middleware/__init__.py",
+      "src/werkzeug/sansio/http.py",
+      "examples/i18nurls/urls.py",
+      "src/werkzeug/_reloader.py",
+      "examples/couchy/application.py",
+      "examples/coolmagic/__init__.py",
+      "examples/simplewiki/__init__.py"
+     ],
+     "co_control": [
+      "src/werkzeug/urls.py"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "rich",
+   "head": "7d1483398facc2a90e7dd247cf5a355980fb2d97",
+   "commits": 893,
+   "commits_with_py_mod": 517,
+   "events": [
+    {
+     "commit": "0177b0370024121a4914e242d5241b2d15b35fd0",
+     "module": "rich/live.py",
+     "interfaces": [
+      "rich/console.py"
+     ],
+     "clients": [
+      "examples/dynamic_progress.py",
+      "examples/fullscreen.py",
+      "examples/layout.py",
+      "examples/live_progress.py",
+      "examples/spinners.py",
+      "examples/table_movie.py",
+      "examples/top_lite_simulator.py",
+      "rich/console.py",
+      "rich/progress.py",
+      "rich/spinner.py",
+      "rich/status.py"
+     ],
+     "co_clients": [
+      "examples/dynamic_progress.py",
+      "examples/top_lite_simulator.py",
+      "rich/status.py"
+     ],
+     "tests": [
+      "tests/test_live.py"
+     ],
+     "co_tests": [
+      "tests/test_live.py"
+     ],
+     "control": [
+      "rich/layout.py",
+      "examples/overflow.py",
+      "rich/pretty.py",
+      "rich/columns.py",
+      "rich/emoji.py",
+      "examples/justify.py",
+      "rich/measure.py",
+      "rich/json.py",
+      "rich/segment.py",
+      "rich/rule.py",
+      "rich/constrain.py"
+     ],
+     "co_control": [
+      "rich/layout.py",
+      "rich/json.py",
+      "rich/segment.py"
+     ]
+    },
+    {
+     "commit": "35e09d47011a364f3b9382e153fb9cd21e70ae03",
+     "module": "rich/progress.py",
+     "interfaces": [
+      "rich/console.py"
+     ],
+     "clients": [
+      "examples/downloader.py",
+      "examples/jobs.py",
+      "tools/make_terminal_widths.py"
+     ],
+     "co_clients": [],
+     "tests": [
+      "tests/test_progress.py"
+     ],
+     "co_tests": [],
+     "control": [
+      "examples/columns.py",
+      "rich/default_styles.py",
+      "rich/syntax.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "3007f21c8bfb482b69a76f9c3bb5121a965a8b15",
+     "module": "rich/progress.py",
+     "interfaces": [
+      "rich/console.py"
+     ],
+     "clients": [
+      "examples/downloader.py",
+      "examples/jobs.py",
+      "tools/make_terminal_widths.py"
+     ],
+     "co_clients": [],
+     "tests": [
+      "tests/test_progress.py"
+     ],
+     "co_tests": [],
+     "control": [
+      "rich/scope.py",
+      "rich/filesize.py",
+      "examples/columns.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "65da5adf52353686d398671545fa3d5af131ee36",
+     "module": "rich/progress.py",
+     "interfaces": [
+      "rich/console.py"
+     ],
+     "clients": [
+      "examples/downloader.py",
+      "tools/make_terminal_widths.py"
+     ],
+     "co_clients": [],
+     "tests": [
+      "tests/test_progress.py"
+     ],
+     "co_tests": [],
+     "control": [
+      "tools/make_emoji.py",
+      "rich/_windows.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "c2716b2b14b26c146616cc2f30527b93b6ff4dcb",
+     "module": "rich/progress.py",
+     "interfaces": [
+      "rich/console.py"
+     ],
+     "clients": [
+      "examples/downloader.py",
+      "tools/make_terminal_widths.py"
+     ],
+     "co_clients": [],
+     "tests": [
+      "tests/test_progress.py"
+     ],
+     "co_tests": [],
+     "control": [
+      "rich/columns.py",
+      "rich/_log_render.py"
+     ],
+     "co_control": []
+    },
+    {
+     "commit": "5d1bb0d25a526e1de44bfb75286666b851ef9bd7",
+     "module": "rich/progress.py",
+     "interfaces": [
+      "rich/console.py"
+     ],
+     "clients": [
+      "examples/downloader.py",
+      "tools/make_terminal_widths.py"
+     ],
+     "co_clients": [],
+     "tests": [
+      "tests/test_progress.py"
+     ],
+     "co_tests": [],
+     "control": [
+      "rich/columns.py",
+      "rich/_windows.py"
+     ],
+     "co_control": []
+    }
+   ]
+  },
+  {
+   "repo": "click",
+   "head": "fb0a8e1a6283e5267478120a6cc0a01909fff3b0",
+   "commits": 560,
+   "commits_with_py_mod": 375,
+   "events": []
+  }
+ ]
+}
