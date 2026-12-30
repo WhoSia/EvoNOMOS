@@ -47,9 +47,12 @@ def main(root):
         for ev in repo["events"]:
             p = k1.git(path, "rev-list", "--parents", "-n", "1", ev["commit"]).split()[1]
             info, importers, _ = k1.snapshot(path, blobs, p)
-            f, changed = ev["module"], set(ev["changed"])
+            f = ev["module"]
+            changed = {x.split("\t", 1)[1] for x in
+                       k1.git(path, "diff", "--name-status", "--no-renames", p, ev["commit"]).splitlines()}
             direct = {x for x in importers.get(f, ()) if not k1.is_test(x)}
             assert sorted(direct) == ev["clients"], (ev["commit"], f)
+            assert sorted(direct & changed) == ev["co_clients"], (ev["commit"], f)
             every = {x for x in closure(importers, f) if not k1.is_test(x)}
             indirect = every - direct
             outside = sorted(x for x in info if x != f and not k1.is_test(x) and x not in closure(importers, f))
