@@ -44,3 +44,10 @@ Stopping rule: one run; no tuning after the first result; failed imports kept in
 One interpreter build (its stdlib directory carries a vendor modification notice; the file list hash is
 recorded); import-time behavior only, not call-time imports executed later; the stdlib is not an application
 codebase; no edit or maintainer cost.
+
+## Defect amendment (2026-12-30, after the first run, before the rerun)
+The first run's probe imported `json` before taking the `sys.modules` baseline, so `json` and everything it
+loads (`re`, `enum`, `functools`, ...) were invisible in every runtime set (for example `import json` itself
+showed 0 new modules). Found while reading K3's inputs. The probe now takes the baseline with only `sys`
+imported and prints with `repr`. The first run's output stays committed as `k2_result.json` (defective);
+the rerun writes `k2b_result.json` under the same verdict rule, population and timeout. No other change.

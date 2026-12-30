@@ -17,8 +17,8 @@ import time
 EXCLUDE = {"antigravity", "this", "idlelib", "turtledemo", "tkinter", "turtle", "test", "ensurepip",
            "lib2to3", "pydoc_data"}
 STD = sysconfig.get_paths()["stdlib"]
-PROBE = ("import sys, json\nb=set(sys.modules)\nimport {m}\n"
-         "print(json.dumps(sorted(set(sys.modules)-b)))")
+PROBE = ("import sys\nb=set(sys.modules)\nimport {m}\n"
+         "new=sorted(set(sys.modules)-b)\nprint(repr(new))")
 
 
 def file_of(name):
@@ -113,7 +113,7 @@ def main():
         if r.returncode != 0:
             failed.append({"module": m, "error": (r.stderr.strip().splitlines() or ["?"])[-1][:200]})
             continue
-        runtime = set(json.loads(r.stdout.strip().splitlines()[-1])) - {m}
+        runtime = set(ast.literal_eval(r.stdout.strip().splitlines()[-1])) - {m}
         static = closure(m)
         only = sorted(runtime - static)
         rows.append({"module": m, "static": len(static), "runtime": len(runtime), "runtime_only": only,
