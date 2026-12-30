@@ -1,0 +1,22 @@
+{
+  "goal": "feature",
+  "scope": "declared finite graph only",
+  "states": {
+    "blocked": {
+      "cost": null,
+      "next_edge": null
+    },
+    "done": {
+      "cost": 0,
+      "next_edge": null
+    },
+    "local": {
+      "cost": 3,
+      "next_edge": 1
+    },
+    "start": {
+      "cost": 5,
+      "next_edge": 0
+    }
+  }
+}
