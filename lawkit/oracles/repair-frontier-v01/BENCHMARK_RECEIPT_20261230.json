@@ -1,0 +1,157 @@
+{
+  "receipt": "evonomos.repair_frontier_go_v01.benchmark.20261230",
+  "date": "2026-12-30",
+  "scope": "Wall-clock parity benchmark. Process-level CLI invocation on identical JSON input; stdout bytes compared equal on every repeat.",
+  "environment": {
+    "python": "3.12.16",
+    "go": "go1.27.5 linux/amd64 (module go.mod declares go 1.23)",
+    "platform": "Linux x86_64",
+    "cpus": 4
+  },
+  "repeats": 9,
+  "interleaved": true,
+  "parity": "python lawkit/reference/repair_{frontier,permissions,budget}.py vs Go CLI: byte-equal stdout on all 4 cases and all repeats; plus TestParityVectors (76 golden vectors) and independent oracle tests in go test ./...",
+  "models": {
+    "chi-96": {
+      "sha256": "650a7ef37a63a3c83b4d908273c96adeee7732b7f7f73faed15f84d61dd1ba41",
+      "states": 96,
+      "edges": 304,
+      "source": "lawkit/reference/test_repair_frontier.py chi_graph()"
+    },
+    "random-2048": {
+      "sha256": "9c0cd80a83535f9936dfb68feae5d8f109c6edb3943a785be90051e08f0fa7b3",
+      "states": 2048,
+      "edges": 10240,
+      "source": "lawkit/reference/test_repair_frontier.py random_model(2048,111)"
+    },
+    "fixture-128-8": {
+      "sha256": "429797bb64caff3ae447fd63e8b9f8fcbee94df23afe11fe909a0b2dd738c77d",
+      "states": 128,
+      "edges": 640,
+      "source": "lawkit/reference/test_repair_permissions.py fixture(128,8,112); candidate owners o0..o7"
+    }
+  },
+  "cases": [
+    {
+      "case": "frontier-chi-96",
+      "parity_bytes_equal": true,
+      "output_bytes": 5855,
+      "python_raw_ns": [
+        23858619,
+        23088328,
+        22466169,
+        22333958,
+        23687939,
+        22173038,
+        23201589,
+        23301348,
+        23097759
+      ],
+      "go_raw_ns": [
+        2271120,
+        2409040,
+        2433490,
+        2292480,
+        2337840,
+        2464110,
+        2544480,
+        2439940,
+        2286790
+      ],
+      "python_median_ms": 23.098,
+      "go_median_ms": 2.409,
+      "speedup": 9.59
+    },
+    {
+      "case": "frontier-random-2048",
+      "parity_bytes_equal": true,
+      "output_bytes": 115298,
+      "python_raw_ns": [
+        40665228,
+        40827767,
+        42408678,
+        47080397,
+        44033368,
+        42583747,
+        44893077,
+        43068947,
+        46791907
+      ],
+      "go_raw_ns": [
+        17880339,
+        19709829,
+        20406438,
+        18436919,
+        20305889,
+        18826489,
+        20561209,
+        20216269,
+        19878449
+      ],
+      "python_median_ms": 43.069,
+      "go_median_ms": 19.878,
+      "speedup": 2.17
+    },
+    {
+      "case": "permissions-128-8",
+      "parity_bytes_equal": true,
+      "output_bytes": 6042,
+      "python_raw_ns": [
+        34242988,
+        33040038,
+        35776088,
+        33737758,
+        33509838,
+        34266118,
+        34468258,
+        33510728,
+        34922098
+      ],
+      "go_raw_ns": [
+        4829380,
+        6428139,
+        5115750,
+        5345969,
+        4824740,
+        5123820,
+        5710669,
+        5191070,
+        5134940
+      ],
+      "python_median_ms": 34.243,
+      "go_median_ms": 5.135,
+      "speedup": 6.67
+    },
+    {
+      "case": "budget-128-8-b4",
+      "parity_bytes_equal": true,
+      "output_bytes": 220,
+      "python_raw_ns": [
+        23395938,
+        26525619,
+        25649748,
+        25108958,
+        23497229,
+        22535038,
+        22527099,
+        22876928,
+        23530999
+      ],
+      "go_raw_ns": [
+        2738570,
+        2862740,
+        2817810,
+        2878830,
+        3147270,
+        2587350,
+        3145890,
+        2531640,
+        2531280
+      ],
+      "python_median_ms": 23.497,
+      "go_median_ms": 2.818,
+      "speedup": 8.34
+    }
+  ],
+  "go_test": "go test ./... PASS (TestFrontierOracleRandom 120 graphs, TestPermissionsOracleRandom 30 graphs, TestBudgetOracleRandom 30 graphs x budgets, boundary/antichain/error tests)"
+}
