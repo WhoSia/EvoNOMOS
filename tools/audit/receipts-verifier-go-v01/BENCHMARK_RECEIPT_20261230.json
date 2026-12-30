@@ -1,0 +1,78 @@
+{
+  "receipt": "evonomos.receipts_verifier_go_v01.benchmark.20261230",
+  "date": "2026-12-30",
+  "scope": "Wall-clock parity benchmark of the Audit 08 receipt verifier. Process-level CLI invocation on the same repository checkout; stdout bytes compared equal on every repeat.",
+  "environment": {
+    "python": "3.12.16",
+    "go": "go1.27.5 linux/amd64 (module go.mod declares go 1.23)",
+    "platform": "Linux x86_64",
+    "cpus": 4
+  },
+  "repeats": 9,
+  "interleaved": true,
+  "parity": "python tools/audit/verify_empirical_receipts.py vs Go CLI: byte-equal stdout for default and --self-test; plus Go tests against Python goldens.",
+  "bundle_sha256": "46d2f444cfa1e622bd8272e4d672a0eb2c8beb6356482aa54ef9f99252dc2278",
+  "cases": [
+    {
+      "case": "audit08-default",
+      "parity_bytes_equal": true,
+      "output_bytes": 1574,
+      "python_raw_ns": [
+        29041038,
+        28461828,
+        29756518,
+        30187118,
+        28556939,
+        30578878,
+        36555677,
+        29054489,
+        28390849
+      ],
+      "go_raw_ns": [
+        2687770,
+        2543600,
+        2813450,
+        2824920,
+        2464800,
+        2558550,
+        2594100,
+        2661649,
+        2765100
+      ],
+      "python_median_ms": 29.054,
+      "go_median_ms": 2.662,
+      "speedup": 10.92
+    },
+    {
+      "case": "audit08-self-test",
+      "parity_bytes_equal": true,
+      "output_bytes": 1609,
+      "python_raw_ns": [
+        37533998,
+        34124838,
+        36922998,
+        33558388,
+        33118828,
+        33379538,
+        31530209,
+        31284368,
+        33211598
+      ],
+      "go_raw_ns": [
+        4732179,
+        4818220,
+        4413410,
+        5033839,
+        4831810,
+        4626410,
+        4540629,
+        4498989,
+        4962170
+      ],
+      "python_median_ms": 33.38,
+      "go_median_ms": 4.732,
+      "speedup": 7.05
+    }
+  ],
+  "go_test": "go test ./... PASS (golden parity default/self-test, require-inputs failure, 14 corruption rejections, CLI run)"
+}
