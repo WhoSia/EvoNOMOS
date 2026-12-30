@@ -1,0 +1,22 @@
+{
+  "scope": "declared finite graph; hypothetical rights, not actual approval",
+  "options": [
+    {
+      "additional_owners": [
+        "upstream"
+      ],
+      "cost": 1,
+      "edges": [
+        2
+      ]
+    },
+    {
+      "additional_owners": [],
+      "cost": 5,
+      "edges": [
+        0,
+        1
+      ]
+    }
+  ]
+}
