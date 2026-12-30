@@ -1,0 +1,110 @@
+{
+  "schema": "evonomos.branches_archive_receipt.v1",
+  "date": "2026-12-30",
+  "repo": "WhoSia/EvoNOMOS",
+  "base_main": "d155d2f679e01ef8586248494823137662eeb639",
+  "folder": {
+    "path": "EvoNOMOS/_archive/branches_archive_20261230",
+    "id": "1NnpMivgu0p1Dwap8_ZhLjkInT97FXzZc",
+    "parent_archive_id": "1zFdkBgRrgWICIoLcVzfBqsipR9I3WCZe",
+    "lab_folder_id": "119TVHvVOUWD0PLUOUbf_tM-6X4ORFpjj"
+  },
+  "branches": [
+    {
+      "branch": "research/law-r1-p44-r3-stateful-alias-court",
+      "sha": "7ef594103e1757dcdcf0dac43f1a251234a6a0e6",
+      "ahead_main": "907",
+      "behind_main": "992",
+      "tree_files": 2017,
+      "added_vs_merge_base": 715,
+      "modified_vs_merge_base": 2,
+      "merge_base": "c94241c8e5efd3bf6e8b5c7763dbc066a4d003d1",
+      "bundle": {
+        "file": "research_law-r1-p44-r3-stateful-alias-court_7ef59410.bundle",
+        "id": "1K3Euu7TLzTTYqStRUtmi9WPbBf2KbmdY",
+        "bytes": 5441643,
+        "sha256": "70ed2162c29d496e60bd15e7a0a6fd101c4f5412c4db1919209a209f0098120c",
+        "self_contained_complete_history": true
+      }
+    },
+    {
+      "branch": "research/law-r1-p44-source-certified-admissibility",
+      "sha": "e572e54b00e49e7d07d5e1eabca05207224da25d",
+      "ahead_main": "112",
+      "behind_main": "992",
+      "tree_files": 1399,
+      "added_vs_merge_base": 97,
+      "modified_vs_merge_base": 2,
+      "merge_base": "c94241c8e5efd3bf6e8b5c7763dbc066a4d003d1",
+      "bundle": {
+        "file": "research_law-r1-p44-source-certified-admissibility_e572e54b.bundle",
+        "id": "17tW0WFn3Zmyjk9qnKGjha_r4gHs1WTrv",
+        "bytes": 3557294,
+        "sha256": "7af4ff2fce6bacca4ee5e0c6e8e0e8077b07eb222daeadb70dcff0bf822aed9f",
+        "self_contained_complete_history": true
+      }
+    },
+    {
+      "branch": "research/p43-r24-matched-contract-court-20261104",
+      "sha": "baaeee9646f98b14cddd726c5c778362885a3671",
+      "ahead_main": "49",
+      "behind_main": "992",
+      "tree_files": 1347,
+      "added_vs_merge_base": 45,
+      "modified_vs_merge_base": 2,
+      "merge_base": "c94241c8e5efd3bf6e8b5c7763dbc066a4d003d1",
+      "bundle": {
+        "file": "research_p43-r24-matched-contract-court-20261104_baaeee96.bundle",
+        "id": "1rLUMWwo02UL-ppAGGAk2xRkwF47UjblT",
+        "bytes": 3492184,
+        "sha256": "f6b547ad0e3efbea0e8ddc6559a2eb615038dafb799aa76fc997981d0a81ff88",
+        "self_contained_complete_history": true
+      }
+    }
+  ],
+  "manifest": {
+    "id": "1Av2vQO-vCBjfikwzN9at8qtSVzbwqL9e",
+    "name": "MANIFEST.tsv",
+    "bytes": 1042,
+    "sha256": "f7875033190abe6ad67b47bd344cd86aa8d48c0f1ba418e3be31162c401afbce"
+  },
+  "note": {
+    "id": "1NqGzdmIXohuHPY4g2-yiE-g6Lntrtk8-",
+    "name": "ARCHIVE_NOTE.txt",
+    "bytes": 851,
+    "sha256": "3df1ec5361aedd60cbfca0f00fc63b208ff21d5eeb1db22f043803e7b8697087"
+  },
+  "drive_round_trip_sha256_verified": true,
+  "git_bundle_verify": "complete history for all three bundles",
+  "selected_for_main": {
+    "folder": "papers/paper_b_archive_v37",
+    "files": [
+      "papers/paper_b_archive_v37/100_EVONOMOS_R55_FITNESS_FUNCTIONS_HIDDEN_AXIOMS_AND_TYPED_PRINCIPLES.md",
+      "papers/paper_b_archive_v37/101_EVONOMOS_R56_20261123_INTAKE_AND_PRINCIPLE_ATLAS_RELEASE_GATE.md",
+      "papers/paper_b_archive_v37/102_EVONOMOS_R57_GENRE_AUDIT_NAUR_TOULMIN_AGM_LIRA_V36.md",
+      "papers/paper_b_archive_v37/103_PAPER_B_R58_V37_LIRA_SELECTIVE_CLOSE_READ.md",
+      "papers/paper_b_archive_v37/104_EVONOMOS_R59_NEW_MISSING_LITERATURE_PRIORITY_AND_PUBLICATION_TYPES.md",
+      "papers/paper_b_archive_v37/PAPER_B_BILINGUAL_POSITION_37_20261123.md",
+      "papers/paper_b_archive_v37/receipts/P43_R24A_D_COURT_GATE.md",
+      "papers/paper_b_archive_v37/receipts/P43_R24_MATCHED_CONTRACT_CONSTRUCTION.md",
+      "papers/paper_b_archive_v37/receipts/P43_R24_NONIDENTIFIABILITY_THEOREM.md",
+      "papers/paper_b_archive_v37/receipts/P43_R24_RESEARCH_LEDGER.md",
+      "papers/paper_b_archive_v37/receipts/P44_F20_REAL_MAINTAINER_HISTORICAL_REPLAY_VERDICT.md",
+      "papers/paper_b_archive_v37/receipts/P44_MATHEMATICAL_PROBLEM_CONTRACT_20261104.md",
+      "papers/paper_b_archive_v37/receipts/P44_R1_NATIVE_R24_EVIDENCE_RECEIPT.md",
+      "papers/paper_b_archive_v37/receipts/P44_R2_EVIDENCE_LEDGER.md",
+      "papers/paper_b_archive_v37/receipts/P44_R2_NATIVE_COURT_VERDICT.md",
+      "papers/paper_b_archive_v37/receipts/P44_R2_PREEXECUTION_PROTOCOL.md",
+      "papers/paper_b_archive_v37/receipts/P44_R2_PREOUTCOME_PREDICTION_LEDGER.md",
+      "papers/paper_b_archive_v37/receipts/P44_R3_EXTERNAL_ISSUE825_NATIVE_VERDICT.md",
+      "papers/paper_b_archive_v37/receipts/P44_R3_G1_G7_SOURCE_GATE_MATRIX.md",
+      "papers/paper_b_archive_v37/receipts/P44_R3_MIDTERM_SCIENTIFIC_ASSESSMENT_20261104.md",
+      "papers/paper_b_archive_v37/receipts/P44_R3_NEXT_PROGRAM_GATES_20261104.md",
+      "papers/paper_b_archive_v37/receipts/P44_R3_PREEXECUTION_SEAL.md",
+      "papers/paper_b_archive_v37/receipts/P44_R3_STATEFUL_ALIAS_NATIVE_VERDICT.md",
+      "papers/paper_b_archive_v37/receipts/P44_R3_UPPER_WITNESS_VS_LOWER_BOUND_GATE.md"
+    ],
+    "index": "papers/paper_b_archive_v37/INDEX.md",
+    "note": "verbatim blobs from research/law-r1-p44-r3-stateful-alias-court @ 7ef594103e1757dcdcf0dac43f1a251234a6a0e6; no scripts, tests, or workflow files copied"
+  }
+}
