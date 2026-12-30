@@ -1,0 +1,24 @@
+{
+  "scripts": 22,
+  "streams": 44,
+  "historical_preseal_verified": 1,
+  "external_inputs_verified": 1,
+  "external_inputs_unavailable": [
+    "inputs/argouml/svnTortoiseExport.txt",
+    "inputs/bogner/data.csv",
+    "inputs/webshop/v1/src/CustomerSrv/src/main/java/webshop/customers/api/CreditRatingCheckResponse.java",
+    "inputs/webshop/v1/src/CustomerSrv/src/main/java/webshop/customers/resources/CustomerResource.java",
+    "inputs/webshop/v1/src/OrderSrv/src/main/java/webshop/orders/resources/OrderResource.java",
+    "inputs/webshop/v1/src/ProductSrv/src/main/java/webshop/products/resources/ProductResource.java",
+    "inputs/webshop/v2/src/CustomerSrv/src/main/java/webshop/customers/api/CreditRatingCheckResponse.java",
+    "inputs/webshop/v2/src/CustomerSrv/src/main/java/webshop/customers/resources/CustomerResource.java",
+    "inputs/webshop/v2/src/NotificationSrv/src/main/java/webshop/notifications/messaging/KafkaListener.java",
+    "inputs/webshop/v2/src/OrderProcessSrv/src/main/java/webshop/orderprocess/resources/OrderProcessResource.java",
+    "inputs/webshop/v2/src/ProductSrv/src/main/java/webshop/products/messaging/KafkaNotifier.java",
+    "inputs/webshop/v2/src/ProductSrv/src/main/java/webshop/products/resources/ProductResource.java",
+    "inputs/webshop/v2/src/ProductSrv/src/main/java/webshop/products/resources/WarehouseResource.java",
+    "inputs/webshop/v2/src/WarehouseSrv/src/main/java/webshop/warehouse/messaging/KafkaListener.java"
+  ],
+  "scope": "byte integrity, coverage and declared provenance only; not scientific replication",
+  "negative_controls_detected": 5
+}
