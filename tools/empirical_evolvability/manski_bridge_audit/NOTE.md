@@ -1,6 +1,6 @@
 # Manski partial identification + bridge audit — research note
 
-2026-12-31 (Q283). READ_ONLY_AUDIT: frozen field scans and the constructed grid are re-read, not re-run; no new data and no claim-gate change (C2 HYPOTHESIS, C5 BLOCKED, LAW-R2 HOLD). Protocol `protocol.txt` (e0d8d4a, committed before the harness). Harness + tests (07dd7fe, 26 commits, one file each, <=100 lines). Result `result.json` (ffc914c), report `docs/MANSKI_BRIDGE_AUDIT_20261231.md`. Inbox unchecked.
+2026-12-31 (Q283). READ_ONLY_AUDIT: frozen field scans and the constructed grid are re-read, not re-run; no new data and no claim-gate change (C2 HYPOTHESIS, C5 BLOCKED, LAW-R2 HOLD). Protocol `protocol.txt` (e0d8d4a, committed before the harness). Harness + tests (3da82dd, 27 commits, one file each, <=100 lines). Result `result.json` (ffc914c), report `docs/MANSKI_BRIDGE_AUDIT_20261231.md`. Inbox unchecked.
 
 ## Why
 The DeepSeek 5R review proposed two honest updates for the sparse natural-experiment line (Python 6/3, Go 3/2 eligible): Manski partial-identification bounds instead of a pooled verdict, and a constructed-to-field bridge audit (common support, SMD, leave-one-repo-out, delta-sensitivity). This folder implements both read-only on the frozen results.
