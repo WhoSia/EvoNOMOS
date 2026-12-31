@@ -17,10 +17,10 @@ func main() {
 		fmt.Fprintln(os.Stderr, "audit error:", err)
 		os.Exit(1)
 	}
-	b, err := json.Marshal(rep)
-	if err != nil {
-		fmt.Fprintln(os.Stderr, "marshal error:", err)
+	enc := json.NewEncoder(os.Stdout)
+	enc.SetEscapeHTML(false)
+	if err := enc.Encode(rep); err != nil {
+		fmt.Fprintln(os.Stderr, "encode error:", err)
 		os.Exit(1)
 	}
-	os.Stdout.Write(append(b, '\n'))
 }
