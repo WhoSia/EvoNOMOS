@@ -1,0 +1,66 @@
+# Interface insertion in real Python histories: client co-modification before and after (C2 real-scale)
+
+Sealed before any confirmatory run (DSP-078). Classification: confirmatory natural-experiment test on
+real repositories, offline, standard library only, 0 model calls, no GROQ. No claim-gate change unless
+tools/adr_pilot/claim_gates.json has its own rule for it; it has none for this test, so C2 stays
+HYPOTHESIS, C5 BLOCKED, LAW-R2 HOLD whatever the outcome.
+
+Context: interface_coupling_signflip and composition_root_signflip derived, on synthetic fixtures, that
+depending on an interface (DIP) beats depending on the concrete provider iff the provider-specific share
+of changes r exceeds 1/(k+1) (k clients). The mechanism: a provider-specific change stops reaching the
+clients once they depend on the interface, while a contract change now reaches interface, provider and
+clients. research/duet_paper_hunt_20261230 K1/K1b measured co-modification only cross-sectionally and
+never compared one provider before and after a structural intervention. This test does.
+
+Question: when a real project inserts an interface between a provider module and its clients, does the
+co-modification of the provider's pre-existing clients drop for provider-specific changes and not drop
+for contract changes, as the C2 mechanism requires?
+
+Subjects (fixed before the run; HEADs recorded in the receipt): httpx, requests, werkzeug, rich, click,
+pluggy, dateutil (public GitHub clones). chi (Go) is outside the Python AST harness and is not used.
+
+Harness reuse: module resolution, import resolution, interface detection (class with ABC/Protocol base or
+an abstract / NotImplementedError method) and public-signature extraction are taken unchanged from
+research/duet_paper_hunt_20261230/k1_comodify.py (imported, not copied).
+
+Definitions (first-parent history of the default branch, non-test .py files; is_test as in K1):
+  intervention commit c, provider P, interface I: at c, P has a class whose base resolves to an
+    interface class defined in I (I != P), i.e. impl_of[P] contains I; at parent(c) impl_of[P] is empty
+    (P implemented no interface from another module). P exists at parent(c).
+  client set K: non-test importers of P at parent(c), excluding I; k = |K| >= 1. K is frozen.
+  window: the W = 40 nearest first-parent commits before c (excluding c) and after c (excluding c)
+    that modify P; merges and c itself excluded.
+  event class (each window commit e modifying P):
+    contract    = P's public signature set (K1 sig set) differs between parent(e) and e, or (after
+                  window only) I is modified in e;
+    specific    = otherwise.
+  cost(e) = number of files in K modified in e (clients only; P itself counts 1 in every structure and
+    cancels).
+  per-intervention rates: q_before_specific, q_after_specific, q_before_contract, q_after_contract =
+    mean over events of cost(e)/k.
+
+Eligibility: an intervention counts if it has >= 3 specific events in both windows. Pooling: event-
+weighted within intervention, intervention-cluster bootstrap across interventions (B = 2000,
+seed 20261231).
+
+Predictions:
+  H1 (specific drop): D_spec = mean over eligible interventions of (q_after_specific - q_before_specific)
+     < 0. PASS if bootstrap 95% upper bound < 0; FALSIFIED if lower bound >= 0; else INCONCLUSIVE.
+  H2 (contract no drop): over interventions with >= 1 contract event in both windows,
+     D_con = mean(q_after_contract - q_before_contract) >= 0. PASS if lower bound >= 0... reported as
+     PASS if point >= 0 and upper bound > 0, FALSIFIED if upper bound < 0, else INCONCLUSIVE.
+  H3 (sign flip, exploratory, no verdict): pooled empirical threshold
+     r* = d_con / (d_con + (-D_spec)) when d_con >= 0 and D_spec < 0, compared with 1/(k+1) at the
+     median k. Reported only.
+  Control (time trend): for every eligible intervention, the same windows' co-modification rate of
+     non-test modules that are neither in K nor P nor I, sampled as all such modules, D_ctrl reported.
+     If D_ctrl is at least as negative as D_spec, H1 is reported as confounded by trend.
+
+Stopping rule / cohort minimum: if fewer than 5 eligible interventions exist across all subjects, the
+verdict is INSUFFICIENT_COHORT for H1 and H2, no pooled numbers are interpreted, and the line is not
+retried on new subjects in the same cycle. One run. Any analysis designed after seeing results is
+labeled exploratory in NOTE.md.
+
+Limits declared in advance: observational natural experiment (no randomization; projects chose when to
+insert interfaces); co-modified is not necessarily required-to-modify; K is frozen at parent(c), so new
+clients after c are not counted; interface detection is syntactic.
