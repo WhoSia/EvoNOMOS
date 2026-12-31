@@ -1,0 +1,76 @@
+{
+ "claim": "C2 HYPOTHESIS context; READ_ONLY_AUDIT of frozen field scans and constructed grid; no gate promotion",
+ "classification": "READ_ONLY_AUDIT — Manski partial identification on frozen field scans and constructed-grid bridge checks; exploratory; no new data; no claim-gate change (C2 HYPOTHESIS, C5 BLOCKED, LAW-R2 HOLD)",
+ "status": "READ_ONLY_AUDIT — verdict BRIDGE_GAP (4 of 7 pre-registered checks fail); field verdicts unchanged INSUFFICIENT_COHORT (Python 3/5 eligible, Go 2/5 eligible)",
+ "protocol_commit": "e0d8d4a",
+ "protocol_sha256": "dab503182e3e9f402ab78faf30ac06aba09afbec7a754c2d86ac0d31a26be055",
+ "harness_commits": "3da82dd (27 commits after protocol: 26 new files + 1 main.go revision, one file each, <=100 added lines)",
+ "result_commit": "ffc914c",
+ "report_commit": "67a935c",
+ "command": "cd tools/empirical_evolvability/manski_bridge_audit && go run . > result.json (exit 0)",
+ "go": "go1.23.4",
+ "platform": "linux/amd64, Q283 handoff run",
+ "inputs": {
+  "tools/empirical_evolvability/interface_insertion_cochange/result.json": "a7501e426f4de639896e7216d27a9379fa5bdd7b0c923ddf52049ba2b91dbb3f",
+  "tools/empirical_evolvability/interface_insertion_go_cochange/result.json": "31d6613eedafb7ed834a4b262cc94493a84299fc4254d13137516cb7553fd42c",
+  "tools/empirical_evolvability/constructed_interface_intervention/result.json": "18210066a47a4030bb9e0bc38027cbf24a2a4d6dcabb4db0bf9d0277d01b2a74"
+ },
+ "result_sha256": "7d9fb2869fd1dff605fc4dd2c39478fd7b823ad8c497111e4692992e643c4220",
+ "result_summary": {
+  "verdict": "BRIDGE_GAP",
+  "eligible_cohorts": 5,
+  "pooled_manski_point": {
+   "L": -0.5143100196810628,
+   "U": 0.4856899803189373
+  },
+  "pooled_manski_point_width": 1,
+  "pooled_manski_contains_zero": true,
+  "pooled_manski_conservative": {
+   "L": -1.1809757910288377,
+   "U": 1.1561946401094487
+  },
+  "pooled_plug_in_ate": -0.1715873015873016,
+  "support_k": [
+   3,
+   5
+  ],
+  "support_r": [
+   5,
+   5
+  ],
+  "smd_k": 0.7875278182622804,
+  "smd_r": -0.5606587138714161,
+  "loo_delta_q": {
+   "full": -0.1157142857142857,
+   "min": -0.14464285714285713,
+   "max": -0.08531746031746032,
+   "stable": true
+  },
+  "loo_binary": {
+   "full": -0.1715873015873016,
+   "min": -0.22857142857142856,
+   "max": -0.1001984126984127,
+   "stable": true
+  },
+  "sensitivity": {
+   "theta_s": -0.1157142857142857,
+   "breakdown_delta": 0.1157142857142857
+  },
+  "sign_agreement": {
+   "agree": 3,
+   "disagree": 1,
+   "tie": 1
+  },
+  "checks_failed": [
+   "common_support_k",
+   "smd_k_balanced",
+   "smd_r_balanced",
+   "pooled_manski_excludes_zero"
+  ],
+  "validation_all_ok": true
+ },
+ "tests": "go vet ./... clean; go test ./... 16 tests OK",
+ "notes": "Read-only: no new data, no git-history re-scan, no claim gate change (C2 HYPOTHESIS, C5 BLOCKED, LAW-R2 HOLD). Field verdicts stay INSUFFICIENT_COHORT and are not promoted."
+,
+ "files_sha256": {"NOTE.md": "178ec3c2d9bcac47b107d227a978aa0b40163955728e9b5175246e8fc364f330", "audit_test.go": "e9837953b521430baf6a8e4a501a3ccdc1d0411ecc970a423780abe52a502da8", "betainc.go": "11a0c5c4a191a8edf839b0f1ae0e15638caad69747af374241d5d477ea438475", "betaq.go": "4b415dda2bfed45889a65b976555d005930655c794ca788e73237c88a188f2c8", "bridge_audit.go": "a9c54c2b7027e92debc4379f60510cd678d3dcb35327be9da692acfc0adadbf1", "bridge_parts.go": "f0f3dfb0aef2c9d4e17e0451bc7d85358573a8ac189f0e4a18a89954d165e2ae", "bridge_test.go": "d15c71000488634fb47a50a27a31a35cd49bf64446137354171b38ecd0b016c9", "checks.go": "9ba658f51238750a356ae2b6984b8e1d9024530dcd4e50a3a3b65b203761ca1f", "cohort.go": "286d22d4757ee3765651da9bc91d923798127a1fdbe57739eff660aea9ee7acc", "constructed.go": "9b859750cd55835d4e6840143581e2854313f0ba78e3e6ec7d3ff1132b6e06f7", "cp.go": "ba230c6433c51fd89ba416aa119e1fbed9123207d741dc57f5c1df7966a2bb7e", "cp_test.go": "3755d05e3701c0461e25d7db957b5f36c7c64d40b8e98d559fc5616c38ac2a2a", "effects.go": "64f05dc7ab5e11e6e8a1f81e2e794030e5bfb547254d6f174b61735dc0b144b5", "field.go": "b2c75388df152235dee87f928f7329866f9889ae412d704bab29d9a563f323dd", "fieldrows.go": "0692c82bb491bfadcf10c96adad476e07053ae8ff3a8fc1715a4ceead1e2e158", "go.mod": "82414db80f9a06d99eb1be6a8518be96c8b991fc703eb162c7fc487d2b14bded", "inputs.go": "5f116e490f7030901999e70025ffa7ec662ecaa820e7bf37eb6a21b237f3f614", "main.go": "bacb44afc53187b95a01f1eac55bdf2c7a527a9824a52fecdedd35ecd21c814c", "manski-bridge-audit": "defa26df7fe6415fea288ab75513be3a6a441434a02488b138c3b71dc3684832", "manski.go": "be9749bca5a0a1b3202999be7a2bd51c1fe36a90cd6495ea69ed7d6b567d093f", "manski_test.go": "490ac571d2ad58044d6edd876287fbec0ee5f20e680d273b6e1b06efcbc65277", "mc_test.go": "03b054968094a20bb4f312a9e8b051c1184d25b8ee0ebcac78827eaa76facbb1", "overlap.go": "25f917ec34d2ae7353bd1060b09f399892df6eea27debd910c930f4146d41177", "protocol.txt": "dab503182e3e9f402ab78faf30ac06aba09afbec7a754c2d86ac0d31a26be055", "report.go": "6be8116a6a2008bbb0447fb1ac15ecfc0c2fe2b85779b996c32ac1b391573b6e", "result.json": "7d9fb2869fd1dff605fc4dd2c39478fd7b823ad8c497111e4692992e643c4220", "sensitivity.go": "99eabf5b6ab25c9556d3a00a5b846f68c0ea9240eba317e01ab0b48c60b61ff5", "sign_agree.go": "38db8cf77fdb066b7bc9214c3b1a05ef68b56b1ca0eb7206765070f8c6e46711", "validation.go": "f3a4cef7e47e6fae5ab765690f3b68dd5e0bd66b2876cf209e7f00843860e2fa", "verdict.go": "b440eb7961596a262e6c27d7052ca83bc9f9a4509102c5233116070b4035088d"}
+}
