@@ -1,0 +1,86 @@
+# Interface insertion in real Go histories: client co-modification before and after (C2 real-scale, Go)
+
+Sealed before any confirmatory run (Q239, 2026-12-31). New cycle, new language adaptation of
+interface_insertion_cochange (DSP-078, Python), whose sealed cohort was INSUFFICIENT_COHORT (3 of
+5 eligible). That Python result and its stopping rule stand unchanged. This protocol asks the same
+question on Go repositories and is classified exploratory for C2: no claim-gate change, C2 stays
+HYPOTHESIS whatever the outcome (tools/adr_pilot/claim_gates.json has no rule for this test).
+
+Context: interface_coupling_signflip and composition_root_signflip derived, on synthetic fixtures,
+that depending on an interface (DIP) beats depending on the concrete provider iff the provider-specific
+share of changes r exceeds 1/(k+1) (k clients). The mechanism: a provider-specific change stops reaching
+the clients once they depend on the interface, while a contract change now reaches interface, provider
+and clients. Go declares interfaces implicitly ("accept interfaces"), so an interface placed between a
+provider package and its importers is observable in the same before/after design without a Python AST.
+
+Question: when a real Go project starts satisfying an interface declared in another package, does the
+co-modification of the provider package's pre-existing importing packages drop for signature-preserving
+provider changes and not drop for contract changes, as the C2 mechanism requires?
+
+Subjects (fixed before the run; HEAD SHAs recorded in the receipt): go-chi/chi, gin-gonic/gin,
+labstack/echo, spf13/cobra, spf13/viper, rs/zerolog, stretchr/testify (public GitHub clones, full
+first-parent non-merge history of the default branch).
+
+Harness: dependency-free Go 1.23 (go/parser AST only; no type checking, no module downloads),
+module evonomos/interface-insertion-go-cochange in this folder.
+
+Definitions (first-parent history, non-test Go files: `.go` not ending `_test.go`, excluding paths
+under testdata/, vendor/ or a dot-directory; the root commit is excluded):
+  package: the directory of a non-test Go file. It is the import unit (analogous to a Python module).
+  interface declaration: `type N interface { ... }` in a non-test file with at least one explicitly
+    named method and no embedded interface or type element. Interfaces with embedded elements and
+    generic type declarations are unresolved and skipped as interfaces.
+  provider type: a named type declared in package P with at least one method declared with a receiver
+    of that type in P. Its method set is every method declared with receiver T or *T (pointer and value
+    receivers are merged; no type checking). A signature string is the parameter and result type
+    expressions printed from syntax (parameter names ignored; import aliases not normalised).
+  satisfaction: P implements interface I declared in a different package iff some provider type in P
+    has a method set containing every method of I with equal name and signature string.
+  impl_of[P] at commit: the set of "packagedir|ifacename" satisfied by any provider type in P, I != P.
+  intervention commit c, provider P, interfaces I: impl_of[P] is non-empty at c and empty at
+    parent(c); P existed at parent(c) (a non-test Go file in P). I = impl_of_c[P].
+  client set K: non-test packages that directly import P at parent(c) (resolved from the repository
+    import prefix derived from origin plus an optional vN major-version segment), excluding the
+    interface-declaring packages I. k = |K| >= 1. K is frozen.
+  window: the W = 40 nearest first-parent non-merge commits before c (excluding c) and after c
+    (excluding c) that modify any non-test Go file of P. Merge commits and c are excluded.
+  event class (each window commit e modifying P):
+    contract    = P's exported signature set differs between parent(e) and e, or (after window only)
+                  an interface-declaring package I is modified in e;
+    specific    = otherwise.
+    The exported signature set of P is the sorted list over P's non-test files of exported func
+    signatures, exported method signatures (receiver type + name + signature) and exported type
+    declarations (name + interface/struct/other).
+  cost(e) = number of packages in K modified in e (any non-test Go file); P itself is not counted.
+  per-intervention rates: q_before_specific, q_after_specific, q_before_contract, q_after_contract =
+    mean over events of cost(e)/k.
+
+Eligibility: an intervention counts if it has >= 3 specific events in both windows. Pooling:
+event-weighted within intervention, intervention-cluster bootstrap across interventions (B = 2000,
+seed 20261231, Go math/rand).
+
+Predictions:
+  H1 (specific drop): D_spec = mean over eligible interventions of (q_after_specific - q_before_specific)
+     < 0. PASS if bootstrap 95% upper bound < 0; FALSIFIED if lower bound >= 0; else INCONCLUSIVE.
+  H2 (contract no drop): over interventions with >= 1 contract event in both windows,
+     D_con = mean(q_after_contract - q_before_contract) >= 0. Reported as PASS if point >= 0 and
+     upper bound > 0, FALSIFIED if upper bound < 0, else INCONCLUSIVE.
+  H3 (sign flip, exploratory, no verdict): pooled empirical threshold
+     r* = D_con / (D_con + (-D_spec)) when D_con >= 0 and D_spec < 0, compared with 1/(k+1) at the
+     median k. Reported only.
+  Control (time trend): for every eligible intervention, the same windows' co-modification rate of
+     non-test packages that are neither in K nor P nor I, taken as all such packages at parent(c),
+     D_ctrl reported. If D_ctrl is at least as negative as D_spec, H1 is reported as confounded by trend.
+
+Stopping rule / cohort minimum: if fewer than 5 eligible interventions exist across all subjects, the
+verdict is INSUFFICIENT_COHORT for H1 and H2, no pooled numbers are interpreted, and the line is not
+retried on new subjects in the same cycle. One run. Any analysis designed after seeing results is
+labeled exploratory in NOTE.md.
+
+Limits declared in advance: satisfaction is matched syntactically without type checking or import-alias
+normalisation, so real satisfaction with differently spelled types is missed (conservative); pointer and
+value receivers are merged; embedded and generic interfaces are skipped; exported type declarations are
+compared by kind only; test files are excluded from clients, windows and controls; merge-carried changes
+are invisible under --no-merges; observational natural experiment (no randomization; projects chose when
+to introduce or satisfy interfaces); a client-side interface declaration counts even when P itself did not
+change; co-modified is not necessarily required-to-modify; K is frozen at parent(c); Go only.
