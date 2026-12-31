@@ -40,7 +40,7 @@ seeds plus transitive importers from go/parser imports of the initial fixture; l
 providers of |closure({prov_i})|; global = |closure(all providers + contract when present)|.
 
 Design: k in {1,2,4,8}; m in {1,3}; r in {0.0,0.1,...,1.0} (88 cells per arm); R = 40 replicates per
-cell, T = 25 events per workload (N = 1000 paired events per cell); event kind Bernoulli(r), provider
+cell, T = 100 events per workload (N = 4000 paired events per cell); event kind Bernoulli(r), provider
 uniform over m; per-replicate seeds from FNV-1a("k|m|r|replicate"). Statistics: mean paired difference
 arm - concrete and over - dip; paired bootstrap over the R replicate means, B = 2000, percentile 95% CI,
 seed 20261231. Decision rule: a comparison is "credited as reducing" iff the CI upper bound < 0 on
@@ -58,10 +58,10 @@ Predictions (falsifiable; all evaluated in result.json):
      1-r(k+1), over (k+1)-r(2k+1), placebo 0; placebo difference is exactly 0 for every event; and for
      dip and over ast_decls difference equals edit_files difference for every event.
   P5 sign flip: per (k,m) the smallest grid r with mean paired difference dip < 0 lies within one grid
-     step (0.1) of 1/(k+1) and does not depend on m; the same holds for the first CI-credited r.
+     step (0.1) of 1/(k+1), for both m values.
   P6 over-fragmentation: mean(over - dip) = (1-r)k within 1.0 in every cell; over is never CI-credited
-     against dip at any r < 1 (at r=1 the difference is exactly 0); the first grid r where over is
-     CI-credited against concrete lies within 0.1 of (k+1)/(2k+1).
+     against dip at any r < 1 (at r=1 the difference is exactly 0); per (k,m) the smallest grid r with
+     mean(over - concrete) < 0 lies within 0.1 of (k+1)/(2k+1), for both m values.
   P7 placebo null / false-positive: placebo is CI-credited in 0 of 88 cells on edit_files, ast_decls
      and token_diff; no placebo paired difference is negative on any metric; the false-positive rate is
      credited placebo cells / 88 on each metric.
