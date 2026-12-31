@@ -1,0 +1,55 @@
+{
+ "claim": "C2 HYPOTHESIS context; exploratory Go adaptation of interface_insertion_cochange (DSP-078); no gate promotion",
+ "command": "cd tools/empirical_evolvability/interface_insertion_go_cochange && go run . <7 subject clones> > result.json (exit 0)",
+ "duration_ms": 6560,
+ "falsifier": "H1 D_spec (after-before client co-modification rate for signature-preserving provider changes) bootstrap 95% upper < 0 PASS / lower >= 0 FALSIFIED; H2 D_con >= 0; cohort minimum 5 eligible interventions else INSUFFICIENT_COHORT",
+ "files_sha256": {
+  "analyze.go": "cf6680058b14116d55602740afe0dfe2a603dd8e1349d87e685d30844b4fea65",
+  "blobs.go": "8b3c8fa9318e6290c2a85a0ae314047a4ad13ecffb12b675de1f641f483808d7",
+  "detect.go": "e76963aaec0bc86b06550e73b03bd6677f5ab956d15f8c32848ab7f5107a89f2",
+  "event.go": "6b51bc4b726b3d3672c50532b71ec80c773058fae37a836481c29f9e962ca6ed",
+  "exports.go": "5a5131db6c5ca69dc2da988be9b67f60b25c3d058a313f5372735566af97135c",
+  "go.mod": "e95671c19398905be956a262aa15fb1354fb01da28071ed431e4774bf1325184",
+  "history.go": "4109b8aeabea68366a1b2524d766c351bef2570704b06233d94ece7084c4390b",
+  "main.go": "6a64856e240fded50fe93f47bced77f89be59de7fdc3a8b2bb2f7a400e977ab4",
+  "parse.go": "304c75ca139076569d827666d8f907d5f0d76812aa56069c2c091bee30ac44ea",
+  "parse_test.go": "52a547e517924d92376559406a36139c1f6459b899a8831f98e8ee72ed8095d8",
+  "parser.go": "c73690b5de356b71f1ddfd62237d4c27017b393c2b3c60c923fe419bf899da54",
+  "protocol.txt": "5e65c677b40beb08d885f12d67f94773ac30d59ef9d98d6d9ac6807279f8603e",
+  "result.json": "31d6613eedafb7ed834a4b262cc94493a84299fc4254d13137516cb7553fd42c",
+  "run_test.go": "9b48aae066d89d902217cd67ede68620da3ccfb05546496e89352927c8b0935f",
+  "satisfaction.go": "76bded33066db379bab7b8b586d5f0976d4ea2c7660d5ba28de81880bd0326b2",
+  "snapshot.go": "86693e5bbdeb479614ce5c24d6702dd062f3f43736f7c6823f1f52ebd762cc40",
+  "stats.go": "872ddd26af5b8f8096fe5219cc6af6310b6a81cb1f51d413630eb072828fc879",
+  "testutil_test.go": "b5380a92cfa160ba02d1cbfc4a15b2d29a7906079290bd02a336e6070743e9c7",
+  "windows.go": "286376552bda0a1a4a918f43f5012eb5aa5eb15718d11f1fa1fbc6b70d4b11da"
+ },
+ "go": "go1.23.4",
+ "harness_commits": "f649bfb..58114ec (17 commits, one file each)",
+ "inputs": {
+  "history": "git log --first-parent --no-merges --no-renames --raw, full history (root excluded)",
+  "subjects_head": {
+   "chi": "7a71d40988a63728d8a700c0667325ed29fd3933",
+   "cobra": "7e347144575b042e329f09a3d14110197f6d293a",
+   "echo": "207d69645f7c30977d507021d4cf68d604fdaca1",
+   "gin": "83c3daf63456e7c05774e27678c345cad2f11a8d",
+   "testify": "87a7b9d57689f6579db2da795ab8deeab29cb724",
+   "viper": "15bdf584bbf4b13f4234e0e8c196235b4898da7d",
+   "zerolog": "66b0cc099f842ba1262be14fcc28e1445565ac47"
+  }
+ },
+ "notes": "INSUFFICIENT_COHORT: 3 interventions found, 2 eligible (<5). echo 37f05202 root package satisfies engine.Cookie (k=3, before 20 / after 21 specific events); testify 4b2f4d2b assert.CollectT satisfies require.TestingT (k=3, 31 / 16); zerolog ea1184be internal/cbor Encoder satisfies root encoder (k=1, 1 / 3, ineligible). No pooled number interpreted.",
+ "platform": "linux, Q239 handoff run",
+ "protocol_commit": "1c48638",
+ "recorded": "2026-12-31T17:05:00+09:00",
+ "result_summary": {
+  "eligible": 2,
+  "eligible_distinct_commits": 2,
+  "interventions_found": 3,
+  "verdict_H1": "INSUFFICIENT_COHORT",
+  "verdict_H2": "INSUFFICIENT_COHORT",
+  "with_contract_both": 2
+ },
+ "status": "INSUFFICIENT_COHORT",
+ "test_command": "go test ./... (3 tests OK)"
+}
