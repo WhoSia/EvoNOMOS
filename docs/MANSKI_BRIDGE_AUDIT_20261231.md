@@ -74,3 +74,13 @@ is not evidence against C2 — it is what a 5-cohort sparse field set can honest
 ## Reproduce
 `cd tools/empirical_evolvability/manski_bridge_audit && go run . > result.json`
 (go1.23.4; `go vet ./...` clean; `go test ./...` 16 tests OK).
+
+## Addendum 2027-01-01 (Q321): MTR(delta) violation-budget frontier (exploratory)
+Same frozen inputs and counts, no new check, no verdict change. Under monotone treatment response
+in the C2 direction, MTR(delta): at most a fraction delta of units have Y(1) > Y(0), the sharp
+identified set is [L_none, min(delta, U_none)] with L_none = -(q01 + q10), U_none = q11 + q00.
+Pooled upper(delta) = mean_i min(delta, U_i); the breakdown point delta* = U_none = 1 - q01 - q10
+is the violator fraction at which the upper bound reaches the no-assumption U. Per cohort delta*:
+6/11 (http2), 7/13 (asgi), 5/12 (wsgi), 11/41 (echo), 31/47 (testify); pooled delta* = 0.6596
+(testify). At delta = 0 the pooled set is [-0.5143, 0]; every MTR(delta) set contains 0, so the
+frontier identifies no strict sign. `go run . -frontier > frontier.json` (result.json unchanged).
