@@ -1,0 +1,40 @@
+{
+ "claim": "C2 HYPOTHESIS context; no gate promotion",
+ "command": "cd tools/empirical_evolvability/interface_insertion_cochange && python3 -I run.py <7 subject clones> > result.json (exit 0)",
+ "duration_ms": 84130,
+ "falsifier": "H1 D_spec (after-before client co-modification rate for signature-preserving provider changes) bootstrap 95% upper < 0 PASS / lower >= 0 FALSIFIED; H2 D_con >= 0; cohort minimum 5 eligible interventions else INSUFFICIENT_COHORT",
+ "files_sha256": {
+  "protocol.txt": "800453112af41248860d41774d83b915ea4b598634a91e2d17f3f6a5943f5dad",
+  "result.json": "a7501e426f4de639896e7216d27a9379fa5bdd7b0c923ddf52049ba2b91dbb3f",
+  "run.py": "2540443fb11158d6670c6e9ff79ce84d738a2eb4fb58a77a37f1e5aa171f0779",
+  "test_run.py": "3a04d9dc72380446a3f54c5551b239202bbf2d5231168dbdbeabed4a21f62c18"
+ },
+ "harness_commit": "44a632a",
+ "inputs": {
+  "history": "git log --first-parent --no-merges --no-renames, full history",
+  "reused_parser": "research/duet_paper_hunt_20261230/k1_comodify.py (imported)",
+  "subjects_head": {
+   "click": "fb0a8e1a6283e5267478120a6cc0a01909fff3b0",
+   "dateutil": "b06a4e661a5439e7214497413363c81686d8e1e0",
+   "httpx": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+   "pluggy": "faab68002b57628829a7c29cfccd0c1bae0c43f2",
+   "requests": "c184a0aa7339f34552864ca8adcd1b9b5191e9ea",
+   "rich": "7d1483398facc2a90e7dd247cf5a355980fb2d97",
+   "werkzeug": "8c997aa1b7b7ebdf837be46896f26e1ac5d57ef9"
+  }
+ },
+ "notes": "INSUFFICIENT_COHORT: 6 interventions found (all httpx, 2 commits), 3 eligible (< 5). No pooled number interpreted. Merge-carried changes are invisible under --no-merges (requests 1570, werkzeug 1918 non-merge first-parent commits).",
+ "platform": "linux, Claude Duet scheduled run",
+ "protocol_commit": "90b7034",
+ "python": "3.13.18",
+ "recorded": "2026-12-31T15:20:00+09:00",
+ "result_summary": {
+  "eligible": 3,
+  "eligible_distinct_commits": 2,
+  "interventions_found": 6,
+  "verdict_H1": "INSUFFICIENT_COHORT",
+  "verdict_H2": "INSUFFICIENT_COHORT"
+ },
+ "status": "INSUFFICIENT_COHORT",
+ "test_command": "python3 -m unittest -v test_run (4 tests OK)"
+}

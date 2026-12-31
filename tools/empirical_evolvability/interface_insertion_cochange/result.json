@@ -1,0 +1,1077 @@
+{
+ "summary": {
+  "interventions_found": 6,
+  "eligible": 3,
+  "eligible_distinct_commits": 2,
+  "with_contract_both": 3,
+  "verdict_H1": "INSUFFICIENT_COHORT",
+  "verdict_H2": "INSUFFICIENT_COHORT",
+  "seconds": 84.13,
+  "python": "3.13.18",
+  "seed": 20261231,
+  "window": 40,
+  "bootstrap": 2000
+ },
+ "repos": [
+  {
+   "repo": "httpx",
+   "head": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+   "commits": 1384,
+   "interventions": 6
+  },
+  {
+   "repo": "requests",
+   "head": "c184a0aa7339f34552864ca8adcd1b9b5191e9ea",
+   "commits": 1570,
+   "interventions": 0
+  },
+  {
+   "repo": "werkzeug",
+   "head": "8c997aa1b7b7ebdf837be46896f26e1ac5d57ef9",
+   "commits": 1918,
+   "interventions": 0
+  },
+  {
+   "repo": "rich",
+   "head": "7d1483398facc2a90e7dd247cf5a355980fb2d97",
+   "commits": 892,
+   "interventions": 0
+  },
+  {
+   "repo": "click",
+   "head": "fb0a8e1a6283e5267478120a6cc0a01909fff3b0",
+   "commits": 559,
+   "interventions": 0
+  },
+  {
+   "repo": "pluggy",
+   "head": "faab68002b57628829a7c29cfccd0c1bae0c43f2",
+   "commits": 243,
+   "interventions": 0
+  },
+  {
+   "repo": "dateutil",
+   "head": "b06a4e661a5439e7214497413363c81686d8e1e0",
+   "commits": 300,
+   "interventions": 0
+  }
+ ],
+ "interventions": [
+  {
+   "commit": "e95111ac07d31817ff9189379dc052c5d867bfe5",
+   "index": 398,
+   "provider": "httpx/dispatch/http11.py",
+   "interfaces": [
+    "httpx/dispatch/base.py"
+   ],
+   "clients": [
+    "httpx/dispatch/connection.py"
+   ],
+   "repo": "httpx",
+   "before": [
+    {
+     "commit": "83fc0921c175f47607f864678b0b0bba4dbb0413",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.09090909090909091
+    },
+    {
+     "commit": "bb6e52f3566a79978f590e5a677eb057a68ad3a9",
+     "class": "contract",
+     "cost": 0,
+     "ctrl_rate": 0.06060606060606061
+    },
+    {
+     "commit": "eb7c6b0342cc998a9a305c97f8d95b886a533f14",
+     "class": "specific",
+     "cost": 1,
+     "ctrl_rate": 0.15151515151515152
+    },
+    {
+     "commit": "c033ed1b6513759de0c473962f1f597af4be04b3",
+     "class": "specific",
+     "cost": 1,
+     "ctrl_rate": 0.2727272727272727
+    },
+    {
+     "commit": "3cbe7315e8e768371eff398ebb15a73a31fe601d",
+     "class": "contract",
+     "cost": 1,
+     "ctrl_rate": 0.24242424242424243
+    },
+    {
+     "commit": "3f686012222ea34597c53d41d6b7e84d7b782038",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "206c5372a60cb2511cf5ac39c963ff76953c569f",
+     "class": "specific",
+     "cost": 1,
+     "ctrl_rate": 0.30303030303030304
+    },
+    {
+     "commit": "f06ca87f9728346ba6b8550315b25a2c15ab8fb8",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.030303030303030304
+    },
+    {
+     "commit": "1a32cf036a825f6eb35395af5388a3b23180a82e",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.18181818181818182
+    },
+    {
+     "commit": "07586f97e85e1cdff1280016f1ee2a1e2ae764b5",
+     "class": "specific",
+     "cost": 1,
+     "ctrl_rate": 0.15151515151515152
+    },
+    {
+     "commit": "315a18b4cf81f95683e6afdc10dba3c75eb512b7",
+     "class": "specific",
+     "cost": 1,
+     "ctrl_rate": 0.12121212121212122
+    },
+    {
+     "commit": "57c27cac36f9ca28201e26e35ae4f79be2051a8e",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.24242424242424243
+    },
+    {
+     "commit": "6f4f18652266a9c138bf31c3dc3638055fc24be7",
+     "class": "specific",
+     "cost": 1,
+     "ctrl_rate": 0.12121212121212122
+    },
+    {
+     "commit": "80eafe89c2c3377e9f0702952c96044c69909155",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.12121212121212122
+    },
+    {
+     "commit": "c0554e96d912944c51eb5d717944d37d884f4763",
+     "class": "specific",
+     "cost": 1,
+     "ctrl_rate": 0.21212121212121213
+    },
+    {
+     "commit": "c1ec1c33cddc683101ffb046dfb418a9a62cf12b",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.12121212121212122
+    },
+    {
+     "commit": "b2397ff39d136ed84d07fa9b37e23603c6ea2b09",
+     "class": "specific",
+     "cost": 1,
+     "ctrl_rate": 0.18181818181818182
+    },
+    {
+     "commit": "43f66d575619d61caeb44ba7fe1bd7598ea6e7fd",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.030303030303030304
+    },
+    {
+     "commit": "92fbe5fd87143e67cc22a54d69a5d3b3e75abea3",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.12121212121212122
+    },
+    {
+     "commit": "d1b1d35b5b2d5c368dd0d22c4db0c362579a3e11",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "ec365c0e8e0c81279dc7a482e038aa5b547261e8",
+     "class": "contract",
+     "cost": 1,
+     "ctrl_rate": 0.09090909090909091
+    }
+   ],
+   "after": [
+    {
+     "commit": "cee1fccaca1701c39901c2c9663fcaa081075b2d",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.21212121212121213
+    },
+    {
+     "commit": "e34df7a7a19b5ebdbad59a0b7e1a54b4f011811b",
+     "class": "specific",
+     "cost": 1,
+     "ctrl_rate": 0.2727272727272727
+    },
+    {
+     "commit": "2c4a1dd519bcc770ac6ccbe9a0bebd84e46f7389",
+     "class": "contract",
+     "cost": 1,
+     "ctrl_rate": 0.030303030303030304
+    }
+   ],
+   "stats": {
+    "k": 1,
+    "n_before_specific": 18,
+    "n_after_specific": 2,
+    "n_before_contract": 3,
+    "n_after_contract": 1,
+    "q_before_specific": 0.4444444444444444,
+    "q_after_specific": 0.5,
+    "q_before_contract": 0.6666666666666666,
+    "q_after_contract": 1.0,
+    "ctrl_before_specific": 0.13636363636363635,
+    "ctrl_after_specific": 0.24242424242424243
+   },
+   "control_size": 33
+  },
+  {
+   "commit": "e95111ac07d31817ff9189379dc052c5d867bfe5",
+   "index": 398,
+   "provider": "httpx/dispatch/http2.py",
+   "interfaces": [
+    "httpx/dispatch/base.py"
+   ],
+   "clients": [
+    "httpx/dispatch/connection.py"
+   ],
+   "repo": "httpx",
+   "before": [
+    {
+     "commit": "f57bb2f14217baec4e88c4f10941c57aeb627d8b",
+     "class": "contract",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "c38fd68ed78e08ee6056bfd69b50413fd06be988",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.15151515151515152
+    },
+    {
+     "commit": "bb6e52f3566a79978f590e5a677eb057a68ad3a9",
+     "class": "contract",
+     "cost": 0,
+     "ctrl_rate": 0.06060606060606061
+    },
+    {
+     "commit": "e56e120175f4938d45c91c66bdd9b7f9d415e9bb",
+     "class": "contract",
+     "cost": 0,
+     "ctrl_rate": 0.09090909090909091
+    },
+    {
+     "commit": "eb7c6b0342cc998a9a305c97f8d95b886a533f14",
+     "class": "contract",
+     "cost": 1,
+     "ctrl_rate": 0.15151515151515152
+    },
+    {
+     "commit": "c033ed1b6513759de0c473962f1f597af4be04b3",
+     "class": "specific",
+     "cost": 1,
+     "ctrl_rate": 0.2727272727272727
+    },
+    {
+     "commit": "3cbe7315e8e768371eff398ebb15a73a31fe601d",
+     "class": "contract",
+     "cost": 1,
+     "ctrl_rate": 0.24242424242424243
+    },
+    {
+     "commit": "206c5372a60cb2511cf5ac39c963ff76953c569f",
+     "class": "specific",
+     "cost": 1,
+     "ctrl_rate": 0.30303030303030304
+    },
+    {
+     "commit": "1a32cf036a825f6eb35395af5388a3b23180a82e",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.18181818181818182
+    },
+    {
+     "commit": "07586f97e85e1cdff1280016f1ee2a1e2ae764b5",
+     "class": "specific",
+     "cost": 1,
+     "ctrl_rate": 0.15151515151515152
+    },
+    {
+     "commit": "05f5dc26de7ed2c1b3ceeba0f2b873fcefc5907a",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.06060606060606061
+    },
+    {
+     "commit": "b574230f90f23e49369df442ba374c235d2067b5",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "08355c62f56b899af15967906aa45392cd45dbdd",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.18181818181818182
+    },
+    {
+     "commit": "315a18b4cf81f95683e6afdc10dba3c75eb512b7",
+     "class": "specific",
+     "cost": 1,
+     "ctrl_rate": 0.12121212121212122
+    },
+    {
+     "commit": "57c27cac36f9ca28201e26e35ae4f79be2051a8e",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.24242424242424243
+    },
+    {
+     "commit": "0f34f3b60f9461fa686f5fa10c2a636a09cbaeff",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.06060606060606061
+    },
+    {
+     "commit": "ab9cd0ea112c703c91cf5a57b61ba2376ab39dac",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.030303030303030304
+    },
+    {
+     "commit": "6f4f18652266a9c138bf31c3dc3638055fc24be7",
+     "class": "specific",
+     "cost": 1,
+     "ctrl_rate": 0.12121212121212122
+    },
+    {
+     "commit": "80eafe89c2c3377e9f0702952c96044c69909155",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.12121212121212122
+    },
+    {
+     "commit": "c0554e96d912944c51eb5d717944d37d884f4763",
+     "class": "specific",
+     "cost": 1,
+     "ctrl_rate": 0.21212121212121213
+    },
+    {
+     "commit": "c1ec1c33cddc683101ffb046dfb418a9a62cf12b",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.12121212121212122
+    },
+    {
+     "commit": "b2397ff39d136ed84d07fa9b37e23603c6ea2b09",
+     "class": "specific",
+     "cost": 1,
+     "ctrl_rate": 0.18181818181818182
+    },
+    {
+     "commit": "92fbe5fd87143e67cc22a54d69a5d3b3e75abea3",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.12121212121212122
+    },
+    {
+     "commit": "ec365c0e8e0c81279dc7a482e038aa5b547261e8",
+     "class": "contract",
+     "cost": 1,
+     "ctrl_rate": 0.09090909090909091
+    }
+   ],
+   "after": [
+    {
+     "commit": "1d25bd58a86d725754c4fe1ae4fc4cd3c22b9b57",
+     "class": "contract",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "52c2c9762f400986fbc0164c918fc3ea5a0593ac",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "0783baea3ea9efc9918ef3e21c75fe8867352ee3",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "cee1fccaca1701c39901c2c9663fcaa081075b2d",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.21212121212121213
+    },
+    {
+     "commit": "e34df7a7a19b5ebdbad59a0b7e1a54b4f011811b",
+     "class": "specific",
+     "cost": 1,
+     "ctrl_rate": 0.2727272727272727
+    },
+    {
+     "commit": "f3b799912ede54b2f500c47d5f8a59a010d6b2ff",
+     "class": "contract",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "1f9d0154df4821587d6e008fe54df54d3c02c51b",
+     "class": "contract",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "2c4a1dd519bcc770ac6ccbe9a0bebd84e46f7389",
+     "class": "contract",
+     "cost": 1,
+     "ctrl_rate": 0.030303030303030304
+    }
+   ],
+   "stats": {
+    "k": 1,
+    "n_before_specific": 18,
+    "n_after_specific": 4,
+    "n_before_contract": 6,
+    "n_after_contract": 4,
+    "q_before_specific": 0.3888888888888889,
+    "q_after_specific": 0.25,
+    "q_before_contract": 0.5,
+    "q_after_contract": 0.25,
+    "ctrl_before_specific": 0.14646464646464646,
+    "ctrl_after_specific": 0.12121212121212122
+   },
+   "control_size": 33
+  },
+  {
+   "commit": "1a6e254f72d9fd5694a1c10a28927e193ab4f76b",
+   "index": 814,
+   "provider": "httpx/_transports/asgi.py",
+   "interfaces": [
+    "httpx/_transports/base.py"
+   ],
+   "clients": [
+    "httpx/__init__.py",
+    "httpx/_client.py"
+   ],
+   "repo": "httpx",
+   "before": [
+    {
+     "commit": "ca5f524943cb6266b42c235bcf45b2c0877a1b35",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "0123bca3354fffcad08f7bbf7662982969b1ac63",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "e53f995994d835735f757f63cc763ef641ff8cbc",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "f932af9172d15a803ad40061a4c2c0cd891645cf",
+     "class": "contract",
+     "cost": 2,
+     "ctrl_rate": 0.29411764705882354
+    },
+    {
+     "commit": "876e722b2419047e518ace030f2c9505df960049",
+     "class": "contract",
+     "cost": 2,
+     "ctrl_rate": 0.29411764705882354
+    },
+    {
+     "commit": "e1a7d5a4ae5dae974ea2f0e7b820a8b114683c55",
+     "class": "contract",
+     "cost": 0,
+     "ctrl_rate": 0.058823529411764705
+    },
+    {
+     "commit": "3f96e74961f9faf013e5aff6c73a71f3b7bc2676",
+     "class": "contract",
+     "cost": 2,
+     "ctrl_rate": 0.23529411764705882
+    },
+    {
+     "commit": "8dea2c23d70145355951baa9c1c3a8291cc4c17f",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "b4811664817ceb42ca16ddea71dc05ac649e1088",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "89a8100b6c1f2cf97f16bd7d3594211be88fbc93",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.11764705882352941
+    },
+    {
+     "commit": "9b6605c3d519142db7ebaf56c13094bf779c7dea",
+     "class": "specific",
+     "cost": 1,
+     "ctrl_rate": 0.11764705882352941
+    }
+   ],
+   "after": [
+    {
+     "commit": "110ce8565259a3c6927352554eccd94ca5804463",
+     "class": "contract",
+     "cost": 2,
+     "ctrl_rate": 0.4117647058823529
+    },
+    {
+     "commit": "ff9813e84dab56f0f3c4ef3a159a4cce8c644a91",
+     "class": "contract",
+     "cost": 2,
+     "ctrl_rate": 0.4117647058823529
+    },
+    {
+     "commit": "fa03b489f0fcd0df53afa8f9c471e24949f09e3e",
+     "class": "specific",
+     "cost": 1,
+     "ctrl_rate": 0.11764705882352941
+    },
+    {
+     "commit": "1b4e7fbb4825aefa0bce9565af94499bc3ae8c76",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.29411764705882354
+    },
+    {
+     "commit": "a682f6f1c7f1c5e10c66ae5bef139aea37ef0c4e",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "90538a3b4610ba49ce16c997bcfdb9101f9503be",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "371b6e946c9e70df3dce79590c195448eac3f635",
+     "class": "contract",
+     "cost": 1,
+     "ctrl_rate": 0.7647058823529411
+    },
+    {
+     "commit": "87713d2172053c4ad05efacf3ab7e0a5c15616fc",
+     "class": "contract",
+     "cost": 2,
+     "ctrl_rate": 0.7058823529411765
+    },
+    {
+     "commit": "4de13707ee0fbc6e3ea5b30c90cf64aae0af7fb2",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "92e9dfb3997ab07353bbe98f9b5a6e69b7701c70",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "8e36f2bc685dfbe43cd7503bc1c422a6ed6e05a5",
+     "class": "contract",
+     "cost": 2,
+     "ctrl_rate": 0.47058823529411764
+    }
+   ],
+   "stats": {
+    "k": 2,
+    "n_before_specific": 7,
+    "n_after_specific": 6,
+    "n_before_contract": 4,
+    "n_after_contract": 5,
+    "q_before_specific": 0.07142857142857142,
+    "q_after_specific": 0.08333333333333333,
+    "q_before_contract": 0.75,
+    "q_after_contract": 0.9,
+    "ctrl_before_specific": 0.03361344537815126,
+    "ctrl_after_specific": 0.06862745098039215
+   },
+   "control_size": 17
+  },
+  {
+   "commit": "1a6e254f72d9fd5694a1c10a28927e193ab4f76b",
+   "index": 814,
+   "provider": "httpx/_transports/default.py",
+   "interfaces": [
+    "httpx/_transports/base.py"
+   ],
+   "clients": [
+    "httpx/__init__.py",
+    "httpx/_client.py"
+   ],
+   "repo": "httpx",
+   "before": [],
+   "after": [
+    {
+     "commit": "52dd95fb5cb1aa0e1b00bdcfc3f8c1cbbdcf10b5",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "110ce8565259a3c6927352554eccd94ca5804463",
+     "class": "contract",
+     "cost": 2,
+     "ctrl_rate": 0.4117647058823529
+    },
+    {
+     "commit": "d98e9e7ae7963a60ce8dc6a25cbe5f04c6438f4c",
+     "class": "contract",
+     "cost": 0,
+     "ctrl_rate": 0.058823529411764705
+    },
+    {
+     "commit": "589c5a0bc3e8e291b24b7bdb1427ee39267228b3",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "9b17671f155aa857fb52911d94357147ba2a3ea4",
+     "class": "contract",
+     "cost": 1,
+     "ctrl_rate": 0.058823529411764705
+    },
+    {
+     "commit": "77246617ca6b5d282f3c3191a8532e5158005077",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.058823529411764705
+    },
+    {
+     "commit": "ff9813e84dab56f0f3c4ef3a159a4cce8c644a91",
+     "class": "contract",
+     "cost": 2,
+     "ctrl_rate": 0.4117647058823529
+    },
+    {
+     "commit": "fa03b489f0fcd0df53afa8f9c471e24949f09e3e",
+     "class": "specific",
+     "cost": 1,
+     "ctrl_rate": 0.11764705882352941
+    },
+    {
+     "commit": "61188feeaec598116996ddffa801a104363be924",
+     "class": "contract",
+     "cost": 1,
+     "ctrl_rate": 0.11764705882352941
+    },
+    {
+     "commit": "82ba15b52189eacec74f2ec7dbd81f3c70a69261",
+     "class": "contract",
+     "cost": 1,
+     "ctrl_rate": 0.23529411764705882
+    },
+    {
+     "commit": "406700317bfd83a65d78094e4ce8e9261c284399",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "8dc9b6bd59114439128d23a60609bee09daf508c",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.11764705882352941
+    },
+    {
+     "commit": "14a1704be507cf435fa84da75c249c2ecd1c3981",
+     "class": "contract",
+     "cost": 1,
+     "ctrl_rate": 0.5882352941176471
+    },
+    {
+     "commit": "16e2830624247c67573d076c3a0b327d483adfe8",
+     "class": "contract",
+     "cost": 2,
+     "ctrl_rate": 0.4117647058823529
+    },
+    {
+     "commit": "6779fae5eeab56575358c47e30e7d3913a09c18b",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.058823529411764705
+    },
+    {
+     "commit": "733595037ac26d272f74ee6d702150b017913d11",
+     "class": "contract",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "a54ecccd5b7e61b29ec13df45ecc0b82a2c168bb",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.058823529411764705
+    },
+    {
+     "commit": "1b7f39eb44304f76b5f402914a2d2fbf57dc24c6",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "87f39f12c9ecdd0ebcd8d017235698e72567e9c7",
+     "class": "specific",
+     "cost": 1,
+     "ctrl_rate": 0.29411764705882354
+    },
+    {
+     "commit": "fd60b1815cf92354d097ac46aea63ebc0f34fd21",
+     "class": "specific",
+     "cost": 1,
+     "ctrl_rate": 0.23529411764705882
+    },
+    {
+     "commit": "f8981f3d124f9b8db9073fd5c8afa11acb55a738",
+     "class": "specific",
+     "cost": 1,
+     "ctrl_rate": 0.11764705882352941
+    },
+    {
+     "commit": "371b6e946c9e70df3dce79590c195448eac3f635",
+     "class": "contract",
+     "cost": 1,
+     "ctrl_rate": 0.7647058823529411
+    },
+    {
+     "commit": "87713d2172053c4ad05efacf3ab7e0a5c15616fc",
+     "class": "contract",
+     "cost": 2,
+     "ctrl_rate": 0.7058823529411765
+    },
+    {
+     "commit": "0006ed0547f8f8a3cbe2edf758e996c3c73b5e7d",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.11764705882352941
+    },
+    {
+     "commit": "88a81c5d31a4a8b4bd0a860dedd3bb12dc09ff86",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "8e36f2bc685dfbe43cd7503bc1c422a6ed6e05a5",
+     "class": "contract",
+     "cost": 2,
+     "ctrl_rate": 0.47058823529411764
+    },
+    {
+     "commit": "e9cabc8e1deb6548c5c5e2f453e343d39a2a5321",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.11764705882352941
+    },
+    {
+     "commit": "12be5c44caa7a34bfe19f82eace5150ddeba2612",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.058823529411764705
+    },
+    {
+     "commit": "1805ee0d22f96e2b29f0500dd3076e10020004bf",
+     "class": "contract",
+     "cost": 2,
+     "ctrl_rate": 0.11764705882352941
+    },
+    {
+     "commit": "80960fa31918d7663c3f4c3ad61661cf0e80628f",
+     "class": "contract",
+     "cost": 1,
+     "ctrl_rate": 0.17647058823529413
+    },
+    {
+     "commit": "336204f0121a9aefdebac5cacd81f912bafe8057",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    }
+   ],
+   "stats": {
+    "k": 2,
+    "n_before_specific": 0,
+    "n_after_specific": 17,
+    "n_before_contract": 0,
+    "n_after_contract": 14,
+    "q_before_specific": null,
+    "q_after_specific": 0.11764705882352941,
+    "q_before_contract": null,
+    "q_after_contract": 0.6428571428571429,
+    "ctrl_before_specific": null,
+    "ctrl_after_specific": 0.07958477508650519
+   },
+   "control_size": 17
+  },
+  {
+   "commit": "1a6e254f72d9fd5694a1c10a28927e193ab4f76b",
+   "index": 814,
+   "provider": "httpx/_transports/mock.py",
+   "interfaces": [
+    "httpx/_transports/base.py"
+   ],
+   "clients": [
+    "httpx/__init__.py"
+   ],
+   "repo": "httpx",
+   "before": [
+    {
+     "commit": "084f35648b64b70f7a8255faa196b09d432622fe",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    }
+   ],
+   "after": [
+    {
+     "commit": "110ce8565259a3c6927352554eccd94ca5804463",
+     "class": "contract",
+     "cost": 1,
+     "ctrl_rate": 0.4444444444444444
+    },
+    {
+     "commit": "ff9813e84dab56f0f3c4ef3a159a4cce8c644a91",
+     "class": "contract",
+     "cost": 1,
+     "ctrl_rate": 0.4444444444444444
+    },
+    {
+     "commit": "344e01e98ae528332960d34c3eca98f5472eeabf",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "75a13a15aa8fea10367b791747a89463a978fa3e",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "1b4e7fbb4825aefa0bce9565af94499bc3ae8c76",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.2777777777777778
+    },
+    {
+     "commit": "69e13cbc393ee13624d0e4aa4b6f861a95e3f91c",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.16666666666666666
+    },
+    {
+     "commit": "f0fd91925bc8663b4ec3635c302aa07fe5f8e72e",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "371b6e946c9e70df3dce79590c195448eac3f635",
+     "class": "contract",
+     "cost": 0,
+     "ctrl_rate": 0.7777777777777778
+    },
+    {
+     "commit": "87713d2172053c4ad05efacf3ab7e0a5c15616fc",
+     "class": "contract",
+     "cost": 1,
+     "ctrl_rate": 0.7222222222222222
+    }
+   ],
+   "stats": {
+    "k": 1,
+    "n_before_specific": 1,
+    "n_after_specific": 5,
+    "n_before_contract": 0,
+    "n_after_contract": 4,
+    "q_before_specific": 0.0,
+    "q_after_specific": 0.0,
+    "q_before_contract": null,
+    "q_after_contract": 0.75,
+    "ctrl_before_specific": 0.0,
+    "ctrl_after_specific": 0.08888888888888888
+   },
+   "control_size": 18
+  },
+  {
+   "commit": "1a6e254f72d9fd5694a1c10a28927e193ab4f76b",
+   "index": 814,
+   "provider": "httpx/_transports/wsgi.py",
+   "interfaces": [
+    "httpx/_transports/base.py"
+   ],
+   "clients": [
+    "httpx/__init__.py",
+    "httpx/_client.py"
+   ],
+   "repo": "httpx",
+   "before": [
+    {
+     "commit": "02a692aba574a8e1ea7abd6fdfbfa77258ad8e6e",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "2961f267fdcd84539defeb006a07a56b94f15dba",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "f932af9172d15a803ad40061a4c2c0cd891645cf",
+     "class": "contract",
+     "cost": 2,
+     "ctrl_rate": 0.29411764705882354
+    },
+    {
+     "commit": "876e722b2419047e518ace030f2c9505df960049",
+     "class": "specific",
+     "cost": 2,
+     "ctrl_rate": 0.29411764705882354
+    },
+    {
+     "commit": "e1a7d5a4ae5dae974ea2f0e7b820a8b114683c55",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.058823529411764705
+    },
+    {
+     "commit": "3f96e74961f9faf013e5aff6c73a71f3b7bc2676",
+     "class": "contract",
+     "cost": 2,
+     "ctrl_rate": 0.23529411764705882
+    },
+    {
+     "commit": "6cf90395934a5f25cec69b3e7c11172df1aae40d",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.058823529411764705
+    },
+    {
+     "commit": "89a8100b6c1f2cf97f16bd7d3594211be88fbc93",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.11764705882352941
+    },
+    {
+     "commit": "9b6605c3d519142db7ebaf56c13094bf779c7dea",
+     "class": "specific",
+     "cost": 1,
+     "ctrl_rate": 0.11764705882352941
+    }
+   ],
+   "after": [
+    {
+     "commit": "110ce8565259a3c6927352554eccd94ca5804463",
+     "class": "contract",
+     "cost": 2,
+     "ctrl_rate": 0.4117647058823529
+    },
+    {
+     "commit": "b16901311568a8bdb90e69cc3f83b593749976bc",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "0d3fcc74a56b32663ad97888eaea1315e28f78f4",
+     "class": "contract",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "0b4a83257bef85559d91b466e4ac94a216a25485",
+     "class": "contract",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "ff9813e84dab56f0f3c4ef3a159a4cce8c644a91",
+     "class": "contract",
+     "cost": 2,
+     "ctrl_rate": 0.4117647058823529
+    },
+    {
+     "commit": "1b4e7fbb4825aefa0bce9565af94499bc3ae8c76",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.29411764705882354
+    },
+    {
+     "commit": "1ff67ea47cd436fd2a835d00bcc830310ff9a0cd",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "0eb97fc9888fb13ca1322d0bd5319e479621f309",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "abb994c0c24b4899f1f7a39e460ef8572f7e4431",
+     "class": "specific",
+     "cost": 0,
+     "ctrl_rate": 0.0
+    },
+    {
+     "commit": "371b6e946c9e70df3dce79590c195448eac3f635",
+     "class": "contract",
+     "cost": 1,
+     "ctrl_rate": 0.7647058823529411
+    },
+    {
+     "commit": "87713d2172053c4ad05efacf3ab7e0a5c15616fc",
+     "class": "contract",
+     "cost": 2,
+     "ctrl_rate": 0.7058823529411765
+    }
+   ],
+   "stats": {
+    "k": 2,
+    "n_before_specific": 7,
+    "n_after_specific": 5,
+    "n_before_contract": 2,
+    "n_after_contract": 6,
+    "q_before_specific": 0.21428571428571427,
+    "q_after_specific": 0.0,
+    "q_before_contract": 1.0,
+    "q_after_contract": 0.5833333333333334,
+    "ctrl_before_specific": 0.09243697478991597,
+    "ctrl_after_specific": 0.058823529411764705
+   },
+   "control_size": 17
+  }
+ ]
+}
