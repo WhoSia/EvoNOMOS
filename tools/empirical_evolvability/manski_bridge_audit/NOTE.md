@@ -24,3 +24,6 @@ The DeepSeek 5R review proposed two honest updates for the sparse natural-experi
 
 ## Limits
 Read-only and exploratory; inputs are the frozen published results; the binary outcome and the r_hat mapping are our operationalisation; the constructed grid has a symmetric root and no field k=3 cell; no re-scan of git history; no claim-gate change.
+
+## Addendum 2027-01-01 (Q321): MTR(delta) breakdown frontier
+`frontier.go` + `frontier_sweep.go` add an exploratory violation-budget frontier on the same frozen cohort: under MTR(delta) (at most fraction delta of units have Y(1) > Y(0), the C2 direction) the sharp set is [L_none, min(delta, U_none)], so pooled upper(delta) = mean_i min(delta, U_i) and breakdown delta* = U_none = q11 + q00 = 1 - (q01 + q10) (exact rational from counts, math/big). Per-cohort delta*: 6/11, 7/13, 5/12, 11/41, 31/47; pooled 0.6596 (testify). delta = 0 gives pooled upper 0, and every MTR(delta) set contains 0 (L_none <= 0 <= upper). No check is added: verdict stays BRIDGE_GAP, field verdicts INSUFFICIENT_COHORT; result.json is unchanged and the frontier is emitted by `go run . -frontier > frontier.json` (23 tests OK).
