@@ -1,0 +1,79 @@
+# Constructed interface intervention — paired change-workload pilot (Go)
+
+Sealed before the confirmatory run (Q255, 2026-12-31). Classification: CONSTRUCTED_BENCHMARK — a
+synthetic controlled intervention on generated executable Go fixtures. It is not a natural experiment on
+field repositories, does not replace interface_insertion_cochange (DSP-078 Python: INSUFFICIENT_COHORT
+3/5; its Go adaptation: INSUFFICIENT_COHORT 2/5) and does not change any claim gate: C2 stays HYPOTHESIS,
+C5 BLOCKED, LAW-R2 HOLD (tools/adr_pilot/claim_gates.json has no rule for this test).
+
+Context: interface_coupling_signflip and composition_root_signflip derived on synthetic fixtures that a
+DIP-style interface beats concrete coupling iff the provider-specific demand share r > 1/(k+1) (k
+clients; a symmetric composition root leaves the threshold). DSP-078 and its Go adaptation tried to
+observe this before/after in real histories and stopped at INSUFFICIENT_COHORT. This pilot constructs
+the intervention mechanically and replays controlled demand on paired workloads.
+
+Arms (generated Go module `fixture`: k clients client0.., m providers prov0.., one main root; two
+signature toggles: provider prep helper arity 1<->2 and shared Compute arity 1<->2):
+  concrete  baseline: prov_i exposes Prep(x int) int and Compute(x int) int; client Run has a case per
+            provider calling prov_i.Compute(prov_i.Prep(x)); main imports clients only.
+  dip       interface insertion: package contract declares Service{Compute(x int) int}; providers
+            become Provider with internal prep and method Compute; clients take contract.Service and
+            call s.Compute(x); main builds []contract.Service and calls clients.
+  over      over-fragmentation: as dip plus one adapter package adapter_j (Adapter{S contract.Service};
+            Compute forwards) per client; client Run takes adapter_j.Adapter; main wires adapters.
+  placebo   no-op wrapper: provider package adds Wrapper{} whose Prep/Compute methods forward to the
+            package functions; clients call Wrapper through the same import (no new package, no
+            interface, no dependency change).
+
+Demand events (a paired workload is one event list applied to concrete and to the arm, each from its
+post-intervention initial state; every event is behaviour-preserving, callers pass literal 0):
+  specific  (probability r): provider i toggles its prep helper arity: Prep(x) <-> Prep(x, lo)
+            (dip/over: the internal prep only; contract and clients untouched).
+  contract  (probability 1-r): the shared Compute toggles arity: Compute(x) <-> Compute(x, bias)
+            (concrete/placebo: all providers and client call sites; dip: contract, providers, clients;
+            over: contract, providers, adapters, clients).
+
+Measured per event e (before/after render of the fixture): edit_files(e) = files whose rendered source
+differs; ast_decls(e) = top-level declarations whose go/printer output differs (go/parser); token_diff(e)
+= LCS token edit distance (go/scanner tokens) summed over changed files. Structure: closure(seeds) =
+seeds plus transitive importers from go/parser imports of the initial fixture; local = mean over
+providers of |closure({prov_i})|; global = |closure(all providers + contract when present)|.
+
+Design: k in {1,2,4,8}; m in {1,3}; r in {0.0,0.1,...,1.0} (88 cells per arm); R = 40 replicates per
+cell, T = 25 events per workload (N = 1000 paired events per cell); event kind Bernoulli(r), provider
+uniform over m; per-replicate seeds from FNV-1a("k|m|r|replicate"). Statistics: mean paired difference
+arm - concrete and over - dip; paired bootstrap over the R replicate means, B = 2000, percentile 95% CI,
+seed 20261231. Decision rule: a comparison is "credited as reducing" iff the CI upper bound < 0 on
+edit_files.
+
+Predictions (falsifiable; all evaluated in result.json):
+  P1 behaviour: every arm at k=3,m=2 (initial state and after a fixed 6-event sequence) builds and runs
+     with `go run .`; stdout equals the expected lines (j, i, x, (max(x,0)*(i+1))%97) for every client
+     j, provider i and x in -3..10.
+  P2 closure invariants (every k,m): concrete/placebo local k+2, global k+m+1; dip local 2, global
+     k+m+2; over local 2, global 2k+m+2. Falsifier: any measured value differs.
+  P3 edit counts (every event): specific concrete/placebo k+1, dip/over 1; contract concrete/placebo
+     m+k, dip m+k+1, over m+2k+1. Falsifier: any event differs.
+  P4 paired identity (every cell): |mean(edit_files difference) - analytic| <= 1.0, with analytic dip
+     1-r(k+1), over (k+1)-r(2k+1), placebo 0; placebo difference is exactly 0 for every event; and for
+     dip and over ast_decls difference equals edit_files difference for every event.
+  P5 sign flip: per (k,m) the smallest grid r with mean paired difference dip < 0 lies within one grid
+     step (0.1) of 1/(k+1) and does not depend on m; the same holds for the first CI-credited r.
+  P6 over-fragmentation: mean(over - dip) = (1-r)k within 1.0 in every cell; over is never CI-credited
+     against dip at any r < 1 (at r=1 the difference is exactly 0); the first grid r where over is
+     CI-credited against concrete lies within 0.1 of (k+1)/(2k+1).
+  P7 placebo null / false-positive: placebo is CI-credited in 0 of 88 cells on edit_files, ast_decls
+     and token_diff; no placebo paired difference is negative on any metric; the false-positive rate is
+     credited placebo cells / 88 on each metric.
+  P8 token ordering: on cells with r > 0, the mean token_diff of specific events satisfies
+     dip = over < concrete < placebo (every cell).
+
+Reported without prediction: intervention footprint (files differing from the concrete initial snapshot),
+ast_decls and token_diff paired means by event class, closure counts, wall time. Cross-language pairing
+is designed, not run: the Python twin would use the same generator/event/metric specification for a
+cell-by-cell Go/Python effect-size comparison.
+
+Stopping rule: one run of the sealed harness; no tuning after the first result; all predictions and
+failures stay in result.json. Limits: generated fixtures; render-template edits, not maintainer edits;
+static import closure only; symmetric root in every arm; no human adjudication; no field evidence; no
+C5 evidence; Go only.
