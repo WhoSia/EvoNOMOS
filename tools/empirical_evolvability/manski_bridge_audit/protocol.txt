@@ -1,0 +1,67 @@
+# Manski partial identification + constructed-to-field bridge audit (Go, read-only)
+
+Sealed before the audit harness was written or run (Q283, 2026-12-31).
+Classification: READ-ONLY AUDIT of already-committed results. No new data are collected, no
+repository history is re-scanned, nothing here is a confirmatory run, and no claim gate changes:
+C2 stays HYPOTHESIS, C5 BLOCKED, LAW-R2 HOLD. The field verdict stays INSUFFICIENT_COHORT
+(DSP-078 Python 6 found / 3 eligible; Go adaptation 3 found / 2 eligible); this audit must not
+promote it.
+
+## Question
+Given a sparse field cohort (5 eligible interface-insertion interventions across 3 repos and 2
+languages, below the sealed minimum of 5 per language and heterogeneous when pooled), what can be
+said honestly about the before/after effect, and does the constructed benchmark's covariate grid
+support a bridge to that field cohort?
+
+## Frozen inputs (read-only; sha256 recorded in result.json)
+- tools/empirical_evolvability/interface_insertion_cochange/result.json         (Python field scan)
+- tools/empirical_evolvability/interface_insertion_go_cochange/result.json     (Go field scan)
+- tools/empirical_evolvability/constructed_interface_intervention/result.json  (constructed grid)
+Eligibility is the sealed field rule, recomputed from each intervention's own event list:
+>= 3 specific events in BOTH the 40-commit before and after windows. 5 cohorts result
+(httpx/dispatch/http2.py, httpx/_transports/asgi.py, httpx/_transports/wsgi.py, echo, testify).
+
+## Estimands
+- Field scan statistic: Delta q_i = q_after_specific - q_before_specific per eligible cohort,
+  q = mean client packages modified per specific event (as published in stats.*).
+  theta_S := mean of Delta q_i over the eligible cohorts.
+- Binary outcome for partial identification: Y = 1{cost >= 1} (a specific event touched at least
+  one client package), T = 1 in the after window. Per cohort the 2x2 table is: n = all specific
+  events in both windows, n11 = (T=1,Y=1), n01 = (T=0,Y=1), n1 = (T=1).
+
+## Manski bound (no assumptions; Manski 1990)
+q11 = P(T=1,Y=1), q01 = P(T=0,Y=1), pT1 = P(T=1), pT0 = 1 - pT1 (JOINT probabilities).
+  L = q11 - q01 - P(T=1)
+  U = q11 + P(T=0) - q01
+  width U - L = P(T=0) + P(T=1) = 1 identically.
+Reading q as conditional risks P(Y=1|T=t) is NOT a valid lower bound; the q_10 typo
+(P(T=1,Y=0) in place of q_01) keeps width 1 but can miss the true ATE. Both are negative
+controls in manski_test.go.
+Pooled k-cohort point interval = mean of the per-cohort L and mean of the per-cohort U.
+Finite-sample outer bound: two-sided Clopper-Pearson at alpha = 0.05 for each of the three
+estimated proportions (q11, q01, pT1) per cohort, Bonferroni alpha/(3k) per proportion;
+outer L = l11 - u01 - u1, outer U = u11 + (1 - l1) - l01; pooled outer = mean of the per-cohort
+outer endpoints. Its width is >= 1 + the three CP widths.
+
+## Bridge checks (constructed grid vs field cohort)
+1. Common support:
+   - k: a field cohort is in support iff its k is one of the constructed grid values {1,2,4,8}.
+   - r: field r_hat_i = n_specific / (n_specific + n_contract) over both windows; in support iff
+     r_hat lies in [0,1], the constructed r grid hull.
+2. Covariate overlap: standardized mean difference
+   SMD = (mean_C - mean_F) / sqrt((sd_C^2 + sd_F^2)/2) with population SD (divisor n).
+   Constructed distribution = the 88 dip-concrete cells (k, r). Balanced iff |SMD| <= 0.25.
+3. Leave-one-repo-out: drop all eligible cohorts of one repo, recompute the mean Delta q (and the
+   mean binary plug-in difference). Stable iff every LOO mean keeps the sign of the full mean
+   (zero counts as unstable).
+4. delta-sensitivity: corridor [theta_S - delta, theta_S + delta] on the theta_S scale;
+   breakdown delta* = |theta_S|, the smallest delta >= 0 whose corridor contains 0.
+5. Constructed sign agreement (exploratory): constructed analytic dip-concrete edit difference
+   1 - r(k+1); predicted negative iff r_hat > 1/(k+1). Agreement counted per eligible cohort,
+   observed sign from Delta q (zero = tie).
+
+## Decision rule
+BRIDGE_PASS requires ALL of: every eligible cohort's k in constructed support; every r_hat in
+support; |SMD_k| <= 0.25 and |SMD_r| <= 0.25; LOO sign stable on both statistics; pooled Manski
+point interval excludes 0. Otherwise BRIDGE_GAP. In every case the report is numbers only: the
+field verdict stays INSUFFICIENT_COHORT and no pooled confirmation is declared.
