@@ -3,16 +3,7 @@
   "lab": "EvoNOMOS",
   "ssot_repo": "WhoSia/dispatch-hub",
   "ssot_pin_sha": "41414a5ab8c87d97cf040bdbf126f54c98ce9c99",
-  "verify_cmd": [
-    "PYTHONPATH=. python3 -m unittest discover -s tests -p 'test_*.py'",
-    "python3 lawkit/reference/repair_frontier.py lawkit/fixtures/repair_frontier_example.json feature"
-  ],
+  "verify_cmd": ["PYTHONPATH=. python3 -m unittest discover -s tests -p 'test_*.py'", "python3 lawkit/reference/repair_frontier.py lawkit/fixtures/repair_frontier_example.json feature"],
   "lang_policy": "Python 3.10+ stdlib (tools/, lawkit/, tests/) and std-only Rust crates (crates/); no new runtime dependencies",
-  "forbidden": [
-    "force-push",
-    "AI trailers (Co-Authored-By)",
-    "commits through github-actions[bot] or a workflow that commits",
-    "a claim without its committed question, falsifier and stopping rule",
-    "new experiment files where an existing one can be extended"
-  ]
+  "forbidden": ["force-push", "AI trailers (Co-Authored-By)", "commits through github-actions[bot] or a workflow that commits", "a claim without its committed question, falsifier and stopping rule", "new experiment files where an existing one can be extended"]
 }
