@@ -41,3 +41,16 @@ static dependency closure as a sufficient necessary-edit oracle; PARK synthetic
 language twins. Threats: prior exposure, selection, oracle bias, nonstationarity,
 cluster dependence, unobserved repair alternatives and proxy-to-human-cost leap.
 Claims C2 HYPOTHESIS, C5 BLOCKED, LAW-R2 HOLD; no promotion by this outline.
+
+## 7. Non-blind pilot addendum (2027-01-01, EXPOSED)
+HTTPX base eba29da (non-blind development, not holdout): collection 459 tests
+exit 0; full suite HOLD in the sandbox (localhost resolution blocks HTTPS
+fixtures; shim run 452 passed / 7 failed under Python 3.12 and 2027 test tools).
+delta_n_estimator on real httpx history: #616 initial footprint 4 files / 99
+lines; 8 of 11 follow-up commits measured, 3 fail closed on renamed paths;
+single-repo data refused (at least two independent clusters required).
+Paired counterfactual arm, r_mix, human effort and n* remain UNMEASURED.
+Blind frame query receipt is capped at 1000/language by the search API: HOLD.
+Details: research/HTTPX_PILOT_MEASUREMENT_20270101.md and
+research/BLIND_POPULATION_FRAME_20270101.md. All [TBD — UNMEASURED] entries in
+sections 3 and 5 stay unfilled; no blind result is reported here.
