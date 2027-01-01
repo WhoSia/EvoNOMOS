@@ -24,12 +24,18 @@ def draw(manifest, k=3, seed=20270101, failed=None, exploratory_incomplete=False
     if not complete and not exploratory_incomplete:
         return {'status': 'HOLD', 'reason': 'incomplete frame: random sampling not certified',
                 'frame_complete': False}, 2
+    if not isinstance(k, int) or isinstance(k, bool) or k < 1:
+        return {'status': 'ERROR', 'reason': 'k must be a positive integer'}, 6
     records = manifest['eligible_records_list']
     expected = manifest.get('eligible_canonical_sha256')
     if expected is None:
         return {'status': 'ERROR', 'reason': 'manifest lacks pinned eligible_canonical_sha256'}, 3
     if frame_sha256(records) != expected:
         return {'status': 'ERROR', 'reason': 'manifest hash mismatch'}, 3
+    ids = [r['id'] for r in records]
+    names = [r['full_name'].lower() for r in records]
+    if len(set(ids)) != len(ids) or len(set(names)) != len(names):
+        return {'status': 'ERROR', 'reason': 'duplicate repository identity in eligible list'}, 5
     exposed = set(EXPOSED) | {n.lower() for n in manifest.get('exposed_masked', [])}
     order = sorted(records, key=lambda r: r['id'])
     random.Random(seed).shuffle(order)
