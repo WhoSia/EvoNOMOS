@@ -26,7 +26,9 @@ def draw(manifest, k=3, seed=20270101, failed=None, exploratory_incomplete=False
                 'frame_complete': False}, 2
     records = manifest['eligible_records_list']
     expected = manifest.get('eligible_canonical_sha256')
-    if expected is not None and frame_sha256(records) != expected:
+    if expected is None:
+        return {'status': 'ERROR', 'reason': 'manifest lacks pinned eligible_canonical_sha256'}, 3
+    if frame_sha256(records) != expected:
         return {'status': 'ERROR', 'reason': 'manifest hash mismatch'}, 3
     exposed = set(EXPOSED) | {n.lower() for n in manifest.get('exposed_masked', [])}
     order = sorted(records, key=lambda r: r['id'])
