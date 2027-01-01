@@ -53,6 +53,33 @@ class DrawTests(unittest.TestCase):
             'id': probe['drawn'][0]['id'], 'full_name': target,
             'reason': 'fewer than 500 first-parent commits'})
 
+    def test_missing_hash_is_not_certified(self):
+        m = make_manifest(self.names)
+        del m['eligible_canonical_sha256']
+        out, code = draw(m)
+        self.assertEqual(code, 3)
+        self.assertEqual(out['status'], 'ERROR')
+        self.assertNotIn('drawn', out)
+
+    def test_non_positive_or_non_integer_k_rejected(self):
+        m = make_manifest(self.names)
+        for k in (0, -1, True, 1.5):
+            out, code = draw(m, k=k)
+            self.assertEqual(code, 6, k)
+            self.assertEqual(out['status'], 'ERROR')
+
+    def test_duplicate_identity_refused(self):
+        m = make_manifest(self.names)
+        m['eligible_records_list'].append({'id': 9999, 'full_name': 'ORG/R3'})  # distinct id, same name in another case
+        m['eligible_canonical_sha256'] = frame_sha256(m['eligible_records_list'])
+        self.assertEqual(draw(m)[1], 5)
+        m = make_manifest(self.names)
+        m['eligible_records_list'].append({'id': 1005, 'full_name': 'clone/r5'})
+        m['eligible_canonical_sha256'] = frame_sha256(m['eligible_records_list'])
+        out, code = draw(m, k=25)
+        self.assertEqual(code, 5)
+        self.assertEqual(out['reason'], 'duplicate repository identity in eligible list')
+
     def test_hash_mismatch_and_cli(self):
         m = make_manifest(self.names)
         m['eligible_records_list'][0]['full_name'] = 'tampered/repo'
