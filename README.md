@@ -6,7 +6,7 @@ A laboratory for finding *conditional* laws of software design: which structure 
 
 ## Where things stand
 
-Authoritative gate data: [`tools/adr_pilot/claim_gates.json`](tools/adr_pilot/claim_gates.json). Snapshot of 2026-12-25:
+Authoritative gate data: [`tools/adr_pilot/claim_gates.json`](tools/adr_pilot/claim_gates.json). Snapshot of 2027-01-02:
 
 | Claim or program | Status |
 | --- | --- |
@@ -17,6 +17,13 @@ Authoritative gate data: [`tools/adr_pilot/claim_gates.json`](tools/adr_pilot/cl
 | LAW-R2, S3 | HOLD |
 
 No new general law, causal labor effect or independent predictive advantage is claimed.
+
+**Latest (2026-12-31 → 2027-01-02):**
+
+- **Manski bridge audit** (2026-12-31, read-only): BRIDGE_GAP — the field cohort stays `INSUFFICIENT_COHORT` and no gate moves ([audit](docs/MANSKI_BRIDGE_AUDIT_20261231.md)).
+- **Blind selection protocol and frame** (2027-01-01): criteria and blinded population frame; the GitHub search cap (1000 per language) left coverage at Python 8.6% · Rust 38.0% · TypeScript 15.5% of the 3000 retrieved records (2988 eligible), so the frame is CAPPED and certified random sampling is **HOLD** ([criteria](research/BLIND_SELECTION_CRITERIA.md), [frame](research/BLIND_POPULATION_FRAME_20270101.md)).
+- **Blind frame audit and draw fixes** (2027-01-02, Q448b): independent re-verification — every integrity invariant PASS; `draw_blind_sample.py` now refuses a draw without a pinned frame hash and rejects non-positive k and duplicate repository identities ([audit](research/BLIND_FRAME_AUDIT_20270102.md)).
+- **HTTPX pilot** (2027-01-01, exposed development case — not a holdout): baseline identity and collection PASS (459 tests collected); the suite is HOLD under Python 3.12 + 2027 test tools (localhost shim run: 452 passed, 7 failed), and `delta_n_estimator` measured H_init = 4 files / 99 lines on the exposed #616 candidate ([measurement](research/HTTPX_PILOT_MEASUREMENT_20270101.md), [prereg](research/HTTPX_INTERVENTION_PREREG.md)).
 
 ## Run something
 
